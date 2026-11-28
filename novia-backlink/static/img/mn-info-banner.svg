@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="Novia はメンエスなうに掲載中">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1A1F2E"/><stop offset="1" stop-color="#2b3350"/></linearGradient></defs>
+  <rect width="1200" height="400" rx="24" fill="url(#g)"/>
+  <circle cx="1040" cy="200" r="150" fill="#E85B9B" opacity=".18"/>
+  <text x="80" y="118" font-family="Hiragino Sans, Noto Sans JP, sans-serif" font-size="30" fill="#E85B9B" font-weight="700" letter-spacing="4">INFORMATION</text>
+  <text x="80" y="200" font-family="Hiragino Sans, Noto Sans JP, sans-serif" font-size="56" fill="#fff" font-weight="700">Novia はメンエスなうに掲載中</text>
+  <text x="80" y="270" font-family="Hiragino Sans, Noto Sans JP, sans-serif" font-size="30" fill="#d6dbea">本日出勤・最短ご案内・推しコメ・WEB予約はメンエスなうの店舗ページから</text>
+  <rect x="80" y="310" width="360" height="56" rx="28" fill="#E85B9B"/>
+  <text x="260" y="347" text-anchor="middle" font-family="Hiragino Sans, Noto Sans JP, sans-serif" font-size="26" fill="#fff" font-weight="700">店舗ページを見る →</text>
+  <text x="1120" y="360" text-anchor="end" font-family="Hiragino Sans, Noto Sans JP, sans-serif" font-size="24" fill="#fff" opacity=".8">men-esthe.co.jp</text>
+</svg>
