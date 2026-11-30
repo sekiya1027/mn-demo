@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#efe6dc"/><stop offset="1" stop-color="#cdb497"/></linearGradient></defs>
+<rect width="600" height="800" fill="url(#g)"/>
+<circle cx="300" cy="330" r="150" fill="#fff" fill-opacity=".5"/>
+<text x="300" y="380" text-anchor="middle" font-family="'Noto Serif JP','Hiragino Mincho ProN',serif" font-size="150" fill="#660000" fill-opacity=".78">水</text>
+<text x="300" y="590" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="30" letter-spacing="6" fill="#4a2a2a" fill-opacity=".7">PHOTO COMING SOON</text>
+<text x="300" y="640" text-anchor="middle" font-family="'Noto Sans JP','Hiragino Sans',sans-serif" font-size="22" letter-spacing="3" fill="#4a2a2a" fill-opacity=".6">写真準備中</text>
+</svg>
