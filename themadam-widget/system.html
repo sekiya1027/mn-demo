@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="format-detection" content="telephone=no">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<link rel="stylesheet" href="https://the-madam.com/css/style.css?1">
+<link rel="stylesheet" href="https://the-madam.com/css/cl-content.css">
+<link rel="stylesheet" href="https://the-madam.com/css/style-option.css">
+<link rel="stylesheet" href="https://the-madam.com/css/panel.css"><!-- パネルCSS -->
+<link rel="stylesheet" href="https://the-madam.com/css/swiper.css"><!-- スワイパーCSS -->
+<link rel="stylesheet" href="https://the-madam.com/css/vegas.min.css"><!-- ベガスズームCSS -->
+<link rel="stylesheet" href="https://the-madam.com/css/main-zoom.css"><!-- ベガスズームcss -->
+<link rel="stylesheet" href="https://the-madam.com/css/3-2-3-1.css"><!-- フワッとCSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"><!-- font-awesomeCSS -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script><!-- 【必須】ふわっと・流れるテキスト -->
+
+<!-- 全ページ共通 -->
+<!--1--><link rel="stylesheet" href="https://the-madam.com/manage/?res=contents//lib/fl&f=css/load.css&dam=20260903124816">
+<link rel="stylesheet" href="https://the-madam.com/manage/?res=contents//lib/fl&f=css/IMCalendar_1_1.css">
+<link rel="stylesheet" href="https://db.esthp.com/css/default.css">
+
+<meta name="robots" content="noindex,nofollow">
+<script type="text/javascript" src="https://the-madam.com/manage/?res=contents//lib/fl&f=js/IMBasic_2_0.js&dam=20261017232238&ss=1" charset="utf-8"></script>
+<script type="text/javascript">
+IMP["WebPrefix"]="/manage";
+</script>
+
+<!-- no parametersページ共通 -->
+<title>【デモ】料金システム｜千葉メンズエステTHE MADAM(ザ・マダム)</title>
+<meta name="description" content="千葉メンズエステ『THE MADAM(ザ・マダム)』の料金システムです。">
+<meta name="keywords" content="">
+<script>(function(){try{var v="202612020521";fetch("version.txt?_="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){t=t.trim();var u=new URL(location.href);if(t&&t!==v&&u.searchParams.get("mnv")!==t){u.searchParams.set("mnv",t);location.replace(u.href)}}).catch(function(){})}catch(e){}})();</script>
+<script>window.MN_DEMO_STORE={"puid": "MADAM001", "name": "THE MADAM（ザ・マダム）", "area": "千葉", "primary_color": "#ab9469", "access_note": "本千葉駅・千葉中央駅 徒歩圏・営業 10:00〜翌5:00", "featured": ["T11978", "T14774", "T12887"]};window.MN_DEMO_THERAPISTS=[{"id": "11527", "puid": "T11527", "name": "藤崎", "age": 38, "height": 152, "cup": "G", "image": "https://the-madam.com/manage/image/up/20260818115111_8179153038_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_11527.html", "images": ["https://the-madam.com/manage/image/up/20260818115111_8179153038_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260818115111_8179153038_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20260818115111_8179153038_cast_subphoto_img_url_3_w500xh750.webp"], "instant": true, "catch": "今日は特に癒やしモードです🌸"}, {"id": "11978", "puid": "T11978", "name": "一条", "age": 39, "height": 159, "cup": "C", "image": "https://the-madam.com/manage/image/up/20260819025506_6839142426_cast_subphoto_img_url_1_w500xh750.webp", "sched": "22:00〜27:00", "room": "", "new": false, "link": "profile_11978.html", "images": ["https://the-madam.com/manage/image/up/20260819025506_6839142426_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260819025506_6839142426_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20260819025506_6839142426_cast_subphoto_img_url_3_w500xh750.webp"], "instant": false, "catch": "お話し好きな方、大歓迎です"}, {"id": "14186", "puid": "T14186", "name": "瀬那", "age": 31, "height": 160, "cup": "E", "image": "https://the-madam.com/manage/image/up/20261014205341_3910149692_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_14186.html", "images": ["https://the-madam.com/manage/image/up/20261014205341_3910149692_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20261101194950_2165442340_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20261101194950_2165442340_cast_subphoto_img_url_2_w500xh750.webp"], "instant": false, "catch": "強めの施術もお任せください"}, {"id": "13324", "puid": "T13324", "name": "南", "age": 43, "height": 156, "cup": "E", "image": "https://the-madam.com/manage/image/up/20260924004700_9006132938_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_13324.html", "images": ["https://the-madam.com/manage/image/up/20260924004700_9006132938_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260924004700_9006132938_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20260924004700_9006132938_cast_subphoto_img_url_3_w500xh750.webp"], "instant": true, "catch": "はじめての方も安心してどうぞ"}, {"id": "11963", "puid": "T11963", "name": "花澤", "age": 39, "height": 163, "cup": "E", "image": "https://the-madam.com/manage/image/up/20260805144503_341641526_cast_subphoto_img_url_1_w500xh750.webp", "sched": "18:00〜23:00", "room": "", "new": false, "link": "profile_11963.html", "images": ["https://the-madam.com/manage/image/up/20260805144503_341641526_cast_subphoto_img_url_1_w500xh750.webp"], "instant": false, "catch": "今日は特に癒やしモードです🌸"}, {"id": "13385", "puid": "T13385", "name": "芹沢", "age": 25, "height": 145, "cup": "C", "image": "https://the-madam.com/manage/image/up/20260925144946_867341932_cast_subphoto_img_url_1_w500xh750.webp", "sched": "16:00〜26:00", "room": "", "new": false, "link": "profile_13385.html", "images": ["https://the-madam.com/manage/image/up/20260925144946_867341932_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260925144946_867341932_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20260925144946_867341932_cast_subphoto_img_url_3_w500xh750.webp"], "instant": false, "catch": "お話し好きな方、大歓迎です"}, {"id": "11601", "puid": "T11601", "name": "鈴城", "age": 46, "height": 153, "cup": "D", "image": "https://the-madam.com/manage/image/up/20260818105727_5248047136_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_11601.html", "images": ["https://the-madam.com/manage/image/up/20260818105727_5248047136_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260818105727_5248047136_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20260818105727_5248047136_cast_subphoto_img_url_3_w500xh750.webp"], "instant": true, "catch": "強めの施術もお任せください"}, {"id": "11806", "puid": "T11806", "name": "山本", "age": 30, "height": 155, "cup": "F", "image": "https://the-madam.com/manage/image/up/20260818033211_9624860524_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_11806.html", "images": ["https://the-madam.com/manage/image/up/20260818033211_9624860524_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260818033211_9624860524_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20260818033211_9624860524_cast_subphoto_img_url_3_w500xh750.webp"], "instant": false, "catch": "はじめての方も安心してどうぞ"}, {"id": "14202", "puid": "T14202", "name": "桃瀬", "age": 30, "height": 155, "cup": "J", "image": "https://the-madam.com/manage/image/up/20261118032229_3004254510_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": true, "link": "profile_14202.html", "images": ["https://the-madam.com/manage/image/up/20261118032229_3004254510_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20261118032229_3004254510_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20261118032229_3004254510_cast_subphoto_img_url_3_w500xh750.webp"], "instant": false, "catch": "今日は特に癒やしモードです🌸"}, {"id": "12532", "puid": "T12532", "name": "篠原", "age": 41, "height": 164, "cup": "H", "image": "https://the-madam.com/manage/image/up/20260828161140_2603738472_cast_subphoto_img_url_1_w500xh750.webp", "sched": "17:00〜24:00", "room": "", "new": false, "link": "profile_12532.html", "images": ["https://the-madam.com/manage/image/up/20260828161140_2603738472_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260901121514_3361959522_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260901121514_3361959522_cast_subphoto_img_url_2_w500xh750.webp"], "instant": true, "catch": "お話し好きな方、大歓迎です"}, {"id": "11199", "puid": "T11199", "name": "早乙女", "age": 34, "height": 160, "cup": "D", "image": "https://the-madam.com/manage/image/up/20260818140608_9643836772_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_11199.html", "images": ["https://the-madam.com/manage/image/up/20260818140608_9643836772_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260818140608_9643836772_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20260818140608_9643836772_cast_subphoto_img_url_3_w500xh750.webp"], "instant": false, "catch": "強めの施術もお任せください"}, {"id": "12887", "puid": "T12887", "name": "葵", "age": 41, "height": 164, "cup": "C", "image": "https://the-madam.com/manage/image/up/20260908032224_6717253914_cast_subphoto_img_url_1_w500xh750.webp", "sched": "10:00〜17:00", "room": "", "new": false, "link": "profile_12887.html", "images": ["https://the-madam.com/manage/image/up/20260908032224_6717253914_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260908032224_6717253914_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20260908032224_6717253914_cast_subphoto_img_url_3_w500xh750.webp"], "instant": false, "catch": "はじめての方も安心してどうぞ"}, {"id": "14774", "puid": "T14774", "name": "宮野", "age": 31, "height": 153, "cup": "D", "image": "https://the-madam.com/manage/image/up/20261111144832_4567252834_cast_subphoto_img_url_0_w500xh750.webp", "sched": "10:00〜14:00", "room": "", "new": true, "link": "profile_14774.html", "images": ["https://the-madam.com/manage/image/up/20261111144832_4567252834_cast_subphoto_img_url_0_w500xh750.webp", "https://the-madam.com/manage/image/up/20261111144838_4242152834_cast_subphoto_img_url_0_w500xh750.webp", "https://the-madam.com/manage/image/up/20261111144841_7349552834_cast_subphoto_img_url_0_w500xh750.webp"], "instant": true, "catch": "今日は特に癒やしモードです🌸"}, {"id": "13041", "puid": "T13041", "name": "宇野", "age": 35, "height": 159, "cup": "F", "image": "https://the-madam.com/manage/image/up/20260913182642_9951944166_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_13041.html", "images": ["https://the-madam.com/manage/image/up/20260913182642_9951944166_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260913182642_9951944166_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20260913182642_9951944166_cast_subphoto_img_url_3_w500xh750.webp"], "instant": false, "catch": "お話し好きな方、大歓迎です"}, {"id": "15400", "puid": "T15400", "name": "平井", "age": 44, "height": 146, "cup": "D", "image": "https://the-madam.com/manage/image/up/20261120144942_4203641688_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_15400.html", "images": ["https://the-madam.com/manage/image/up/20261120144942_4203641688_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20261120144942_4203641688_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20261120144942_4203641688_cast_subphoto_img_url_3_w500xh750.webp"], "instant": false, "catch": "強めの施術もお任せください"}, {"id": "15275", "puid": "T15275", "name": "市橋", "age": 46, "height": 165, "cup": "C", "image": "https://the-madam.com/manage/image/up/20261116154049_4638232812_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_15275.html", "images": ["https://the-madam.com/manage/image/up/20261116154049_4638232812_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20261116154049_4638232812_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20261116154049_4638232812_cast_subphoto_img_url_3_w500xh750.webp"], "instant": true, "catch": "はじめての方も安心してどうぞ"}, {"id": "13454", "puid": "T13454", "name": "中野", "age": 40, "height": 152, "cup": "C", "image": "https://the-madam.com/manage/image/up/20261003213905_6325140128_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_13454.html", "images": ["https://the-madam.com/manage/image/up/20261003213905_6325140128_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20261003213905_6325140128_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20261003213905_6325140128_cast_subphoto_img_url_3_w500xh750.webp"], "instant": false, "catch": "今日は特に癒やしモードです🌸"}, {"id": "12568", "puid": "T12568", "name": "綾波", "age": 26, "height": 162, "cup": "E", "image": "https://the-madam.com/manage/image/up/20260830134522_9948242244_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_12568.html", "images": ["https://the-madam.com/manage/image/up/20260830134522_9948242244_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260830134522_9948242244_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20260830134522_9948242244_cast_subphoto_img_url_3_w500xh750.webp"], "instant": false, "catch": "お話し好きな方、大歓迎です"}, {"id": "12171", "puid": "T12171", "name": "有栖川", "age": 36, "height": 165, "cup": "E", "image": "https://the-madam.com/manage/image/up/20260818105918_5679151446_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_12171.html", "images": ["https://the-madam.com/manage/image/up/20260818105918_5679151446_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20261101194954_6109942510_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20261101194954_6109942510_cast_subphoto_img_url_2_w500xh750.webp"], "instant": true, "catch": "強めの施術もお任せください"}, {"id": "10688", "puid": "T10688", "name": "倉木", "age": 36, "height": 160, "cup": "E", "image": "https://the-madam.com/manage/image/up/20261128154333_6945840730_cast_subphoto_img_url_1_w500xh750.webp", "sched": "12:00〜16:00", "room": "", "new": false, "link": "profile_10688.html", "images": ["https://the-madam.com/manage/image/up/20261128154333_6945840730_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20261128154333_6945840730_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20261128154333_6945840730_cast_subphoto_img_url_3_w500xh750.webp"], "instant": false, "catch": "はじめての方も安心してどうぞ"}, {"id": "15042", "puid": "T15042", "name": "東条", "age": 18, "height": 158, "cup": "D", "image": "https://the-madam.com/manage/image/up/20261111143824_8309858996_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_15042.html", "images": ["https://the-madam.com/manage/image/up/20261111143824_8309858996_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20261111150812_5196056704_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20261111150812_5196056704_cast_subphoto_img_url_2_w500xh750.webp"], "instant": false, "catch": "今日は特に癒やしモードです🌸"}, {"id": "12853", "puid": "T12853", "name": "佐藤", "age": 42, "height": 164, "cup": "D", "image": "https://the-madam.com/manage/image/up/20260906215236_5598447158_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_12853.html", "images": ["https://the-madam.com/manage/image/up/20260906215236_5598447158_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260906215236_5598447158_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20260906215236_5598447158_cast_subphoto_img_url_3_w500xh750.webp"], "instant": true, "catch": "お話し好きな方、大歓迎です"}, {"id": "10157", "puid": "T10157", "name": "安斎", "age": 33, "height": 154, "cup": "C", "image": "https://the-madam.com/manage/image/up/20260830140410_7110155992_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_10157.html", "images": ["https://the-madam.com/manage/image/up/20260830140410_7110155992_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260830140610_597632856_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260830140610_597632856_cast_subphoto_img_url_2_w500xh750.webp"], "instant": false, "catch": "強めの施術もお任せください"}, {"id": "11350", "puid": "T11350", "name": "乙葉", "age": 34, "height": 157, "cup": "G", "image": "https://the-madam.com/manage/image/up/20260720130019_5973853286_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_11350.html", "images": ["https://the-madam.com/manage/image/up/20260720130019_5973853286_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260720130019_5973853286_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20260720130019_5973853286_cast_subphoto_img_url_3_w500xh750.webp"], "instant": false, "catch": "はじめての方も安心してどうぞ"}, {"id": "10303", "puid": "T10303", "name": "櫻木", "age": 26, "height": 156, "cup": "G", "image": "https://the-madam.com/manage/image/up/20260630052842_6711445078_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_10303.html", "images": ["https://the-madam.com/manage/image/up/20260630052842_6711445078_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260630052842_6711445078_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20260630052842_6711445078_cast_subphoto_img_url_3_w500xh750.webp"], "instant": true, "catch": "今日は特に癒やしモードです🌸"}, {"id": "13382", "puid": "T13382", "name": "須藤", "age": 50, "height": 160, "cup": "I", "image": "https://the-madam.com/manage/image/up/20260928133200_4571036118_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_13382.html", "images": ["https://the-madam.com/manage/image/up/20260928133200_4571036118_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260928133200_4571036118_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20260928133200_4571036118_cast_subphoto_img_url_3_w500xh750.webp"], "instant": false, "catch": "お話し好きな方、大歓迎です"}, {"id": "12418", "puid": "T12418", "name": "朝比奈", "age": 24, "height": null, "cup": null, "image": "https://the-madam.com/manage/image/up/20260824150919_1980859982_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_12418.html", "images": ["https://the-madam.com/manage/image/up/20260824150919_1980859982_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260824150919_1980859982_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20260824150919_1980859982_cast_subphoto_img_url_3_w500xh750.webp"], "instant": false, "catch": "強めの施術もお任せください"}, {"id": "12264", "puid": "T12264", "name": "小峠", "age": 40, "height": null, "cup": null, "image": "https://the-madam.com/manage/image/up/20260818125422_2349641322_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_12264.html", "images": ["https://the-madam.com/manage/image/up/20260818125422_2349641322_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260818131547_9545757812_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260818131547_9545757812_cast_subphoto_img_url_2_w500xh750.webp"], "instant": true, "catch": "はじめての方も安心してどうぞ"}, {"id": "11752", "puid": "T11752", "name": "椎名", "age": 27, "height": 151, "cup": "D", "image": "https://the-madam.com/manage/image/up/20260817174846_7270052668_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_11752.html", "images": ["https://the-madam.com/manage/image/up/20260817174846_7270052668_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260901121518_8241759956_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260901121518_8241759956_cast_subphoto_img_url_2_w500xh750.webp"], "instant": false, "catch": "今日は特に癒やしモードです🌸"}, {"id": "9857", "puid": "T9857", "name": "相田", "age": 36, "height": 164, "cup": "E", "image": "https://the-madam.com/manage/image/up/20260703142733_579344014_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_9857.html", "images": ["https://the-madam.com/manage/image/up/20260703142733_579344014_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260703142733_579344014_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20260703142733_579344014_cast_subphoto_img_url_3_w500xh750.webp"], "instant": false, "catch": "お話し好きな方、大歓迎です"}, {"id": "12918", "puid": "T12918", "name": "広末", "age": 41, "height": 166, "cup": "H", "image": "https://the-madam.com/manage/image/up/20260909210124_4172934660_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_12918.html", "images": ["https://the-madam.com/manage/image/up/20260909210124_4172934660_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260909211503_4468549446_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260909211503_4468549446_cast_subphoto_img_url_2_w500xh750.webp"], "instant": true, "catch": "強めの施術もお任せください"}, {"id": "14773", "puid": "T14773", "name": "百合", "age": 35, "height": 163, "cup": "F", "image": "https://the-madam.com/manage/image/up/20261105101000_299650048_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": true, "link": "profile_14773.html", "images": ["https://the-madam.com/manage/image/up/20261105101000_299650048_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20261105101226_6262657368_cast_subphoto_img_url_1_w500xh750.webp"], "instant": false, "catch": "はじめての方も安心してどうぞ"}, {"id": "10556", "puid": "T10556", "name": "立花", "age": 31, "height": 165, "cup": "G", "image": "https://the-madam.com/manage/image/up/20260623103058_7981138492_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_10556.html", "images": ["https://the-madam.com/manage/image/up/20260623103058_7981138492_cast_subphoto_img_url_1_w500xh750.webp"], "instant": false, "catch": "今日は特に癒やしモードです🌸"}, {"id": "10521", "puid": "T10521", "name": "石塚", "age": 34, "height": 156, "cup": "D", "image": "https://the-madam.com/manage/image/up/20260818135042_5272539218_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_10521.html", "images": ["https://the-madam.com/manage/image/up/20260818135042_5272539218_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260818135042_5272539218_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20260818135042_5272539218_cast_subphoto_img_url_3_w500xh750.webp"], "instant": true, "catch": "お話し好きな方、大歓迎です"}, {"id": "10304", "puid": "T10304", "name": "伊藤", "age": 22, "height": 160, "cup": "C", "image": "https://the-madam.com/manage/image/up/20260606014819_6741341180_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_10304.html", "images": ["https://the-madam.com/manage/image/up/20260606014819_6741341180_cast_subphoto_img_url_1_w500xh750.webp"], "instant": false, "catch": "強めの施術もお任せください"}, {"id": "12263", "puid": "T12263", "name": "布川", "age": null, "height": 163, "cup": "H", "image": "https://the-madam.com/manage/image/up/20260818123846_5715656448_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_12263.html", "images": ["https://the-madam.com/manage/image/up/20260818123846_5715656448_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260818131543_6845157582_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260818131543_6845157582_cast_subphoto_img_url_2_w500xh750.webp"], "instant": false, "catch": "はじめての方も安心してどうぞ"}, {"id": "11394", "puid": "T11394", "name": "一ノ瀬", "age": 45, "height": 159, "cup": "D", "image": "https://the-madam.com/manage/image/up/20260720130003_456851902_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_11394.html", "images": ["https://the-madam.com/manage/image/up/20260720130003_456851902_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260720130003_456851902_cast_subphoto_img_url_2_w500xh750.webp", "https://the-madam.com/manage/image/up/20260720130003_456851902_cast_subphoto_img_url_3_w500xh750.webp"], "instant": true, "catch": "今日は特に癒やしモードです🌸"}, {"id": "10689", "puid": "T10689", "name": "成田", "age": 34, "height": 156, "cup": "F", "image": "https://the-madam.com/manage/image/up/20260623103131_260041706_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_10689.html", "images": ["https://the-madam.com/manage/image/up/20260623103131_260041706_cast_subphoto_img_url_1_w500xh750.webp"], "instant": false, "catch": "お話し好きな方、大歓迎です"}, {"id": "10669", "puid": "T10669", "name": "二宮", "age": 44, "height": 163, "cup": "E", "image": "https://the-madam.com/manage/image/up/20260818120326_8599646532_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_10669.html", "images": ["https://the-madam.com/manage/image/up/20260818120326_8599646532_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260818121416_1433550744_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260818121416_1433550744_cast_subphoto_img_url_2_w500xh750.webp"], "instant": false, "catch": "強めの施術もお任せください"}, {"id": "10976", "puid": "T10976", "name": "本日体験入店", "age": 27, "height": null, "cup": null, "image": "https://the-madam.com/manage/image/up/20260720130114_5589334560_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_10976.html", "images": ["https://the-madam.com/manage/image/up/20260720130114_5589334560_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260823133555_1482735726_cast_subphoto_img_url_1_w500xh750.webp", "https://the-madam.com/manage/image/up/20260823133555_1482735726_cast_subphoto_img_url_2_w500xh750.webp"], "instant": true, "catch": "はじめての方も安心してどうぞ"}];</script>
+<script src="static/js/demo-data.js?v=202612020521"></script>
+</head>
+
+
+
+
+
+<body>
+
+<!-- End Google Tag Manager (noscript) MUSO共通 --><h1 class="visually-hidden">料金システム</h1>
+
+<figure class="c-bg"></figure>
+
+
+<!--サブビジュアル -->
+<div class="c-bg2-sub">
+<div class="inner-logo-wrapper-sub">
+<a href="index.html">
+<img src="https://the-madam.com/images/logo-mv.png?2" alt="" class="inner-logo-sub">
+</a>
+</div>
+</div>
+<!-- /サブビジュアル -->
+
+
+
+
+
+<!-- ヘッダー -->
+<header class="l-header">
+
+
+<!-- スマホヘッダー -->
+<div class="l-wrap">
+<div class="u-sp-db">
+<input type="checkbox" id="hamburger-check" class="c-hamburger-check">
+<label for="hamburger-check" class="c-hamburger">
+<span class="c-hamburger__lines">
+<span></span>
+<span></span>
+<span></span>
+</span>
+</label>
+<div class="l-header-sp__bg">
+<div class="l-header-sp__bg-inner">
+<div class="l-header-sp-flex">
+<div class="l-header__logo-sp u-sp-db"><a href="index.html"><img src="https://the-madam.com/images/logo_line.png" alt=""></a></div>
+</div>
+
+</div>
+</div>
+<nav class="p-spmenu">
+<ul class="p-spmenu-list">
+<li class="p-spmenu-list__item"><a href="index.html" class="p-spmenu-list__link">ホーム</a></li>
+<li class="p-spmenu-list__item"><a href="https://the-madam.com/concept.html" class="p-spmenu-list__link">コンセプト</a></li>
+<li class="p-spmenu-list__item"><a href="https://the-madam.com/news-all.html" class="p-spmenu-list__link">新着情報</a></li>
+
+<li class="p-spmenu-list__item"><a href="staff.html" class="p-spmenu-list__link">セラピスト</a></li>
+<li class="p-spmenu-list__item"><a href="schedule.html" class="p-spmenu-list__link">出勤情報</a></li>
+<li class="p-spmenu-list__item"><a href="system.html" class="p-spmenu-list__link">料金システム</a></li>
+<li class="p-spmenu-list__item"><a href="https://the-madam.com/flow.html" class="p-spmenu-list__link">ご利用方法</a></li>
+<li class="p-spmenu-list__item"><a href="https://the-madam.com/diary-list.html" class="p-spmenu-list__link">写メ日記</a></li>
+<li class="p-spmenu-list__item"><a href="https://the-madam.com/review.html" class="p-spmenu-list__link">口コミ</a></li>
+<li class="p-spmenu-list__item"><a href="https://the-madam.com/ranking.html" class="p-spmenu-list__link">ランキング</a></li>
+<li class="p-spmenu-list__item"><a href="access.html" class="p-spmenu-list__link">アクセス</a></li>
+<li class="p-spmenu-list__item"><a href="widget/book/MADAM001/" data-mn-book="1" class="p-spmenu-list__link">ご予約</a></li>
+<li class="p-spmenu-list__item"><a href="https://the-madam.com/recruit.html" class="p-spmenu-list__link">求人情報</a></li>
+</ul>
+<br>
+<br>
+<figure class="l-spmenu__logo"><a href="index.html"><img src="https://the-madam.com/images/logo-spmenu.png" alt=""></a></figure>
+<br>
+<div class="u-center"><div class="p-spmenu__txt">THE MADAM(ザ・マダム)</div>
+<p class="p-spmenu__txt">営業時間 10:00-05:00<br><a href="tel:090-8420-1856">TEL1 : 090-8420-1856</a>
+<br>
+</p>
+</div>
+<!-- 広告
+<div class="p-section__content w600 u-mt01 u-plr10">
+<div class="c-list-links__item"><a href="https://muso.me-est.com/" target="_blank"><img src="https://the-madam.com/images/btn-muso.webp" alt=""></a></div>
+</div>
+広告 -->
+<br><br><br><br><br>
+</nav>
+</div>
+</div>
+<!-- スマホヘッダー -->
+
+
+<!-- PCヘッダー -->
+<div class="l-header-up">
+<div class="l-header__inner u-pc-db-navi w1300">
+<div class="l-header__logo"><a href="index.html"><img src="https://the-madam.com/images/logo_line.png" alt=""></a></div>
+<nav class="l-header-nav">
+<div class="l-header-nav-upper">
+<div class="l-header-nav-upper-left">TEL <span>090-8420-1856</span> OPEN <span>10:00-05:00</span></div>
+
+</div>
+<ul class="l-header-nav-list">
+<li class="l-header-nav-list__item">
+<a href="index.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">HOME</span><span class="l-header-nav-list__jp">ホーム</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="https://the-madam.com/concept.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">CONCEPT</span><span class="l-header-nav-list__jp">コンセプト</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="https://the-madam.com/news-all.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">NEWS</span><span class="l-header-nav-list__jp">新着情報</span>
+</a>
+</li>
+
+<li class="l-header-nav-list__item">
+<a href="staff.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">THERAPIST</span><span class="l-header-nav-list__jp">セラピスト</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="schedule.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">SCHEDULE</span><span class="l-header-nav-list__jp">出勤情報</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="system.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">SYSTEM</span><span class="l-header-nav-list__jp">料金システム</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="https://the-madam.com/flow.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">HOW TO</span><span class="l-header-nav-list__jp">ご利用方法</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="https://the-madam.com/diary-list.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">DIARY</span><span class="l-header-nav-list__jp">写メ日記</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="https://the-madam.com/review.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">REVIEW</span><span class="l-header-nav-list__jp">口コミ</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="https://the-madam.com/ranking.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">RANKING</span><span class="l-header-nav-list__jp">ランキング</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="access.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">ACCESS</span><span class="l-header-nav-list__jp">アクセス</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="widget/book/MADAM001/" data-mn-book="1" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">RESERVE</span><span class="l-header-nav-list__jp">ご予約</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="https://the-madam.com/recruit.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">RECRUIT</span><span class="l-header-nav-list__jp">求人情報</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+<!-- /PCヘッダー -->
+
+
+</header>
+<!-- /ヘッダー -->
+
+
+
+
+<!-- メインコンテンツー -->
+<main class="l-main">
+<div class="l-container">
+
+
+
+
+<!-- ヘッダーナビ伸び縮みバージョン-->
+<nav class="l-header-nav2">
+<div class="l-container">
+<ul class="l-header-nav-list2">
+<li class="l-header-nav-list__item2"><a href="index.html" class="l-header-nav-list__link2"><span class="l-header-nav-list__maintxt2">HOME</span><span class="l-header-nav-list__subtxt2">ホーム</span></a></li>
+<li class="l-header-nav-list__item2 u-pc-db-navi"><a href="https://the-madam.com/concept.html" class="l-header-nav-list__link2"><span class="l-header-nav-list__maintxt2">CONCEPT</span><span class="l-header-nav-list__subtxt2">コンセプト</span></a></li>
+<li class="l-header-nav-list__item2 u-pc-db-navi"><a href="https://the-madam.com/news-all.html" class="l-header-nav-list__link2"><span class="l-header-nav-list__maintxt2">NEWS</span><span class="l-header-nav-list__subtxt2">新着情報</span></a></li>
+
+<li class="l-header-nav-list__item2"><a href="staff.html" class="l-header-nav-list__link2"><span class="l-header-nav-list__maintxt2">THERAPIST</span><span class="l-header-nav-list__subtxt2">セラピスト</span></a></li>
+<li class="l-header-nav-list__item2"><a href="schedule.html" class="l-header-nav-list__link2"><span class="l-header-nav-list__maintxt2">SCHEDULE</span><span class="l-header-nav-list__subtxt2">出勤情報</span></a></li>
+<li class="l-header-nav-list__item2"><a href="system.html" class="l-header-nav-list__link2"><span class="l-header-nav-list__maintxt2">SYSTEM</span><span class="l-header-nav-list__subtxt2">料金システム</span></a></li>
+<li class="l-header-nav-list__item2 u-pc-db-navi"><a href="https://the-madam.com/flow.html" class="l-header-nav-list__link2"><span class="l-header-nav-list__maintxt2">HOW TO</span><span class="l-header-nav-list__subtxt2">ご利用方法</span></a></li>
+<li class="l-header-nav-list__item2 u-pc-db-navi"><a href="https://the-madam.com/diary-list.html" class="l-header-nav-list__link2"><span class="l-header-nav-list__maintxt2">DIARY</span><span class="l-header-nav-list__subtxt2">写メ日記</span></a></li>
+<li class="l-header-nav-list__item2 u-pc-db-navi"><a href="https://the-madam.com/review.html" class="l-header-nav-list__link2"><span class="l-header-nav-list__maintxt2">REVIEW</span><span class="l-header-nav-list__subtxt2">口コミ</span></a></li>
+<li class="l-header-nav-list__item2 u-pc-db-navi"><a href="https://the-madam.com/ranking.html" class="l-header-nav-list__link2"><span class="l-header-nav-list__maintxt2">RANKING</span><span class="l-header-nav-list__subtxt2">ランキング</span></a></li>
+<li class="l-header-nav-list__item2 u-pc-db-navi"><a href="access.html" class="l-header-nav-list__link2"><span class="l-header-nav-list__maintxt2">ACCESS</span><span class="l-header-nav-list__subtxt2">アクセス</span></a></li>
+<li class="l-header-nav-list__item2 u-pc-db-navi"><a href="widget/book/MADAM001/" data-mn-book="1" class="l-header-nav-list__link2"><span class="l-header-nav-list__maintxt2">RESERVE</span><span class="l-header-nav-list__subtxt2">ご予約</span></a></li>
+<li class="l-header-nav-list__item2 u-pc-db-navi"><a href="https://the-madam.com/recruit.html" class="l-header-nav-list__link2"><span class="l-header-nav-list__maintxt2">RECRUIT</span><span class="l-header-nav-list__subtxt2">求人情報</span></a></l>
+</ul>
+</div>
+</nav>
+<!-- /ヘッダーナビ伸び縮みバージョン -->
+
+
+
+
+
+
+
+
+
+
+
+<!-- 料金システム -->
+<style>
+.system-menu__content{
+    margin-bottom: 80px;
+  margin-top: 30px;
+}
+
+.system-menu-head {
+    text-align: center;
+    width: 100%;
+    outline-offset: -5px;
+    background: linear-gradient(90deg, rgba(226, 218, 195, 1) 0%, rgba(241, 236, 233, 1) 50%, rgba(226, 218, 195, 1) 100%);
+}
+.system-menu-head:empty{
+    display: none;
+}
+.system-menu-head-ttl {
+    font-size: 2.2rem;
+    line-height: 4.2rem;
+    margin: 6px;
+      color: #6d5d38;
+}
+.system-menu-head-ttl:empty{
+    display: none;
+}
+.system-menu-head-subttl {
+    font-size: 1.4rem;
+    margin: -10px 0 6px 10px;
+        color: #6d5d38;
+	padding-bottom: 6px;
+}
+.system-menu-head-subttl:empty{
+    display: none;
+}
+.system-menu-summernote{
+    margin: 20px 0;
+}
+.system-menu-summernote:empty{
+     display: none;
+}
+.system-menu__item:not(:last-child) {
+  margin: 30px 0;
+}
+.system-menu__main {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+@media screen and (min-width: 761px) {
+  .system-menu__main {
+    font-size: 2rem;
+  }
+}
+.system-menu__main::after {
+  content: '';
+  -webkit-box-flex: 1;
+  -ms-flex: 1;
+  flex: 1;
+  border-bottom: 2px dotted #fff;
+  margin: 0 20px;
+}
+@media screen and (min-width: 761px) {
+  .system-menu__main::after {
+    margin-right: 30px;
+  }
+}
+.system-menu__left {
+    font-size: 1.9rem;
+    color: #fff;
+}
+.system-menu__left-small {
+  font-size: 1.8rem;
+}
+@media screen and (min-width: 761px) {
+  .system-menu__left {
+  }
+}
+.system-menu__right {
+  -webkit-box-ordinal-group: 1;
+  -ms-flex-order: 1;
+  order: 1;
+	text-align: right;
+  font-size: 1.9rem;
+}
+.system-menu__right-small {
+  font-size: 1.8rem;
+}
+.system-menu__desc {
+  margin: 0;
+}
+.system-add-img {
+    background-position: center center;
+    background-color: rgba(255, 255, 255, 0.0);
+    background-blend-mode: lighten;
+    background-size: cover;
+    padding-bottom: 30px;
+}
+.system-wide {
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
+    overflow: hidden;
+}
+.price-midashi {
+    font-size: 1.9rem;
+    width: 100%;
+    color: #bd9c71;
+    padding: 20px 0 5px 10px;
+    position: relative;
+    margin-bottom: -20px;
+}
+.price-midashi:before {
+    position: absolute;
+    left: 0;
+    top: 19px;
+    content: "";
+    width: 3px;
+    height: 50%;
+    background-color: #bd9c71;
+}
+/* 両方が空の場合、グラデーションを非表示にする */
+.system-menu-head:has(.system-menu-head-ttl:empty):has(.system-menu-head-subttl:empty) .original-gradient-04 {
+  display: none;
+}
+</style>
+
+
+<section class="p-section add-op">
+<div class="c-inner u-plr10">
+<header class="p-section__header">
+<div class="midashi zoomInTrigger"><div class="midashi-ttl txt_gradation">SYSTEM</div><h2 class="midashi-sub txt_gradation">料金システム</h2></div>
+</header>
+<div class="p-section add-op">
+<div class="c-inner">
+<!-- TPL:price.html -->
+<ul class="system-menu__content w800"> 
+  <div class="system-menu-head">
+   <div class="system-menu-head-ttl">コース料金</div>
+   <div class="system-menu-head-subttl"></div>
+  </div>
+  <div class="system-menu-summernote"><p>オイルをたっぷり使用したマッサージになります、心ゆくまでご堪能頂けます</p><p><br></p><p><br></p><p></p></div>
+<!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">浪漫コース70分</span>
+     <span class="system-menu__right">11,000円</span>
+    </div>
+    <p class="system-menu__desc">時間のない方にもおすすめ</p>
+   </li>
+<!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">浪漫コース90分</span>
+     <span class="system-menu__right">15,000円</span>
+    </div>
+    <p class="system-menu__desc">１番人気コース</p>
+   </li>
+<!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">浪漫コース120分</span>
+     <span class="system-menu__right">22,000円</span>
+    </div>
+    <p class="system-menu__desc"></p>
+   </li>
+<div class="price-midashi">特盛セットパック</div><!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">90分</span>
+     <span class="system-menu__right">15,000円</span>
+    </div>
+    <p class="system-menu__desc">オプション5000円分＆ディープリンパ10分込み<br>※新規フリー様限定。割引不可</p>
+   </li>
+<div class="price-midashi">延長</div><!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">30分延長</span>
+     <span class="system-menu__right">8,000円</span>
+    </div>
+    <p class="system-menu__desc"></p>
+   </li>
+  <div class="system-menu-summernote"></div>
+</ul>
+<!-- TPL:price.html -->
+<ul class="system-menu__content w800"> 
+  <div class="system-menu-head">
+   <div class="system-menu-head-ttl">その他</div>
+   <div class="system-menu-head-subttl"></div>
+  </div>
+  <div class="system-menu-summernote"></div>
+<!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">指名料</span>
+     <span class="system-menu__right">1,000円</span>
+    </div>
+    <p class="system-menu__desc"></p>
+   </li>
+<!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">本指名料</span>
+     <span class="system-menu__right">2,000円</span>
+    </div>
+    <p class="system-menu__desc"></p>
+   </li>
+<!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">オプション</span>
+     <span class="system-menu__right">1,000円〜</span>
+    </div>
+    <p class="system-menu__desc">セラピストに直接お尋ね下さい。</p>
+   </li>
+  <div class="system-menu-summernote"></div>
+</ul>
+<!-- TPL:price.html -->
+<ul class="system-menu__content w800"> 
+  <div class="system-menu-head">
+   <div class="system-menu-head-ttl">注意事項</div>
+   <div class="system-menu-head-subttl"></div>
+  </div>
+  <div class="system-menu-summernote"><p>当店はアロマオイルマッサージを行っているリラクゼーションサロンです。</p><p>医療法が定める病院や診療所・治療院や指圧。按摩マッサージ・鍼灸による施術ではございません。</p><p>また、回春マッサージや風俗的なサービスは一切ございませんので予めご了承ください。</p><p>そのような目的、強要する方のご利用は固くお断りさせて頂きます。</p><p><br></p><p>♦禁止事項</p><p>● 性的サービスの強要、誘い、お触り禁止です。</p><p>● 店外デート、個人的なお誘いまたはスカウトなどの引き抜き行為をされる方。</p><p>● ビデオカメラ、携帯電話等を使った盗聴録音盗撮行為をされる方。</p><p>● 女の子と個人的な電話番号やLINEやメールアドレスやSMSの交換をされる方はご利用禁止してます。</p><p>● 女の子に対する暴力行為、女の子が嫌がる事、もしくはそれに等しい行為をされる方。</p><p>● ストーカー行為もしくはそれに準ずる行為をされる方。</p><p>● 女の子が怖がるような暴言を吐かれる方。</p><p>● 施術前にシャワーを浴びない方。</p><p>● 18歳未満や高校生の方。</p><p>● 皮膚のご病気などある方はご利用をご遠慮ください。</p><p>● 暴力団関係者、またはそれに準ずる方。</p><p>● 同業者、またはそれに準ずる方。</p><p>● 合法、非合法にかかわらず薬物を使用されている方。</p><p>● 泥酔されている方、外国人の方。飲酒されてる方</p><p>● その他当店が不適切と判断した方は返金対応をしないで退店して頂きます。</p></div>
+  <div class="system-menu-summernote"><pre>特定商法取引に基づく表示<br>事業者名→THE MADAM<br>運営責任者→綾瀬 莉乃<br>所在地→ 千葉県千葉市中央区本千葉町３−７<br>電話番号→090-8420-1856<br>メールアドレス→<a href="mailto:themadam147@gmail.com" target="_blank" rel="noopener" draggable="false">themadam147@gmail.com</a><br>販売価格 ：料金ページをご参照ください<br>サービスの引渡し時期 ：お支払い確認後、24時間以内にお電話もしくはメールにてご案内<br>お支払い時期 ：前払いのみ<br>お支払方法 ：現金もしくはクレジットカードでのお支払い<br>返品規約 ：サービスの特性上、お支払頂きました料金のご返金には応じられません<br>その他：ご不明な点がございましたらお問合せください</pre></div>
+</ul>
+</div>
+</div>
+
+</div>
+</section>
+<!-- [DEMO] WEB予約 CTA (メンエスなう予約シート) -->
+<div class="mn-cta" data-mn-hl="WEB予約">
+<a href="widget/book/MADAM001/" data-mn-book="1"><img src="static/img/mn-icon.svg" alt="">WEB予約する</a>
+<small>24時間受付・ご希望の時間帯を送るだけ・店舗からSMSでご案内</small>
+</div>
+<!-- 料金システム -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+    </main>
+    <!-- /.l-main -->
+
+<!-- フッター -->
+<footer class="l-footer p-section--img-footer">
+<figure class="l-footer__logo"><a href="index.html"><img src="https://the-madam.com/images/logo-footer.png" alt=""></a></figure>
+<p class="l-footer__txt">
+営業時間：10:00-05:00<br>
+
+<a href="tel:090-8420-1856">TEL：090-8420-1856</a><br>
+
+</p>
+
+<!-- 広告
+<div class="p-section__content w600 u-mt01 u-plr10">
+<div class="c-list-links__item"><a href="https://muso.me-est.com/" target="_blank"><img src="https://the-madam.com/images/btn-muso.webp" alt=""></a></div>
+</div>
+広告 -->
+<!-- 著作権標示 -->
+<p class="l-footer__copyright">
+Copyright (c) 2026 THE MADAM(ザ・マダム) All Rights Reserved.<br>
+Designed by <a href="https://esthe-muso.com/" target="_blank">メンズエステホームページ制作MUSO</a>
+</p><!-- /著作権標示 -->
+</footer><!-- /フッター -->
+
+
+<!-- スマホフッターメニュー -->
+<div class="u-sp-db">
+<div class="tabnav-sp-dpn">
+<div class="tabnav-sp">
+<ul>
+<li class="tabnav-sp_top">
+<a href="tel:090-8420-1856">電話</a>
+</li>
+<li class="tabnav-sp_line">
+<a href="https://line.me/ti/p/cq8hQTwFc_">LINE</a>
+</li>
+<li class="tabnav-sp_system">
+<a href="system.html">料金</a>
+</li>
+<li class="tabnav-sp_schedule">
+<a href="schedule.html">出勤情報</a>
+</li>
+<li class="tabnav-sp_reserve">
+<a href="widget/book/MADAM001/" data-mn-book="1" class="mn-nav-book" data-mn-hl="WEB予約">予約</a>
+</li>
+<li class="tabnav-sp_recruit">
+<a href="https://the-madam.com/recruit.html">求人</a>
+</li>
+</ul>
+</div>
+</div>
+<!-- スマホフッターメニュー -->
+
+
+<script src="https://the-madam.com/manage/?res=contents//lib/fl&f=js/FlowText_1_0.js"></script><!-- 流れるテキスト -->
+<script src="https://the-madam.com/js/lib/swiper-bundle.js"></script><!-- スワイパー -->
+<script src="https://the-madam.com/js/main.min.js"></script><!-- スワイパー・流れるテキスト -->
+<script src="https://the-madam.com/js/scroll-up.js"></script><!-- スクロールアップ -->
+<script src="https://the-madam.com/js/vegas.js"></script><!-- スクロールアップ -->
+<script src="https://the-madam.com/js/main-zoom.js"></script><!-- ベガスズーム -->
+<script src="https://the-madam.com/js/3-2-3-1.js"></script><!-- フワッと -->
+
+
+<!-- [DEMO] 連携箇所の凡例 (本番設置時には不要) -->
+<style>
+  .mn-sns{border-radius:4px}
+  .mn-sns-inline{display:inline-block;vertical-align:middle;margin-left:4px;line-height:0}
+  .mn-sns-inline img{width:16px !important;height:16px !important;max-width:none;display:block;border-radius:3px}
+  .mn-sec{padding:30px 0 10px}
+  .mn-sec .mn-wrap{max-width:760px;margin:0 auto}
+  #mn-live,#mn-timeline,#mn-oshikome,#mn-gacha,#mn-banner{margin:0 auto 20px;max-width:1000px}
+  .mn-note{margin:6px 0 0;font-size:10px;color:#8a8a8a;text-align:center;letter-spacing:.5px;line-height:1.6}
+  .mn-cta{text-align:center;margin:16px 0 24px}
+  .mn-cta a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:260px;padding:14px 26px;border-radius:60px;background:linear-gradient(135deg,#dacda1,#ab9469);border-bottom:4px solid #8a7550;color:#fff;font-weight:700;font-size:15px;text-decoration:none;letter-spacing:.5px;text-shadow:0 1px 2px rgba(0,0,0,.25)}
+  .mn-cta a img{width:20px;height:20px;border-radius:4px;background:#fff}
+  .mn-cta small{display:block;margin-top:8px;font-size:11px;color:#8a8a8a}
+  .tabnav-sp li.tabnav-sp_reserve a.mn-nav-book{position:relative}
+  #mn-demo-bar{position:fixed;left:8px;bottom:70px;z-index:99999;background:rgba(20,22,30,.94);color:#fff;font:11px/1.3 -apple-system,BlinkMacSystemFont,'Hiragino Sans',sans-serif;padding:6px 8px;border-radius:12px;display:flex;align-items:center;gap:8px;box-shadow:0 4px 16px rgba(0,0,0,.3);max-width:calc(100vw - 16px)}
+  #mn-demo-bar b{color:#dacda1;font-size:10px;letter-spacing:1px;white-space:nowrap}
+  #mn-demo-bar a{color:#fff;text-decoration:none;white-space:nowrap;opacity:.85}
+  #mn-demo-bar button{appearance:none;border:1px solid #e43f75;background:transparent;color:#fff;border-radius:999px;padding:4px 9px;font:inherit;font-size:11px;white-space:nowrap}
+  body.mn-hl #mn-demo-bar button{background:#e43f75}
+  body.mn-hl [data-mn-hl]{outline:2px dashed #e43f75;outline-offset:3px;position:relative}
+  body.mn-hl [data-mn-hl]::before{content:attr(data-mn-hl);position:absolute;top:-4px;left:-4px;z-index:5;background:#e43f75;color:#fff;font:700 9px/1 -apple-system,sans-serif;padding:3px 6px;border-radius:4px;letter-spacing:.5px}
+  body.mn-hl .mn-sns-inline[data-mn-hl]::before,body.mn-hl .mn-sns-link[data-mn-hl]::before,body.mn-hl .mn-nav-book[data-mn-hl]::before{content:none}
+</style>
+<div id="mn-demo-bar">
+  <b>DEMO</b>
+  <span class="l" style="display:none">料金</span>
+  <a href="index.html">TOP</a>
+  <a href="mn/following.html">フォロー中</a>
+  <button type="button" id="mn-hl-btn">連携箇所を表示</button>
+</div>
+<script>
+(function(){
+  var on = /[?&]hl=1/.test(location.search) || localStorage.getItem('mn-hl') === '1';
+  function apply(){ document.body.classList.toggle('mn-hl', on); document.getElementById('mn-hl-btn').textContent = on ? '連携箇所を表示中' : '連携箇所を表示'; }
+  document.getElementById('mn-hl-btn').addEventListener('click', function(){ on = !on; try{localStorage.setItem('mn-hl', on ? '1' : '0');}catch(e){} apply(); });
+  apply();
+})();
+</script>
+</body>
+</html>

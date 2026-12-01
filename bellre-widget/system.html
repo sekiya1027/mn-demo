@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="format-detection" content="telephone=no">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<link rel="stylesheet" href="https://belle-re.net/css/style.css?1">
+<link rel="stylesheet" href="https://belle-re.net/css/cl-content.css">
+<link rel="stylesheet" href="https://belle-re.net/css/style-option.css?2">
+<link rel="stylesheet" href="https://belle-re.net/css/panel.css?1"><!-- パネルCSS -->
+<link rel="stylesheet" href="https://belle-re.net/css/swiper.css"><!-- スワイパーCSS -->
+<link rel="stylesheet" href="https://belle-re.net/css/vegas.min.css"><!-- ベガスズームCSS -->
+<link rel="stylesheet" href="https://belle-re.net/css/main-zoom.css"><!-- ベガスズームcss -->
+<link rel="stylesheet" href="https://belle-re.net/css/3-2-3-1.css"><!-- フワッとCSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"><!-- font-awesomeCSS -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script><!-- 【必須】ふわっと・流れるテキスト -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script><!-- パーティクル -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Montserrat:wght@100..900&display=swap" rel="stylesheet">
+
+<!-- 全ページ共通 -->
+<!--1--><link rel="stylesheet" href="https://belle-re.net/manage/?res=contents//lib/fl&f=css/load.css&dam=20260903124816">
+<link rel="stylesheet" href="https://belle-re.net/manage/?res=contents//lib/fl&f=css/IMCalendar_1_1.css">
+<link rel="stylesheet" href="https://db.esthp.com/css/default.css">
+
+<meta name="robots" content="noindex,nofollow">
+<script type="text/javascript" src="https://belle-re.net/manage/?res=contents//lib/fl&f=js/IMBasic_2_0.js&dam=20261017232238&ss=1" charset="utf-8"></script>
+<script type="text/javascript">
+IMP["WebPrefix"]="/manage";
+</script>
+
+<!-- no parametersページ共通 -->
+<title>【デモ】料金システム｜千葉メンズエステBELL Re(ベルレ)</title>
+<meta name="description" content="メンズエステBELL Re(ベルレ)の料金システムです。">
+<meta name="keywords" content="">
+<script>(function(){try{var v="202612020520";fetch("version.txt?_="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){t=t.trim();var u=new URL(location.href);if(t&&t!==v&&u.searchParams.get("mnv")!==t){u.searchParams.set("mnv",t);location.replace(u.href)}}).catch(function(){})}catch(e){}})();</script>
+<script>window.MN_DEMO_STORE={"puid": "BELLRE01", "name": "BELL Re（ベルレ）", "area": "千葉", "primary_color": "#b39a6b", "access_note": "千葉市中央区本千葉町・完全予約制", "featured": ["T9621", "T15661", "T15451"]};window.MN_DEMO_THERAPISTS=[{"id": "14231", "puid": "T14231", "name": "桜庭みお", "age": 25, "height": 156, "cup": "D", "image": "https://belle-re.net/manage/image/up/20261201140409_8124860288_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_14231.html", "images": ["https://belle-re.net/manage/image/up/20261201140409_8124860288_cast_subphoto_img_url_1_w500xh750.webp", "https://belle-re.net/manage/image/up/20261201140519_2303458440_cast_subphoto_img_url_1_w500xh750.webp", "https://belle-re.net/manage/image/up/20261201140519_2303458440_cast_subphoto_img_url_2_w500xh750.webp"], "instant": true, "catch": "今日は特に癒やしモードです🌸"}, {"id": "9621", "puid": "T9621", "name": "篠原ちか", "age": 27, "height": 153, "cup": "D", "image": "https://belle-re.net/manage/image/up/20261012142633_9287861362_cast_subphoto_img_url_0_w500xh750.webp", "sched": "10:00〜18:00", "room": "", "new": false, "link": "profile_9621.html", "images": ["https://belle-re.net/manage/image/up/20261012142633_9287861362_cast_subphoto_img_url_0_w500xh750.webp"], "instant": false, "catch": "お話し好きな方、大歓迎です"}, {"id": "15883", "puid": "T15883", "name": "雪村とうか", "age": 23, "height": 160, "cup": "H", "image": "https://belle-re.net/manage/image/up/20261201221331_5285502633_cast_subphoto_img_url_0_w500xh750.webp", "sched": "22:30〜29:00", "room": "", "new": true, "link": "profile_15883.html", "images": ["https://belle-re.net/images/icon-new.png", "https://belle-re.net/manage/image/up/20261201221331_5285502633_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261201221335_4953402633_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261201221339_5498602633_cast_subphoto_img_url_0_w500xh750.webp"], "instant": false, "catch": "強めの施術もお任せください"}, {"id": "15179", "puid": "T15179", "name": "天使かずは", "age": 25, "height": 158, "cup": "C", "image": "https://belle-re.net/manage/image/up/20261115040022_3555852739_cast_subphoto_img_url_0_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_15179.html", "images": ["https://belle-re.net/images/icon-new.png", "https://belle-re.net/manage/image/up/20261115040022_3555852739_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261115040025_3831252739_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261115040028_3907652739_cast_subphoto_img_url_0_w500xh750.webp"], "instant": true, "catch": "はじめての方も安心してどうぞ"}, {"id": "11683", "puid": "T11683", "name": "餠星あず", "age": 21, "height": 149, "cup": "E", "image": "https://belle-re.net/manage/image/up/20261022114601_338658724_cast_subphoto_img_url_0_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_11683.html", "images": ["https://belle-re.net/manage/image/up/20261022114601_338658724_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261022110942_7682854165_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261022113750_7090330792_cast_subphoto_img_url_0_w500xh750.webp"], "instant": false, "catch": "今日は特に癒やしモードです🌸"}, {"id": "15287", "puid": "T15287", "name": "令和ゆあ", "age": 18, "height": 164, "cup": "B", "image": "https://belle-re.net/manage/image/up/20261124131055_2677559886_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": true, "link": "profile_15287.html", "images": ["https://belle-re.net/images/icon-new.png", "https://belle-re.net/manage/image/up/20261124131055_2677559886_cast_subphoto_img_url_1_w500xh750.webp", "https://belle-re.net/manage/image/up/20261124131355_8381138518_cast_subphoto_img_url_1_w500xh750.webp", "https://belle-re.net/manage/image/up/20261124131355_8381138518_cast_subphoto_img_url_2_w500xh750.webp"], "instant": false, "catch": "お話し好きな方、大歓迎です"}, {"id": "15746", "puid": "T15746", "name": "桃瀬もも", "age": 21, "height": 156, "cup": "E", "image": "https://belle-re.net/manage/image/up/20261201014822_7760260812_cast_subphoto_img_url_0_w500xh750.webp", "sched": null, "room": "", "new": true, "link": "profile_15746.html", "images": ["https://belle-re.net/images/icon-new.png", "https://belle-re.net/manage/image/up/20261201014822_7760260812_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261201014933_4423940860_cast_subphoto_img_url_1_w500xh750.webp", "https://belle-re.net/manage/image/up/20261201014933_4423940860_cast_subphoto_img_url_2_w500xh750.webp"], "instant": true, "catch": "強めの施術もお任せください"}, {"id": "15661", "puid": "T15661", "name": "立花せとか", "age": 22, "height": 159, "cup": "H", "image": "https://belle-re.net/manage/image/up/20261127235503_146060123_cast_subphoto_img_url_0_w500xh750.webp", "sched": "12:00〜27:30", "room": "", "new": true, "link": "profile_15661.html", "images": ["https://belle-re.net/images/icon-new.png", "https://belle-re.net/manage/image/up/20261127235503_146060123_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261127235506_2219960123_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261127235509_2914460123_cast_subphoto_img_url_0_w500xh750.webp"], "instant": false, "catch": "はじめての方も安心してどうぞ"}, {"id": "13450", "puid": "T13450", "name": "片桐みさと", "age": 33, "height": 167, "cup": "G", "image": "https://belle-re.net/manage/image/up/20260927215744_7677160790_cast_subphoto_img_url_0_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_13450.html", "images": ["https://belle-re.net/manage/image/up/20260927215744_7677160790_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261129115834_3854257562_cast_subphoto_img_url_1_w500xh750.webp", "https://belle-re.net/manage/image/up/20261129115834_3854257562_cast_subphoto_img_url_2_w500xh750.webp"], "instant": false, "catch": "今日は特に癒やしモードです🌸"}, {"id": "14813", "puid": "T14813", "name": "霧島れな", "age": 24, "height": 157, "cup": "D", "image": "https://belle-re.net/manage/image/up/20261105004611_2299053796_cast_subphoto_img_url_0_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_14813.html", "images": ["https://belle-re.net/images/icon-new.png", "https://belle-re.net/manage/image/up/20261105004611_2299053796_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261105004614_3570653796_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261105004616_9530653796_cast_subphoto_img_url_0_w500xh750.webp"], "instant": true, "catch": "お話し好きな方、大歓迎です"}, {"id": "15451", "puid": "T15451", "name": "灰原みき", "age": 24, "height": 149, "cup": "C", "image": "https://belle-re.net/manage/image/up/20261201021850_5129258560_cast_subphoto_img_url_1_w500xh750.webp", "sched": "13:30〜21:00", "room": "", "new": true, "link": "profile_15451.html", "images": ["https://belle-re.net/images/icon-new.png", "https://belle-re.net/manage/image/up/20261201021850_5129258560_cast_subphoto_img_url_1_w500xh750.webp", "https://belle-re.net/manage/image/up/20261201021850_5129258560_cast_subphoto_img_url_2_w500xh750.webp", "https://belle-re.net/manage/image/up/20261201021850_5129258560_cast_subphoto_img_url_3_w500xh750.webp"], "instant": false, "catch": "強めの施術もお任せください"}, {"id": "15363", "puid": "T15363", "name": "鈴音かな", "age": 26, "height": 156, "cup": "E", "image": "https://belle-re.net/manage/image/up/20261118192602_8794547260_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": true, "link": "profile_15363.html", "images": ["https://belle-re.net/images/icon-new.png", "https://belle-re.net/manage/image/up/20261118192602_8794547260_cast_subphoto_img_url_1_w500xh750.webp", "https://belle-re.net/manage/image/up/20261118192602_8794547260_cast_subphoto_img_url_2_w500xh750.webp", "https://belle-re.net/manage/image/up/20261118192602_8794547260_cast_subphoto_img_url_3_w500xh750.webp"], "instant": false, "catch": "はじめての方も安心してどうぞ"}, {"id": "12333", "puid": "T12333", "name": "川名あおい", "age": 20, "height": 158, "cup": "D", "image": "https://belle-re.net/manage/image/up/20261012142608_8296261362_cast_subphoto_img_url_0_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_12333.html", "images": ["https://belle-re.net/manage/image/up/20261012142608_8296261362_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261012144504_5166559812_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261012144508_5271859812_cast_subphoto_img_url_0_w500xh750.webp"], "instant": true, "catch": "今日は特に癒やしモードです🌸"}, {"id": "12402", "puid": "T12402", "name": "南りん", "age": 22, "height": 151, "cup": "B", "image": "https://belle-re.net/manage/image/up/20261012142652_9870061362_cast_subphoto_img_url_0_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_12402.html", "images": ["https://belle-re.net/manage/image/up/20261012142652_9870061362_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261012144523_1974659812_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261012144527_4139259812_cast_subphoto_img_url_0_w500xh750.webp"], "instant": false, "catch": "お話し好きな方、大歓迎です"}, {"id": "12313", "puid": "T12313", "name": "夢見もも", "age": 22, "height": 156, "cup": "D", "image": "https://belle-re.net/manage/image/up/20261012142800_1541361362_cast_subphoto_img_url_0_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_12313.html", "images": ["https://belle-re.net/manage/image/up/20261012142800_1541361362_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261012142802_9609061362_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261012142805_4551961362_cast_subphoto_img_url_0_w500xh750.webp"], "instant": false, "catch": "強めの施術もお任せください"}, {"id": "14590", "puid": "T14590", "name": "望月うみ", "age": 22, "height": 154, "cup": "D", "image": "https://belle-re.net/manage/image/up/20261027205558_5438355260_cast_subphoto_img_url_1_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_14590.html", "images": ["https://belle-re.net/manage/image/up/20261027205558_5438355260_cast_subphoto_img_url_1_w500xh750.webp", "https://belle-re.net/manage/image/up/20261027205558_5438355260_cast_subphoto_img_url_2_w500xh750.webp", "https://belle-re.net/manage/image/up/20261027205558_5438355260_cast_subphoto_img_url_3_w500xh750.webp"], "instant": true, "catch": "はじめての方も安心してどうぞ"}, {"id": "10350", "puid": "T10350", "name": "春川りおな", "age": 20, "height": 161, "cup": "E", "image": "https://belle-re.net/manage/image/up/20261012142505_7372661362_cast_subphoto_img_url_0_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_10350.html", "images": ["https://belle-re.net/manage/image/up/20261012142505_7372661362_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261012142510_1082861362_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261012142514_6778761362_cast_subphoto_img_url_0_w500xh750.webp"], "instant": false, "catch": "今日は特に癒やしモードです🌸"}, {"id": "12915", "puid": "T12915", "name": "花咲ゆき", "age": 19, "height": 161, "cup": "E", "image": "https://belle-re.net/manage/image/up/20261012144422_8716659812_cast_subphoto_img_url_0_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_12915.html", "images": ["https://belle-re.net/manage/image/up/20261012144422_8716659812_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261012141913_994859984_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261012144425_5118159812_cast_subphoto_img_url_0_w500xh750.webp"], "instant": false, "catch": "お話し好きな方、大歓迎です"}, {"id": "11621", "puid": "T11621", "name": "朝比奈ひな", "age": 19, "height": 158, "cup": "C", "image": "https://belle-re.net/manage/image/up/20261012142715_8659061362_cast_subphoto_img_url_0_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_11621.html", "images": ["https://belle-re.net/manage/image/up/20261012142715_8659061362_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261012142720_427161362_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261012142723_1277261362_cast_subphoto_img_url_0_w500xh750.webp"], "instant": true, "catch": "強めの施術もお任せください"}, {"id": "9622", "puid": "T9622", "name": "二羽ゆうか", "age": 21, "height": 161, "cup": "E", "image": "https://belle-re.net/manage/image/up/20261012142734_7904061362_cast_subphoto_img_url_0_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_9622.html", "images": ["https://belle-re.net/manage/image/up/20261012142734_7904061362_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261012144539_6085559812_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261012144542_5217959812_cast_subphoto_img_url_0_w500xh750.webp"], "instant": false, "catch": "はじめての方も安心してどうぞ"}, {"id": "11674", "puid": "T11674", "name": "白石ゆり", "age": 23, "height": 160, "cup": "D", "image": "https://belle-re.net/manage/image/up/20261012142526_9845361362_cast_subphoto_img_url_0_w500xh750.webp", "sched": null, "room": "", "new": false, "link": "profile_11674.html", "images": ["https://belle-re.net/manage/image/up/20261012142526_9845361362_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261012142531_2193461362_cast_subphoto_img_url_0_w500xh750.webp", "https://belle-re.net/manage/image/up/20261012142535_6841361362_cast_subphoto_img_url_0_w500xh750.webp"], "instant": false, "catch": "今日は特に癒やしモードです🌸"}];</script>
+<script src="static/js/demo-data.js?v=202612020520"></script>
+</head>
+
+
+
+
+
+<body class="body-fadein">
+<h1 class="visually-hidden">料金システム</h1>
+
+<figure class="c-bg"></figure>
+
+
+<!--サブビジュアル -->
+<div class="c-bg2-sub">
+<!-- PCヘッダー -->
+<div class="l-header">
+<div class="l-header__inner u-pc-db-navi w1300">
+<div class="l-header__logo"><a href="index.html"><img src="https://belle-re.net/images/logo_line.png?2" alt=""></a></div>
+<nav class="l-header-nav">
+
+<ul class="l-header-nav-list">
+<li class="l-header-nav-list__item">
+<a href="https://belle-re.net/news-all.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">NEWS</span><span class="l-header-nav-list__jp">新着情報</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="coupon.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">COUPON</span><span class="l-header-nav-list__jp">クーポン</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="staff.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">THERAPIST</span><span class="l-header-nav-list__jp">セラピスト一覧</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="schedule.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">SCHEDULE</span><span class="l-header-nav-list__jp">出勤情報</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="system.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">SYSTEM</span><span class="l-header-nav-list__jp">料金システム</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="https://belle-re.net/diary-list.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">DIARY</span><span class="l-header-nav-list__jp">写メ日記</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="https://belle-re.net/review.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">REVIEW</span><span class="l-header-nav-list__jp">レビュー</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="https://belle-re.net/ranking.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">RANKING</span><span class="l-header-nav-list__jp">ランキング</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="access.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">ACCESS</span><span class="l-header-nav-list__jp">アクセス</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="widget/book/BELLRE01/" data-mn-book="1" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">RESERVE</span><span class="l-header-nav-list__jp">ご予約</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a rel="nofollow" href="https://kanto.qzin.jp/bellere/?v=official" target="_blank" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">RECRUIT</span><span class="l-header-nav-list__jp">求人情報</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+<!-- /PCヘッダー -->
+</div>
+<!-- /サブビジュアル -->
+
+
+
+
+
+<!-- ヘッダー -->
+<header class="l-header">
+
+
+<!-- スマホヘッダー -->
+<div class="l-wrap">
+<div class="u-sp-db">
+<input type="checkbox" id="hamburger-check" class="c-hamburger-check">
+<label for="hamburger-check" class="c-hamburger">
+<span class="c-hamburger__lines">
+<span></span>
+<span></span>
+<span></span>
+</span>
+</label>
+<div class="l-header-sp__bg-sub">
+<div class="l-header-sp__bg-inner">
+<div class="l-header-sp-flex">
+<div class="l-header__logo-sp u-sp-db"><a href="index.html"><img src="https://belle-re.net/images/logo_line.png?2" alt=""></a></div>
+</div>
+
+</div>
+</div>
+<nav class="p-spmenu">
+<ul class="p-spmenu-list">
+<li class="p-spmenu-list__item"><a href="index.html" class="p-spmenu-list__link">ホーム</a></li>
+<li class="p-spmenu-list__item"><a href="https://belle-re.net/news-all.html" class="p-spmenu-list__link">新着情報</a></li>
+<li class="p-spmenu-list__item"><a href="coupon.html" class="p-spmenu-list__link">クーポン</a></li>
+<li class="p-spmenu-list__item"><a href="staff.html" class="p-spmenu-list__link">セラピスト一覧</a></li>
+<li class="p-spmenu-list__item"><a href="schedule.html" class="p-spmenu-list__link">出勤情報</a></li>
+<li class="p-spmenu-list__item"><a href="system.html" class="p-spmenu-list__link">料金システム</a></li>
+<li class="p-spmenu-list__item"><a href="https://belle-re.net/diary-list.html" class="p-spmenu-list__link">写メ日記</a></li>
+<li class="p-spmenu-list__item"><a href="https://belle-re.net/review.html" class="p-spmenu-list__link">レビュー</a></li>
+<li class="p-spmenu-list__item"><a href="https://belle-re.net/ranking.html" class="p-spmenu-list__link">ランキング</a></li>
+<li class="p-spmenu-list__item"><a href="access.html" class="p-spmenu-list__link">アクセス</a></li>
+<li class="p-spmenu-list__item"><a href="widget/book/BELLRE01/" data-mn-book="1" class="p-spmenu-list__link">ご予約</a></li>
+<li class="p-spmenu-list__item"><a rel="nofollow" href="https://kanto.qzin.jp/bellere/?v=official" target="_blank" class="p-spmenu-list__link">求人情報</a></li>
+</ul>
+<br>
+<br>
+<figure class="l-spmenu__logo"><a href="index.html"><img src="https://belle-re.net/images/logo-spmenu.png?2" alt=""></a></figure>
+<br>
+<div class="u-center"><div class="p-spmenu__txt">BELL Re(ベルレ)</div>
+<p class="p-spmenu__txt">営業時間 10:00 - 05:00<br><a href="tel:070-6962-1644">TEL : 070-6962-1644</a>
+
+</p>
+</div>
+<!-- 広告 -->
+<div class="p-section__content w600 u-mt01 u-plr10">
+<div class="c-list-links__item"><a href="https://esthe-muso.com/" target="_blank"><img src="https://belle-re.net/images/btn-muso.webp" alt=""></a></div>
+</div>
+<!-- 広告 -->
+<br><br><br><br><br>
+</nav>
+</div>
+</div>
+<!-- スマホヘッダー -->
+
+
+<!-- PCヘッダー -->
+<div class="l-header-up">
+<div class="l-header__inner u-pc-db-navi w1300">
+<div class="l-header__logo"><a href="index.html"><img src="https://belle-re.net/images/logo_line.png?2" alt=""></a></div>
+<nav class="l-header-nav">
+
+<ul class="l-header-nav-list">
+<li class="l-header-nav-list__item">
+<a href="https://belle-re.net/news-all.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">NEWS</span><span class="l-header-nav-list__jp">新着情報</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="coupon.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">COUPON</span><span class="l-header-nav-list__jp">クーポン</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="staff.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">THERAPIST</span><span class="l-header-nav-list__jp">セラピスト一覧</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="schedule.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">SCHEDULE</span><span class="l-header-nav-list__jp">出勤情報</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="system.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">SYSTEM</span><span class="l-header-nav-list__jp">料金システム</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="https://belle-re.net/diary-list.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">DIARY</span><span class="l-header-nav-list__jp">写メ日記</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="https://belle-re.net/review.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">REVIEW</span><span class="l-header-nav-list__jp">レビュー</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="https://belle-re.net/ranking.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">RANKING</span><span class="l-header-nav-list__jp">ランキング</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="access.html" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">ACCESS</span><span class="l-header-nav-list__jp">アクセス</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a href="widget/book/BELLRE01/" data-mn-book="1" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">RESERVE</span><span class="l-header-nav-list__jp">ご予約</span>
+</a>
+</li>
+<li class="l-header-nav-list__item">
+<a rel="nofollow" href="https://kanto.qzin.jp/bellere/?v=official" target="_blank" class="l-header-nav-list__link">
+<span class="l-header-nav-list__en">RECRUIT</span><span class="l-header-nav-list__jp">求人情報</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+<!-- /PCヘッダー -->
+
+
+</header>
+<!-- /ヘッダー -->
+
+
+
+
+<!-- メインコンテンツー -->
+<main class="l-main">
+<div class="l-container">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 料金システム -->
+<style>
+.system-menu__content{
+    margin-bottom: 80px;
+  margin-top: 30px;
+}
+
+.system-menu-head {
+    text-align: center;
+    width: 100%;
+}
+.system-menu-head:empty{
+    display: none;
+}
+.system-menu-head-ttl {
+    font-size: 2.2rem;
+    line-height: 4.2rem;
+    margin: 6px;
+    color: #333;
+}
+.system-menu-head-ttl:empty{
+    display: none;
+}
+.system-menu-head-subttl {
+    font-size: 1.4rem;
+margin: -10px 0 6px 0;
+        color: #6d5d38;
+	padding-bottom: 6px;
+}
+.system-menu-head-subttl:empty{
+    display: none;
+}
+.system-menu-summernote{
+    margin: 20px 0;
+}
+.system-menu-summernote:empty{
+     display: none;
+}
+.system-menu__item:not(:last-child) {
+  margin: 30px 0;
+}
+.system-menu__main {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+@media screen and (min-width: 761px) {
+  .system-menu__main {
+    font-size: 2rem;
+  }
+}
+.system-menu__main::after {
+content: '';
+    -webkit-box-flex: 1;
+    -ms-flex: 1;
+    flex: 1;
+    border-bottom: 2px dotted #333;
+    margin: 0 20px;
+}
+@media screen and (min-width: 761px) {
+  .system-menu__main::after {
+    margin-right: 30px;
+  }
+}
+.system-menu__left {
+    padding-right: 5px;
+    font-size: 1.9rem;
+}
+.system-menu__left-small {
+  font-size: 1.8rem;
+}
+@media screen and (min-width: 761px) {
+  .system-menu__left {
+    padding-right: 50px;
+  }
+}
+.system-menu__right {
+  -webkit-box-ordinal-group: 1;
+  -ms-flex-order: 1;
+  order: 1;
+	text-align: right;
+  font-size: 1.9rem;
+}
+.system-menu__right-small {
+  font-size: 1.8rem;
+}
+.system-menu__desc {
+margin: 0;
+color: #6d5d38;
+}
+.system-add-img {
+    background-position: center center;
+    background-color: rgba(255, 255, 255, 0.0);
+    background-blend-mode: lighten;
+    background-size: cover;
+    padding-bottom: 30px;
+}
+.system-wide {
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
+    overflow: hidden;
+}
+.price-midashi {
+    font-size: 1.9rem;
+    width: 100%;
+    color: #6d5d38;
+    padding: 20px 0 5px 10px;
+    position: relative;
+    margin-bottom: -20px;
+}
+.price-midashi:before {
+    position: absolute;
+    left: 0;
+    top: 19px;
+    content: "";
+    width: 3px;
+    height: 50%;
+    background-color: #6d5d38;
+}
+</style>
+
+
+<section class="p-section add-op">
+<div class="c-inner u-plr10">
+<header class="p-section__header">
+<div class="midashi fadeUpTrigger"><div class="midashi-ttl txt_gradation">SYSTEM</div><h2 class="midashi-sub txt_gradation">料金システム</h2></div>
+</header>
+<div class="p-section add-op">
+<div class="c-inner">
+<!-- TPL:price.html -->
+<ul class="system-menu__content w800"> 
+  <div class="system-menu-head">
+   <div class="system-menu-head-ttl">ﾟ･*:.｡.集中コース.｡.:*･゜</div>
+   <div class="system-menu-head-subttl">ﾟ･*:.｡.当店オリジナル。心に響かせる癒し施術.｡.:*･゜</div>
+  </div>
+  <div class="system-menu-summernote"><p style="text-align: center; "><br></p><p></p></div>
+<!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">60分</span>
+     <span class="system-menu__right">11,000円</span>
+    </div>
+    <p class="system-menu__desc">集中リンパ流し・極液込み</p>
+   </li>
+<!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">90分</span>
+     <span class="system-menu__right">16,000円</span>
+    </div>
+    <p class="system-menu__desc">集中リンパ流し・極液込み</p>
+   </li>
+<!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">120分</span>
+     <span class="system-menu__right">22,000円</span>
+    </div>
+    <p class="system-menu__desc">集中リンパ流し・極液込み</p>
+   </li>
+<div class="price-midashi">延長</div><!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">20分延長</span>
+     <span class="system-menu__right">5,000円</span>
+    </div>
+    <p class="system-menu__desc"></p>
+   </li>
+  <div class="system-menu-summernote"><p style="text-align: center;"><b>①術前シャワー</b></p><p style="text-align: center;">施術の前にシャワーを浴び、お身体を清めていただきます。</p><p style="text-align: center;"><br></p><p style="text-align: center;">↓↓↓↓</p><p style="text-align: center;"><br></p><p style="text-align: center;"><b>②お着換え</b></p><p style="text-align: center;">指定の衣装にお着換え後、施術マットにご案内いたします。</p><p style="text-align: center;"><br></p><p style="text-align: center;">↓↓↓↓</p><p style="text-align: center;"><br></p><p style="text-align: center;"><b>③ドライ施術</b></p><p style="text-align: center;">オイルトリートメントの時間を多く確保するために</p><p style="text-align: center;">集中コースではこちらのドライ施術を</p><p style="text-align: center;"><b>【平均よりもより短い時間】</b>で行わせていただきます。</p><p style="text-align: center;"><br></p><p style="text-align: center;">↓↓↓↓</p><p style="text-align: center;"><br></p><p style="text-align: center;"><b>④オイル施術</b></p><p style="text-align: center;">特別ストレッチや極液を使った<b>【当店こだわりの施術】</b>となります。</p><p style="text-align: center;">集中リンパ流しが込みとなるオススメコースとなります。</p><p style="text-align: center;">激戦区千葉エリアでもなかなか味わえないほど考え尽くされた施術内容を、五感を解き放ちご体感ください。</p><p style="text-align: center;"><br></p><p style="text-align: center;">↓↓↓↓</p><p style="text-align: center;"><br></p><p style="text-align: center;"><b>⑤術後シャワー</b></p><p style="text-align: center;">施術後はシャワールームにて</p><p style="text-align: center;">身体に付着したオイルを流していただきお帰りください。</p><ul class="wp-block-list" style="margin: 0px 0px 16.48px; letter-spacing: 0.025em; line-height: 1.8; color: rgb(62, 62, 62); font-family: 游ゴシック, &quot;Yu Gothic&quot;, 游ゴシック体, YuGothic, &quot;Hiragino Kaku Gothic ProN&quot;, Meiryo, sans-serif; font-size: 16.48px;"><li style="margin: 11.536px 0px; padding: 0px 0px 0px 1.35em; text-align: center; position: relative;">✦・┈水溶性オイルを採用┈ ・✦</li><li style="margin: 11.536px 0px; padding: 0px 0px 0px 1.35em; text-align: center; position: relative;">オイルはシャワーで流しやすい仕様となります。</li><li style="margin: 11.536px 0px; padding: 0px 0px 0px 1.35em; text-align: center; position: relative;">ボディソープの香りが気になるお客様でも、お湯でサッと流しやすいものでございますのでご安心ください。</li></ul></div>
+</ul>
+<!-- TPL:price.html -->
+<ul class="system-menu__content w800"> 
+  <div class="system-menu-head">
+   <div class="system-menu-head-ttl">ﾟ･*:.｡.ダイヤモンドコース.｡.:*･゜</div>
+   <div class="system-menu-head-subttl">ご新規様限定</div>
+  </div>
+  <div class="system-menu-summernote"><p class="isSelectedEnd" style="text-align: center; "><br></p></div>
+<!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">90分</span>
+     <span class="system-menu__right">21,000円</span>
+    </div>
+    <p class="system-menu__desc"></p>
+   </li>
+  <div class="system-menu-summernote"><p style="border-width: 0px; font-variant-numeric: inherit; font-variant-east-asian: inherit; font-variant-alternates: inherit; font-variant-position: inherit; font-variant-emoji: inherit; font-stretch: inherit; line-height: inherit; font-family: 游明朝, &quot;Yu Mincho&quot;, YuMincho, &quot;Hiragino Mincho ProN&quot;, &quot;Hiragino Mincho Pro&quot;, HGS明朝E, メイリオ, Meiryo, serif; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inherit; font-feature-settings: inherit; font-variation-settings: inherit; font-language-override: inherit; vertical-align: baseline;"></p><div style="text-align: center;"><div><font color="#000000">☆とろとろオイル増量</font></div><div><font color="#000000">☆ドキドキ衣装</font></div><div><font color="#000000">☆集中リンパ流し</font></div><div><font color="#000000">☆更にOPも込みとなった贅沢セット♪</font></div><div><font color="#000000"><br></font></div><div><font color="#000000">※ご予約の際に「ダイヤモンド」とお伝えください。</font></div><div><font color="#000000">※ご指名の場合は、別途指名料を頂戴しております。</font></div></div><p></p><p></p></div>
+</ul>
+<!-- TPL:price.html -->
+<ul class="system-menu__content w800"> 
+  <div class="system-menu-head">
+   <div class="system-menu-head-ttl">ﾟ･*:.｡.オプション.｡.:*･゜</div>
+   <div class="system-menu-head-subttl"></div>
+  </div>
+  <div class="system-menu-summernote"></div>
+<div class="price-midashi"></div><!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">オプション</span>
+     <span class="system-menu__right">5,000円～</span>
+    </div>
+    <p class="system-menu__desc">セラピストに直接お尋ねください。</p>
+   </li>
+  <div class="system-menu-summernote"><p style="text-align: center; ">※当店は風俗店ではないため、性的サービスは行っておりません事をご承知おきください。</p></div>
+</ul>
+<!-- TPL:price.html -->
+<ul class="system-menu__content w800"> 
+  <div class="system-menu-head">
+   <div class="system-menu-head-ttl">ﾟ･*:.｡.指名料.｡.:*･゜</div>
+   <div class="system-menu-head-subttl">ﾟ･*:.｡.ご指名のセラピストによって指名料が異なります.｡.:*･゜</div>
+  </div>
+  <div class="system-menu-summernote"></div>
+<!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">フリー</span>
+     <span class="system-menu__right">0円</span>
+    </div>
+    <p class="system-menu__desc">セラピスト指名なしでのご案内も可能となります。</p>
+   </li>
+<!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">★指名料</span>
+     <span class="system-menu__right">0円</span>
+    </div>
+    <p class="system-menu__desc">入店１か月以内などのセラピストは指名料無料となります。</p>
+   </li>
+<!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">★★指名料</span>
+     <span class="system-menu__right">1,000円</span>
+    </div>
+    <p class="system-menu__desc">当店こだわり施術を問題なく行えるセラピストの指名料金となります。</p>
+   </li>
+<!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">★★★指名料</span>
+     <span class="system-menu__right">2,000円</span>
+    </div>
+    <p class="system-menu__desc">当店こだわり施術をマスターし、厳格な審査を通過したセラピストの指名料金となります。</p>
+   </li>
+<!-- TPL:price-table.html -->
+<li class="system-menu__item">
+    <div class="system-menu__main">
+     <span class="system-menu__left">本指名料</span>
+     <span class="system-menu__right">1,000円</span>
+    </div>
+    <p class="system-menu__desc">特定のセラピスト2回目以降の場合はコチラの料金が指名料に上乗せとなります。<br>本指名様は割引き併用不可の場合がありますので一度ご確認ください。</p>
+   </li>
+  <div class="system-menu-summernote"><p style="text-align: center; "><b><font color="#000000" style="background-color: rgb(255, 255, 0);">指名料の違い「★バッジの数」は、在籍ページにてご確認いただけます。</font></b></p></div>
+</ul>
+<!-- TPL:price.html -->
+<ul class="system-menu__content w800"> 
+  <div class="system-menu-head">
+   <div class="system-menu-head-ttl">ﾟ･*:.｡.注意事項.｡.:*･゜</div>
+   <div class="system-menu-head-subttl"></div>
+  </div>
+  <div class="system-menu-summernote"><div style="text-align: left;"><span style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">当店はアロマオイルマッサージのみを行っているリラクゼーションサロンです。</span><span style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;"><br></span></div><div style="text-align: left;"><span style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">医療法が定める病院や診療所・治療院・按摩マッサージ・鍼灸による施術所ではございません。</span><span style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;"><br></span></div><div style="text-align: left;"><span style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">また、回春マッサージや風俗的なサービスは一切ございませんので予めご了承ください。そのような目的、強要する方のご利用は固くお断りさせて頂きます。</span></div><ul class="system-menu__content w800" style="margin: 30px 0px 80px; max-width: 800px; margin-inline: auto;"><div class="system-menu-summernote" style="margin: 20px 0px;"><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;"><br></p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">・18歳未満の方</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">・心臓疾患・伝染病・感染症(水虫・性病)にかかっている方</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">・発熱されている方</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">・お酒を沢山飲まれている方、泥酔されている方</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">・半年以内に手術を受けた方</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">・同業者、薬物使用者、暴力団関係者、またはそれに付随する方</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">・下記の禁止事項をお守り頂けない方</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">また医療目的の按摩・マッサージ治療院ではございませんので予めご了承下さいませ。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">・施術後に痛みや体調不良、皮膚トラブル等が出ましても当店では一切の責任を負いかねますので何卒ご了承ください。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">・高血圧、心臓病などの疾患をお持ちの方、重い疾患をお持ちの方は医師の判断の下またはご自身のご判断にてご利用をお願い致します。当店では一切の責任を負いかねますのでご納得の上ご利用くださいませ。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">・店内にて貴重品は自己管理でお願い致します。紛失等に関しまして責任を負いかねますのでご了承下さい。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">禁止事項</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">セラピストが最高のサービスを出来るよう、以下のご注意事項をお守り頂きますようお願い申し上げます。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">下記事項をご確認、同意の上ご利用下さい。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;"><br></p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">1．当店は風俗系マッサージ、回春エステ店ではございません。また、回春マッサージ等の法令及び公序良俗に反するような行為も一切行っておりません。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">2．性的サービスはいかなる場合も一切行っておりません。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">3．医療行為を目的としたマッサージ店ではありません。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">4．未成年者・暴力団関係者・刺青のある方・薬物使用者・泥酔者のご利用もお断りさせて頂きます。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">5．セラピストへのボディータッチ・性的サービスの強要は禁止です。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">6．セラピストへの痴漢行為、言葉でのセクハラ行為、ストーカー行為、店外への誘いは禁止です。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">7．ビデオカメラ・カメラ付携帯・等の機器による撮影等一切禁止です。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">8．同業者および準ずる方のスカウト行為、勧誘など固くお断りさせて頂いております。セラピストが施術続行不可能と判断した場合、直ちに施術を中止し、ご退出頂く場合がございます。 その際の料金のご返金は致しかねますのでご了承下さい。また、その後のご利用を一切ご遠慮頂くこともございますので、予めご了承頂きますよう重ねてお願い申し上げます。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;"><br></p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;"><br></p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;"><br></p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">無断及び無言キャンセルに関して他のお客様のご利用機会の損失に繋がった場合は、その際の発生金額を請求させていただきます。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">・1度でも無断キャンセルされた方は、今後一切当店のご利用が出来かねますのでご了承下さいませ。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">・度重なるご予約のご変更や当日キャンセルなどされる方は、今後ご予約を承ることが出来兼ねますことご了承下さいませ。・入室後に短いコースへの変更は出来かねます。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">（セラピストのお給料に関わる事ですのでご理解をお願い致します）</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">逆に長いコースへの変更は入室10分以内にお申し付け頂ければ、後のご予約などに差し支えない場合は可能となります。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;"><br></p><p style="text-align: center; font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;">※当店は法律事務所と顧問契約を行っております。</p><p style="font-family: Montserrat, &quot;BIZ UDPGothic&quot;, 　sans-serif; letter-spacing: 0.5px;"><br></p><pre style="letter-spacing: 0.5px; font-family: monospace, monospace;"><div style="text-align: center;"><span style="color: rgb(0, 0, 0);">特定商法取引に基づく表示</span></div><font color="#000000"><div style="text-align: center;">事業者名→BELL Re～ベルレ～</div><div style="text-align: center;">運営責任者→石井竜馬</div><div style="text-align: center;">所在地→ 千葉県千葉市中央区本千葉町３−７</div><div style="text-align: center;">電話番号→070-6962-1644</div><div style="text-align: center;">メールアドレス→bellre7000@gmail.com</div><div style="text-align: center;">販売価格 ：料金ページをご参照ください</div><div style="text-align: center;">サービスの引渡し時期 ：お支払い確認後、24時間以内にお電話もしくはメールにてご案内</div><div style="text-align: center;">お支払い時期 ：前払いのみ</div><div style="text-align: center;">お支払方法 ：現金もしくはクレジットカードでのお支払い</div><div style="text-align: center;">返品規約 ：サービスの特性上、お支払頂きました料金のご返金には応じられません</div><div style="text-align: center;">その他：ご不明な点がございましたらお問合せください</div></font></pre></div></ul></div>
+  <div class="system-menu-summernote"></div>
+</ul>
+</div>
+</div>
+
+</div>
+</section>
+<!-- 料金システム -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+    </main>
+    <!-- /.l-main -->
+
+<!-- [DEMO] WEB予約 CTA (メンエスなう予約シート) -->
+<div class="mn-cta" data-mn-hl="WEB予約">
+<a href="widget/book/BELLRE01/" data-mn-book="1"><img src="static/img/mn-icon.svg" alt="">WEB予約する</a>
+<small>24時間受付・ご希望の時間帯を送るだけ・店舗からSMSでご案内</small>
+</div>
+<!-- フッター -->
+<footer class="l-footer p-section--img-footer">
+<figure class="l-footer__logo"><a href="index.html"><img src="https://belle-re.net/images/logo-footer.png?2" alt=""></a></figure>
+<p class="l-footer__txt">
+営業時間：10:00 - 05:00<br>
+
+<a href="tel:070-6962-1644">TEL：070-6962-1644</a><br>
+
+
+</p>
+
+<!-- 広告 -->
+<div class="p-section__content w600 u-mt01 u-plr10">
+<div class="c-list-links__item"><a href="https://esthe-muso.com/" target="_blank"><img src="https://belle-re.net/images/btn-muso.webp" alt=""></a></div>
+</div>
+<!-- 広告 -->
+<!-- 著作権標示 -->
+<p class="l-footer__copyright">
+Copyright (c) 2025 BELL Re(ベルレ) All Rights Reserved.<br>
+Designed by <a href="https://esthe-muso.com/" target="_blank">メンズエステホームページ制作MUSO</a>
+</p><!-- /著作権標示 -->
+</footer><!-- /フッター -->
+
+
+<!-- コンタクトボタン -->
+<div class="bottom_nav__wrapper">
+<div class="bottom-coupon-sp">
+<a href="coupon.html">
+<img src="https://belle-re.net/images/icon-coupon.png" alt="クーポン" class="footer_couponicon">
+</a>
+</div>
+<div class="bottom_nav">
+<a href="tel:070-6962-1644" class="bottom_nav_01">
+<img src="https://belle-re.net/images/icon_footer_tel.webp" alt="電話予約" class="footer_icon"><br>TEL予約
+</a>
+
+<a href="widget/book/BELLRE01/" data-mn-book="1" class="bottom_nav_02 mn-nav-book" data-mn-hl="WEB予約">
+<img src="https://belle-re.net/images/icon_footer_web.webp" alt="ネット予約" class="footer_icon"><br>ネット予約
+</a>
+<a href="https://line.me/ti/p/RFu-GYchGa" class="bottom_nav_03">
+<img src="https://belle-re.net/images/icon_footer_line.webp" alt="LINE予約" class="footer_icon"><br>
+LINE登録</a>
+</div>
+</div><!-- /コンタクトボタン -->
+
+
+<script src="https://belle-re.net/manage/?res=contents//lib/fl&f=js/FlowText_1_0.js"></script><!-- 流れるテキスト -->
+<script src="https://belle-re.net/js/lib/swiper-bundle.js"></script><!-- スワイパー -->
+<script src="https://belle-re.net/js/main.min.js"></script><!-- スワイパー・流れるテキスト -->
+<script src="https://belle-re.net/js/scroll-up.js"></script><!-- スクロールアップ -->
+<script src="https://belle-re.net/js/vegas.js"></script><!-- スクロールアップ -->
+<script src="https://belle-re.net/js/main-zoom.js"></script><!-- ベガスズーム -->
+<script src="https://belle-re.net/js/3-2-3-1.js"></script><!-- フワッと -->
+
+
+<!-- [DEMO] 連携箇所の凡例 (本番設置時には不要) -->
+<style>
+  .mn-sns{border-radius:4px}
+  .mn-sns-inline{display:inline-block;vertical-align:middle;margin-left:4px;line-height:0}
+  .mn-sns-inline img{width:16px !important;height:16px !important;max-width:none;display:block;border-radius:3px}
+  .mn-sec{padding:30px 0 10px}
+  .mn-sec .mn-wrap{max-width:760px;margin:0 auto}
+  #mn-live,#mn-timeline,#mn-oshikome,#mn-gacha,#mn-banner{margin:0 auto 20px;max-width:1000px}
+  .mn-note{margin:6px 0 0;font-size:10px;color:#8a8a8a;text-align:center;letter-spacing:.5px;line-height:1.6}
+  .mn-cta{text-align:center;margin:16px 0 24px}
+  .mn-cta a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:260px;padding:14px 26px;border-radius:60px;background:linear-gradient(135deg,#c9b48a,#9e8c73);border-bottom:4px solid #7d6c55;color:#fff !important;font-weight:700;font-size:15px;text-decoration:none;letter-spacing:.5px}
+  .mn-cta a img{width:20px;height:20px;border-radius:4px;background:#fff}
+  .mn-cta small{display:block;margin-top:8px;font-size:11px;color:#8a8a8a}
+  #mn-demo-bar{position:fixed;left:8px;bottom:70px;z-index:99999;background:rgba(20,22,30,.94);color:#fff;font:11px/1.3 -apple-system,BlinkMacSystemFont,'Hiragino Sans',sans-serif;padding:6px 8px;border-radius:12px;display:flex;align-items:center;gap:8px;box-shadow:0 4px 16px rgba(0,0,0,.3);max-width:calc(100vw - 16px)}
+  #mn-demo-bar b{color:#e6cf9c;font-size:10px;letter-spacing:1px;white-space:nowrap}
+  #mn-demo-bar a{color:#fff;text-decoration:none;white-space:nowrap;opacity:.85}
+  #mn-demo-bar button{appearance:none;border:1px solid #e43f75;background:transparent;color:#fff;border-radius:999px;padding:4px 9px;font:inherit;font-size:11px;white-space:nowrap}
+  body.mn-hl #mn-demo-bar button{background:#e43f75}
+  body.mn-hl [data-mn-hl]{outline:2px dashed #e43f75;outline-offset:3px;position:relative}
+  body.mn-hl [data-mn-hl]::before{content:attr(data-mn-hl);position:absolute;top:-4px;left:-4px;z-index:5;background:#e43f75;color:#fff;font:700 9px/1 -apple-system,sans-serif;padding:3px 6px;border-radius:4px;letter-spacing:.5px}
+  body.mn-hl .mn-sns-inline[data-mn-hl]::before,body.mn-hl .mn-sns-link[data-mn-hl]::before,body.mn-hl .mn-nav-book[data-mn-hl]::before{content:none}
+</style>
+<div id="mn-demo-bar">
+  <b>DEMO</b>
+  <span class="l" style="display:none">料金</span>
+  <a href="index.html">TOP</a>
+  <a href="mn/following.html">フォロー中</a>
+  <button type="button" id="mn-hl-btn">連携箇所を表示</button>
+</div>
+<script>
+(function(){
+  var on = /[?&]hl=1/.test(location.search) || localStorage.getItem('mn-hl') === '1';
+  function apply(){ document.body.classList.toggle('mn-hl', on); document.getElementById('mn-hl-btn').textContent = on ? '連携箇所を表示中' : '連携箇所を表示'; }
+  document.getElementById('mn-hl-btn').addEventListener('click', function(){ on = !on; try{localStorage.setItem('mn-hl', on ? '1' : '0');}catch(e){} apply(); });
+  apply();
+})();
+</script>
+</body>
+</html>
