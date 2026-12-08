@@ -244,6 +244,20 @@
   .trow .thd { display: flex; align-items: center; gap: 9px; padding: 10px 12px 8px; border-bottom: 1px solid var(--bd); background: var(--card); box-shadow: inset 4px 0 0 var(--p); }
   .trow .thd img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; object-position: 50% 20%; flex: none; }
   .trow .thd b { display: block; font-size: 13px; } .trow .thd small { display: block; font-size: 10px; color: var(--mu); }
+  .gr .chev, .face .chev { font-size: 12px; color: var(--mu); transition: transform .3s; }
+  .gr .chev { flex: none; margin-left: 2px; }
+  .face .chev { position: absolute; right: 8px; top: 6px; width: 22px; height: 22px; border-radius: 50%; background: rgba(10,15,29,.55); color: #fff; display: flex; align-items: center; justify-content: center; }
+  .gr.tl-open { background: var(--bg2); } .gr.tl-open .chev, .face.tl-open .chev { transform: rotate(180deg); }
+  .face.tl-open { outline: 2px solid var(--p); outline-offset: 1px; }
+  .trow .thd.tpf { align-items: flex-start; gap: 12px; padding: 12px; }
+  .tpf .big { width: 108px; aspect-ratio: 3 / 4; height: auto; border-radius: 12px; object-fit: cover; object-position: 50% 15%; flex: none; box-shadow: 0 8px 20px -10px rgba(31,37,56,.5); }
+  .tpf .pi { min-width: 0; flex: 1; }
+  .tpf .nm { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; } .tpf .nm b { font-size: 15px; }
+  .tpf small { display: block; font-size: 11px; color: var(--ink2); margin-top: 4px; line-height: 1.4; }
+  .tpf .tg { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 7px; }
+  .tpf .tg span { font-size: 10px; padding: 2px 7px; border-radius: 999px; background: var(--el); color: var(--p3); } .tpf .tg span.fx { background: var(--amberbg); color: var(--amber); }
+  .tpf .btns { display: flex; gap: 6px; margin-top: 9px; }
+  .tpf .btns .fol { margin: 0; } .tpf .btns .bk { flex: 1; padding: 8px 10px; font-size: 12px; }
   .trow .thd .fol { width: auto; height: auto; border-radius: 999px; padding: 6px 10px; font-size: 11px; margin-left: auto; white-space: nowrap; }
   .trow .thd .bk { padding: 7px 11px; font-size: 11px; }
   .trow .tlf { max-height: 380px; overflow-y: auto; -webkit-overflow-scrolling: touch; background: var(--card); }
@@ -462,7 +476,7 @@
 
   <!-- ===== ライブ出勤タイムライン（ウィジェット統合） ===== -->
   <section class="mod" id="live">
-    <div class="mh"><span class="tag">LIVE</span><h2>今日の出勤タイムライン</h2><span class="r">赤線＝いま・行タップで予約</span></div>
+    <div class="mh"><span class="tag">LIVE</span><h2>今日の出勤タイムライン</h2><span class="r">赤線＝いま・タップでプロフィール＆タイムライン</span></div>
     <div class="card wg gt">
       <div class="top">
         <div class="t">いま会える人<small id="wgDate">—</small></div>
@@ -746,8 +760,8 @@
         var c = r.c, a = hm(c[6]), b = hm(c[7]), l = pct(a), w = pct(b) - l, done = r.x.s === "on" ? Math.max(0, Math.min(100, (now.h - a) / (b - a) * 100)) : 0;
         var p = POSTS[c[0]], post = p ? '<div class="post"><i class="' + (p[0] === "q" ? "q" : "") + '">' + { q: "空き枠", s: "出勤", t: "ひとこと", i: "写真" }[p[0]] + '</i><span class="clip">' + p[1] + '</span></div>' : '<div class="post"></div>';
         var bookable = r.x.s === "on" && r.x.sub !== "full";
-        return '<div class="gr" data-book="' + c[0] + '" data-cta="live_book"><div class="who"><img src="' + img(c) + '" alt="" loading="lazy"><div style="min-width:0"><b class="clip">' + c[1] + '</b><small class="clip">' + agetxt(c) + ' · ' + c[5] + '</small></div></div><div class="lane"><div class="b ' + r.x.s + '" style="left:' + l + '%;width:' + w + '%"><span class="done" style="width:' + done + '%"></span><span style="position:relative">' + c[6] + '–' + fmt(b) + '</span></div></div>'
-          + '<div class="sub">' + pillOf(r.x) + post + tlBtn(c) + '<button class="bk' + (bookable ? '' : ' ghost') + '" data-book="' + c[0] + '" data-cta="live_book_btn">' + (bookable ? "予約" : r.x.s === "next" ? "予約" : "明日") + '</button></div></div>';
+        return '<div class="gr" data-tl="' + c[0] + '" data-cta="live_open"><div class="who"><img src="' + img(c) + '" alt="" loading="lazy"><div style="min-width:0"><b class="clip">' + c[1] + '</b><small class="clip">' + agetxt(c) + ' · ' + c[5] + '</small></div></div><div class="lane"><div class="b ' + r.x.s + '" style="left:' + l + '%;width:' + w + '%"><span class="done" style="width:' + done + '%"></span><span style="position:relative">' + c[6] + '–' + fmt(b) + '</span></div></div>'
+          + '<div class="sub">' + pillOf(r.x) + post + '<span class="chev" aria-hidden="true">▾</span><button class="bk' + (bookable ? '' : ' ghost') + '" data-book="' + c[0] + '" data-cta="live_book_btn">' + (bookable ? "予約" : r.x.s === "next" ? "予約" : "明日") + '</button></div></div>';
       }).join("") + (!list.length ? '<div class="empty" style="padding:18px;text-align:center;color:var(--mu);font-size:12px">本日の' + area + 'は出勤がありません</div>' : "");
     }
     tabs.addEventListener("click", function (e) { var b = e.target.closest("[data-a]"); if (!b) return; area = b.getAttribute("data-a"); paintTabs(); paint(); });
@@ -798,9 +812,9 @@
     }
     function card(r, eager) {
       var c = r.c, x = r.x; x.c = c; var l = lab(x);
-      return '<div class="face ' + x.s + '" role="button" tabindex="0" data-book="' + c[0] + '" data-cta="grid_book" aria-label="' + c[1] + ' ' + l[1] + '">'
+      return '<div class="face ' + x.s + '" role="button" tabindex="0" data-tl="' + c[0] + '" data-cta="grid_open" aria-label="' + c[1] + ' ' + l[1] + '">'
         + '<img src="' + img(c) + '" alt="" loading="' + (eager ? "eager" : "lazy") + '" width="360" height="480"><span class="sh"></span>'
-        + '<span class="st num ' + l[0] + '"><i></i>' + l[1] + '</span>' + tlBtn(c) + (c[10] ? '<span class="vip">VIP</span>' : c[9] ? '<span class="vip">NEW</span>' : "")
+        + '<span class="st num ' + l[0] + '"><i></i>' + l[1] + '</span>' + '<span class="chev" aria-hidden="true">▾</span>' + (c[10] ? '<span class="vip">VIP</span>' : c[9] ? '<span class="vip">NEW</span>' : "")
         + '<span class="info"><b>' + c[1] + '</b><small>' + (c[2] ? c[2] + '歳 · T' + c[3] : 'NEW FACE') + ' · ' + c[5] + '</small></span></div>';
     }
     function paintTabs() { tabs.innerHTML = AREAS.map(function (a) { var k = S.filter(function (r) { return r.c[4] === a; }), n = now.preOpen ? k.length : (k.filter(function (r) { return r.x.s === "on"; }).length || k.filter(function (r) { return r.x.s === "next"; }).length); return '<button class="' + (a === area ? "on" : "") + '" data-a="' + a + '">' + a + '<small>' + n + '</small></button>'; }).join(""); }
@@ -841,15 +855,21 @@
         body = '<div class="tx">' + (first_ ? "本日の出勤 " : "出勤予定 ") + c[6] + '〜' + fmt(b) + '　' + c[5] + 'ルーム</div><div class="sc">' + chips.map(function (t, j) { return '<span class="' + (j === 0 && first_ ? "on" : "") + '">' + fmt(t) + '〜</span>'; }).join("") + '</div>';
       } else if (k === "i") {
         body = '<div class="tx">' + PHOTO[h % PHOTO.length] + '</div><div class="im"><img src="' + img(c) + '" alt="" loading="lazy" style="object-position:50% ' + (10 + h % 60) + '%"></div>';
-      } else body = '<div class="tx">' + TALK[(h >> 3) % TALK.length] + (h % 3 === 0 ? "\n#メンエスなう" : "") + '</div>';
+      } else body = '<div class="tx">' + TALK[((h >> 3) + i * 5) % TALK.length] + (h % 3 === 0 ? "\n#メンエスなう" : "") + '</div>';
       var likes = 8 + (h % 70);
       return '<div class="pc"><div class="ph"><img src="' + img(c) + '" alt=""><div><b>' + c[1] + '</b><small>' + agoTxt(ago) + '・' + c[4] + '</small></div>' + kindTag(k) + '</div>' + body
         + '<div class="ac"><button class="lk" data-lk="1"><span class="h">♡</span><span class="n num">' + likes + '</span></button><span>💬 ' + (h % 9) + '</span>' + (k !== "q" || !first_ ? '<button class="bk ghost" data-book="' + c[0] + '" data-cta="tlp_book">予約</button>' : '') + '</div></div>';
     }
     function build(c, x) {
       var el = document.createElement("div"); el.className = "trow";
-      el.innerHTML = '<div class="trin"><div class="thd"><img src="' + img(c) + '" alt=""><div style="min-width:0"><b class="clip">' + c[1] + ' のタイムライン</b><small>' + agetxt(c) + ' · ' + c[5] + 'ルーム · ' + pillOf(x).replace(/<[^>]+>/g, "") + '</small></div>'
-        + '<button class="fol' + (follows[c[0]] ? ' on' : '') + '" data-f="' + c[0] + '">' + (follows[c[0]] ? "✓ フォロー中" : "＋ フォロー") + '</button><button class="bk" data-book="' + c[0] + '" data-cta="tlp_head_book">予約</button></div>'
+      var tags = (c[8] || "").split(" / ").filter(Boolean).slice(0, 4), spec = c[2] ? c[2] + "歳 · T" + c[3] + (c[13] ? " · " + c[13] : "") : "NEW FACE";
+      var sched = (x.sub === "full" ? "本日満了" : x.s === "off" ? "本日は退勤" : x.s === "on" && x.sub === "now" ? "いますぐご案内可" : "最短 " + fmt(x.t) + "〜");
+      el.innerHTML = '<div class="trin"><div class="thd tpf"><img class="big" src="' + img(c) + '" alt="" loading="lazy"><div class="pi">'
+        + '<div class="nm"><b>' + c[1] + '</b>' + pillOf(x) + '</div>'
+        + '<small>' + spec + '　' + c[4] + '・' + c[5] + 'ルーム</small>'
+        + '<small>本日 ' + c[6] + '–' + fmt(hm(c[7])) + '　' + sched + '</small>'
+        + '<div class="tg">' + tags.map(function (t) { return "<span>#" + t + "</span>"; }).join("") + (c[12] ? '<span class="fx">外国人対応可</span>' : "") + (c[9] ? '<span class="fx">新人</span>' : "") + '</div>'
+        + '<div class="btns"><button class="fol' + (follows[c[0]] ? ' on' : '') + '" data-f="' + c[0] + '">' + (follows[c[0]] ? "✓ フォロー中" : "＋ フォロー") + '</button><button class="bk" data-book="' + c[0] + '" data-cta="tlp_head_book">' + (x.s === "on" && x.sub !== "full" ? "この人を予約" : "予約相談") + '</button></div></div></div>'
         + '<div class="tl tlf"><div class="list"></div><div class="ld">↓ スクロールで過去の投稿</div></div></div>';
       var list = el.querySelector(".list"), box = el.querySelector(".tlf"), i = 0, busy = false;
       function more(n) { var h = ""; for (var k = 0; k < n; k++) h += post(c, x, i++); list.insertAdjacentHTML("beforeend", h); }
@@ -862,7 +882,7 @@
       el.addEventListener("click", function (e) { var b = e.target.closest("[data-lk]"); if (!b) return; var on = b.classList.toggle("on"), n = b.querySelector(".n"); n.textContent = +n.textContent + (on ? 1 : -1); b.querySelector(".h").textContent = on ? "♥" : "♡"; track("lp_like"); });
       return el;
     }
-    function mark(id, on) { document.querySelectorAll('[data-tl="' + id + '"]').forEach(function (b) { b.classList.toggle("on", on); b.setAttribute("aria-expanded", on ? "true" : "false"); }); }
+    function mark(id, on) { document.querySelectorAll('[data-tl="' + id + '"]').forEach(function (b) { b.classList.toggle("tl-open", on); b.setAttribute("aria-expanded", on ? "true" : "false"); }); }
     function close() {
       if (!open) return; var o = open; open = null; mark(o.id, false);
       if (!document.body.contains(o.el)) return;
@@ -873,14 +893,14 @@
       if (open && open.id === id && document.body.contains(open.el)) { close(); return; }
       close();
       if (liveSetArea) liveSetArea(c[4]);
-      var row = document.querySelector('#gtRows .gr[data-book="' + id + '"]'); if (!row) return;
+      var row = document.querySelector('#gtRows .gr[data-tl="' + id + '"]'); if (!row) return;
       var el = build(c, x); row.parentNode.insertBefore(el, row.nextSibling);
       open = { id: id, el: el }; mark(id, true);
       setTimeout(function () { el.classList.add("on"); }, 20);
       var r = row.getBoundingClientRect(); if (r.top < 70 || r.bottom > innerHeight - 160) window.scrollTo({ top: scrollY + r.top - 76, behavior: "smooth" });
       track("lp_tl_open", { therapist: id });
     }
-    document.addEventListener("click", function (e) { var b = e.target.closest("[data-tl]"); if (!b) return; e.preventDefault(); openFor(b.getAttribute("data-tl")); });
+    document.addEventListener("click", function (e) { if (e.target.closest("[data-book], [data-f], [data-lk], a")) return; var b = e.target.closest("[data-tl]"); if (!b) return; e.preventDefault(); openFor(b.getAttribute("data-tl")); });
   })();
 
   // ---------- 広告限定クーポン（普通のクーポン・自動発行） ----------
@@ -1003,7 +1023,7 @@
   })();
   // 予約ボタン → チャットへ（セラピスト・枠をプリセット）
   document.addEventListener("click", function (e) {
-    var b = e.target.closest("[data-book]"); if (!b || e.target.closest("[data-f]") || e.target.closest("[data-tl]")) return;
+    var b = e.target.closest("[data-book]"); if (!b || e.target.closest("[data-f]")) return;
     var c = byId(b.getAttribute("data-book")), slot = b.getAttribute("data-slot");
     chatStart({ who: c, slot: slot ? +slot : null });
   });
