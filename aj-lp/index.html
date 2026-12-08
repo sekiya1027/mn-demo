@@ -302,6 +302,16 @@
   .tkt-plus { margin-top: 10px; font-size: 11.5px; color: rgba(255,255,255,.8); } .tkt-plus b { color: #ffe9a8; }
   .tkt-cta { margin-top: 12px; width: 100%; padding: 14px; border: 0; border-radius: 12px; font-weight: 900; font-size: 14px; letter-spacing: .04em; color: #2a1526; background: linear-gradient(180deg, #ffe9a8, #e9c877 50%, #c9981c); box-shadow: 0 10px 24px -8px rgba(233,200,119,.8), inset 0 1px 0 rgba(255,255,255,.6); }
   .tkt-cta:active { transform: scale(.985); }
+  .tkt-how { margin-top: 12px; text-align: left; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.12); border-radius: 12px; padding: 10px 12px; }
+  .tkt-how .h { font-size: 9px; letter-spacing: .3em; color: #e9c877; margin-bottom: 6px; }
+  .tkt-how ol { margin: 0; padding: 0; list-style: none; counter-reset: s; }
+  .tkt-how li { position: relative; padding-left: 24px; font-size: 11.5px; line-height: 1.5; color: rgba(255,255,255,.85); margin-top: 5px; counter-increment: s; }
+  .tkt-how li::before { content: counter(s); position: absolute; left: 0; top: 1px; width: 17px; height: 17px; border-radius: 50%; background: #e9c877; color: #2a1526; font-size: 10px; font-weight: 900; display: flex; align-items: center; justify-content: center; }
+  .tkt-how b { color: #ffe9a8; }
+  .tkt-act { display: flex; gap: 8px; margin-top: 12px; }
+  .tkt-act .tkt-cta { flex: 1.7; margin: 0; display: flex; align-items: center; justify-content: center; text-decoration: none; }
+  .tkt-tel { flex: 1; display: flex; align-items: center; justify-content: center; border-radius: 12px; border: 1px solid rgba(233,200,119,.6); color: #e9c877; font-weight: 800; font-size: 13px; text-decoration: none; }
+  .urlcard .tel small { font-size: 10px; }
   .tkt-note { margin-top: 10px; font-size: 10px; line-height: 1.6; color: rgba(255,255,255,.5); }
   .tkt .ended { display: none; position: absolute; inset: 0; z-index: 4; align-items: center; justify-content: center; background: rgba(0,0,0,.5); font-weight: 900; font-size: 16px; letter-spacing: .2em; color: #fff; }
   .tkt.end { filter: grayscale(.9); } .tkt.end .ended { display: flex; } .tkt.end .tkt-cta { opacity: .5; }
@@ -488,17 +498,22 @@
         <div class="ended">EXPIRED ・ 終了しました</div>
         <div class="tkt-main">
           <div class="tkt-brand"><span>AROMA JEWELS</span><i>×</i><span>MENESNOW</span></div>
-          <div class="tkt-k">AD LIMITED COUPON ・ 初回限定 ・ 1端末1回</div>
+          <div class="tkt-k">AD LIMITED COUPON ・ 30分限定 ・ 1端末1回</div>
           <div class="tkt-amt"><b>1,000</b><i>円OFF</i></div>
           <div class="tkt-ttl">この広告を見た方限定 ・ 全コース対象</div>
-          <div class="tkt-cd" id="cpCd"><span>受け取りから</span><b class="num cpT" id="cpT">60:00</b><span>で消えます</span></div>
+          <div class="tkt-cd" id="cpCd"><span>受け取りから</span><b class="num cpT" id="cpT">30:00</b><span>で消えます</span></div>
         </div>
         <div class="tkt-tear"><i></i><i></i></div>
         <div class="tkt-stub">
           <div class="tkt-code"><span>CODE</span><b id="cpCode">—</b><button id="copyCp" data-cta="coupon_copy">コピー</button></div>
+          <div class="tkt-how"><div class="h">HOW TO USE ・ 30分以内に</div><ol>
+            <li><b>公式WEB予約</b>で「見た媒体」を <b>メンエスなう</b> に</li>
+            <li>備考に コード <b class="cpCodeI">—</b> を入力</li>
+            <li>電話なら <b>「メンエスなうの限定クーポン見た」</b> でOK</li>
+          </ol></div>
           <div class="tkt-plus">＋ このページから <b>15分以内のWEB予約</b> なら <b>さらに 2,000円OFF</b></div>
-          <button class="tkt-cta" id="useCp" data-cta="coupon_use">このクーポンで予約する</button>
-          <div class="tkt-note">チャット予約なら自動で乗ります。電話の場合は「メンエスなうの広告クーポン」とお伝えください。</div>
+          <div class="tkt-act"><a class="tkt-cta" id="useCp" href="https://r.caskan.jp/aromajewels/reserve" target="_blank" rel="noopener" data-cta="coupon_web">公式WEB予約で使う</a><a class="tkt-tel" href="tel:05054449830" data-cta="coupon_tel">電話で使う</a></div>
+          <div class="tkt-note">WEB予約ボタンでコードを自動コピーします。備考欄に貼り付けてください。</div>
         </div>
       </div>
     </div>
@@ -571,7 +586,7 @@
   // ---------- 定数 ----------
   var AREAS = ["新宿", "秋葉原", "五反田", "新橋"];
   var COURSES = [["60分", 12000, 14000], ["90分", 18000, 0], ["120分", 23000, 0, "人気"], ["150分", 28000, 0, "本指名のみ"]];
-  var LINE_ID = "@302eqzhx", RESERVE = "https://men-esthe.co.jp/store/a6eEGLAF/booking/", TEL = "050-5444-9830";
+  var LINE_ID = "@302eqzhx", RESERVE = "https://men-esthe.co.jp/store/a6eEGLAF/booking/", OFFICIAL = "https://r.caskan.jp/aromajewels/reserve", TEL = "050-5444-9830";
   var UTM = "utm_source=men-esthe.co.jp&utm_medium=cpc&utm_campaign=menesnow_lp_aromajewels_v6";
   var qs = new URLSearchParams(location.search);
   var gclid = qs.get("gclid");
@@ -872,20 +887,20 @@
   var coupon = null; try { coupon = JSON.parse(localStorage.getItem("aj6_coupon") || "null"); } catch (_) {}
   function cpActive() { return !!(coupon && typeof coupon.exp === "number" && coupon.exp > Date.now()); }
   (function adCoupon() {
-    var AMT = 1000, MIN = 60, box = document.getElementById("cpn"), cd = document.getElementById("cpCd");
+    var AMT = 1000, MIN = 30, box = document.getElementById("cpn"), cd = document.getElementById("cpCd");
     if (!coupon || coupon.amt !== AMT || !coupon.code || typeof coupon.exp !== "number") {
       coupon = { rank: "広告限定", amt: AMT, code: "AJ-AD-" + String(1000 + Math.floor(Math.random() * 9000)), exp: Date.now() + MIN * 60000 };
       try { localStorage.setItem("aj6_coupon", JSON.stringify(coupon)); } catch (_) {}
       track("lp_coupon_issue");
     }
-    document.getElementById("cpCode").textContent = coupon.code;
+    document.getElementById("cpCode").textContent = coupon.code; document.querySelectorAll(".cpCodeI").forEach(function (e) { e.textContent = coupon.code; });
     function tick() {
       var left = coupon.exp - Date.now(), t = left > 0 ? mmss(left) : "終了";
       document.querySelectorAll(".cpT").forEach(function (e) { e.textContent = t; });
       cd.classList.toggle("hot", left > 0 && left < 5 * 60000); box.classList.toggle("end", left <= 0);
     }
     tick(); setInterval(tick, 500);
-    document.getElementById("useCp").addEventListener("click", function () { if (!cpActive()) { toast("このクーポンは終了しました"); return; } chatStart({ coupon: coupon }); });
+    document.getElementById("useCp").addEventListener("click", function (e) { if (!cpActive()) { e.preventDefault(); toast("このクーポンは終了しました"); return; } try { navigator.clipboard.writeText(coupon.code); } catch (_) {} toast("コード " + coupon.code + " をコピー。備考に貼り付けてください"); track("lp_coupon_web"); });
     document.getElementById("copyCp").addEventListener("click", function () { try { navigator.clipboard.writeText(coupon.code); } catch (_) {} toast("コピーしました: " + coupon.code); });
   })();
 
@@ -952,20 +967,22 @@
       var whenText = w.v === "now" ? "今すぐ（" + fmtP(now.h) + "頃）" : w.v === "30" || w.v === "60" ? fmtP(w.h) + "頃" : w.v === "open" ? "10:00 OPEN" : w.v === "today" ? "本日中（時間は相談）" : "明日以降（日時は相談）";
       if (state.slot) whenText = fmt(state.slot) + "〜（タイムラインの空き枠）";
       var price = k[1] - (cp ? cp.amt : 0), webBest = (cp ? cp.amt : 0) + (dw ? dw.amt : 0), webPrice = k[1] - webBest;
-      var msg = "【メンエスなう経由】予約希望\n" + "日時: " + whenText + "\n" + "セラピスト: " + (who ? who[1] + "（" + who[5] + "）" : "おまかせ") + "\n" + "コース: " + k[0] + " " + yen(k[1]) + (cp ? "\nクーポン: " + cp.code + "（" + cp.amt.toLocaleString() + "円OFF・広告限定）\n概算: " + yen(price) : "") + "\n初めての利用です。よろしくお願いします。";
+      var msg = "【メンエスなう経由】予約希望\n" + "日時: " + whenText + "\n" + "セラピスト: " + (who ? who[1] + "（" + who[5] + "）" : "おまかせ") + "\n" + "コース: " + k[0] + " " + yen(k[1]) + (cp ? "\nクーポン: メンエスなうの限定クーポン " + cp.code + "（" + cp.amt.toLocaleString() + "円OFF）\n概算: " + yen(price) : "") + "\n初めての利用です。よろしくお願いします。";
       var lineUrl = "https://line.me/R/oaMessage/" + encodeURIComponent(LINE_ID) + "/?" + encodeURIComponent(msg);
       var memo = [dw ? dw.code : null, cp ? cp.code : null].filter(Boolean).join("+");
       var dateIso = w.v === "tomorrow" ? tomorrowIso() : now.iso, timeQ = state.slot ? fmtP(state.slot) : (w.v === "now" || w.v === "30" || w.v === "60") ? fmtP(Math.ceil(w.h * 4) / 4) : w.v === "open" ? "10:00" : "";
       // 本番のチャット式予約フォーム（/store/<puid>/booking/）が読むのは therapist(puid) / date / time / course / coupon_id。クーポンコードは備考に入れてもらう
-      var webUrl = RESERVE + "?" + UTM + (who && who[14] ? "&therapist=" + who[14] : "") + "&date=" + dateIso + (timeQ ? "&time=" + timeQ : "") + (memo ? "&lp_coupon=" + encodeURIComponent(memo) : "") + (gclid ? "&gclid=" + encodeURIComponent(gclid) : "");
+      // クーポンを使う予約は店舗公式WEB予約（キャスカン）へ: 「見た媒体」=メンエスなう・備考にコード。クーポン無しはメンエスなうのチャット式フォーム
+      var webUrl = memo ? OFFICIAL + "?" + UTM + (who ? "&cast_id=" + who[0] : "") + "&date=" + dateIso
+        : RESERVE + "?" + UTM + (who && who[14] ? "&therapist=" + who[14] : "") + "&date=" + dateIso + (timeQ ? "&time=" + timeQ : "") + (gclid ? "&gclid=" + encodeURIComponent(gclid) : "");
       bot("できました。送るだけで予約リクエストになります👇", function () {
         var c = document.createElement("div"); c.className = "urlcard";
-        var webBtn = '<a class="web' + (dw ? ' pri' : '') + '" href="' + webUrl + '" target="_blank" rel="noopener" data-cta="chat_web">' + (dw ? 'WEB予約で 合計 ' + webBest.toLocaleString() + '円OFF を使う（概算 ' + yen(webPrice) + '）' : 'メンエスなうのWEB予約フォームへ（空き枠を見て確定）') + '</a>';
+        var webBtn = '<a class="web' + (dw ? ' pri' : '') + '" href="' + webUrl + '" target="_blank" rel="noopener" data-cta="chat_web">' + (dw ? '公式WEB予約で 合計 ' + webBest.toLocaleString() + '円OFF を使う（概算 ' + yen(webPrice) + '）' : memo ? '公式WEB予約で ' + cp.amt.toLocaleString() + '円OFF を使う（概算 ' + yen(price) + '）' : 'メンエスなうのWEB予約フォームへ（空き枠を見て確定）') + '</a>';
         var lineBtn = '<a class="line" href="' + lineUrl + '" target="_blank" rel="noopener" data-cta="chat_line">LINEで送る（文面入り）</a>';
         c.innerHTML = '<div class="t">● 予約URL できました</div><div class="sm">' + msg.replace(/\n/g, "<br>") + '</div>'
           + (dw ? '<div class="dwline">⏱ ページ限定 ' + dw.amt.toLocaleString() + '円OFF は WEB予約のみ・残り <span class="num dwT">' + mmss(dw.exp - Date.now()) + '</span></div>' : '')
-          + (memo ? '<div class="sm" style="margin-top:6px">🎟 コード <b>' + memo + '</b> を予約フォームの「備考」に入れると適用されます</div>' : '')
-          + '<div class="btns">' + (dw ? webBtn + lineBtn : lineBtn + webBtn) + '<a class="tel" href="tel:05054449830" data-cta="chat_tel">電話する ' + TEL + '</a></div><div class="url clip">' + (dw ? webUrl : lineUrl) + '</div>';
+          + (memo ? '<div class="sm" style="margin-top:6px">📝 公式WEB予約の「見た媒体」で <b>メンエスなう</b> を選び、備考に コード <b>' + memo + '</b> を入力してください</div>' : '')
+          + '<div class="btns">' + (dw ? webBtn + lineBtn : lineBtn + webBtn) + '<a class="tel" href="tel:05054449830" data-cta="chat_tel">電話する ' + TEL + (cp ? '<small style="display:block;font-weight:500;opacity:.8">「メンエスなうの限定クーポン見た」でOK</small>' : '') + '</a></div><div class="url clip">' + (dw ? webUrl : lineUrl) + '</div>';
         log.appendChild(c); document.getElementById("barLine").href = lineUrl; track("lp_chat_complete", { who: who ? who[0] : "any", course: k[0], coupon: !!cp });
       });
     }
