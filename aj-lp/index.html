@@ -251,6 +251,13 @@
   .face.tl-open { outline: 2px solid var(--p); outline-offset: 1px; }
   .trow .thd.tpf { align-items: flex-start; gap: 12px; padding: 12px; }
   .tpf .big { width: 108px; aspect-ratio: 3 / 4; height: auto; border-radius: 12px; object-fit: cover; object-position: 50% 15%; flex: none; box-shadow: 0 8px 20px -10px rgba(31,37,56,.5); }
+  .tpf .gal { position: relative; width: 122px; flex: none; }
+  .tpf .gs { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: 12px; aspect-ratio: 3 / 4; background: var(--el); cursor: pointer; box-shadow: 0 8px 20px -10px rgba(31,37,56,.5); }
+  .tpf .gs::-webkit-scrollbar { display: none; }
+  .tpf .gs img { width: 100%; height: 100%; flex: none; object-fit: cover; object-position: 50% 15%; scroll-snap-align: start; }
+  .tpf .dots { position: absolute; left: 0; right: 0; bottom: 6px; display: flex; justify-content: center; gap: 4px; pointer-events: none; }
+  .tpf .dots i { width: 5px; height: 5px; border-radius: 3px; background: rgba(255,255,255,.55); transition: width .2s; } .tpf .dots i.on { background: #fff; width: 12px; }
+  .tpf .cnt { position: absolute; right: 6px; top: 6px; font-size: 9px; font-weight: 800; color: #fff; background: rgba(10,15,29,.55); padding: 2px 6px; border-radius: 999px; pointer-events: none; }
   .tpf .pi { min-width: 0; flex: 1; }
   .tpf .nm { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; } .tpf .nm b { font-size: 15px; }
   .tpf small { display: block; font-size: 11px; color: var(--ink2); margin-top: 4px; line-height: 1.4; }
@@ -469,7 +476,7 @@
     </div>
     <p class="sub">新宿・秋葉原・五反田・新橋の7つの隠れ家。メンエスなうの「なう」機能をぜんぶ詰め込んだ、このページだけの予約窓口。</p>
     <div class="feat">
-      <span class="on">● リアルタイム出勤タイムライン</span><span>出勤表 全員3列</span><span>広告限定クーポン</span><span>出勤タイムライン</span><span>チャット予約</span><span>フォロー通知</span>
+      <span class="on">● リアルタイム出勤タイムライン</span><span>出勤表 全員3列</span><span>広告限定クーポン</span><span>出勤タイムライン</span><span>チャット予約</span>
     </div>
 
   </section>
@@ -864,14 +871,23 @@
       var el = document.createElement("div"); el.className = "trow";
       var tags = (c[8] || "").split(" / ").filter(Boolean).slice(0, 4), spec = c[2] ? c[2] + "歳 · T" + c[3] + (c[13] ? " · " + c[13] : "") : "NEW FACE";
       var sched = (x.sub === "full" ? "本日満了" : x.s === "off" ? "本日は退勤" : x.s === "on" && x.sub === "now" ? "いますぐご案内可" : "最短 " + fmt(x.t) + "〜");
-      el.innerHTML = '<div class="trin"><div class="thd tpf"><img class="big" src="' + img(c) + '" alt="" loading="lazy"><div class="pi">'
+      var np = (window.PHOTOS && PHOTOS[c[0]]) || 0, shots = np ? Array.apply(null, { length: np }).map(function (_, j) { return "img/cast/" + c[0] + "_" + (j + 1) + ".jpg"; }) : [img(c)];
+      var gal = '<div class="gal"><div class="gs">' + shots.map(function (u, j) { return '<img src="' + u + '" alt="" loading="' + (j ? "lazy" : "eager") + '">'; }).join("") + '</div>'
+        + (shots.length > 1 ? '<div class="dots">' + shots.map(function (_, j) { return '<i class="' + (j ? "" : "on") + '"></i>'; }).join("") + '</div><span class="cnt">1/' + shots.length + '</span>' : '') + '</div>';
+      el.innerHTML = '<div class="trin"><div class="thd tpf">' + gal + '<div class="pi">'
         + '<div class="nm"><b>' + c[1] + '</b>' + pillOf(x) + '</div>'
         + '<small>' + spec + '　' + c[4] + '・' + c[5] + 'ルーム</small>'
         + '<small>本日 ' + c[6] + '–' + fmt(hm(c[7])) + '　' + sched + '</small>'
         + '<div class="tg">' + tags.map(function (t) { return "<span>#" + t + "</span>"; }).join("") + (c[12] ? '<span class="fx">外国人対応可</span>' : "") + (c[9] ? '<span class="fx">新人</span>' : "") + '</div>'
-        + '<div class="btns"><button class="fol' + (follows[c[0]] ? ' on' : '') + '" data-f="' + c[0] + '">' + (follows[c[0]] ? "✓ フォロー中" : "＋ フォロー") + '</button><button class="bk" data-book="' + c[0] + '" data-cta="tlp_head_book">' + (x.s === "on" && x.sub !== "full" ? "この人を予約" : "予約相談") + '</button></div></div></div>'
+        + '<div class="btns"><button class="bk" data-book="' + c[0] + '" data-cta="tlp_head_book">' + (x.s === "on" && x.sub !== "full" ? "この人を予約" : "予約相談") + '</button></div></div></div>'
         + '<div class="tl tlf"><div class="list"></div><div class="ld">↓ スクロールで過去の投稿</div></div></div>';
       var list = el.querySelector(".list"), box = el.querySelector(".tlf"), i = 0, busy = false;
+      var gs = el.querySelector(".gs"), dots = el.querySelectorAll(".dots i"), cnt = el.querySelector(".cnt");
+      if (gs && shots.length > 1) {
+        var cur = 0;
+        gs.addEventListener("scroll", function () { var k = Math.round(gs.scrollLeft / gs.clientWidth); if (k === cur) return; cur = k; dots.forEach(function (d, j) { d.classList.toggle("on", j === k); }); cnt.textContent = (k + 1) + "/" + shots.length; });
+        gs.addEventListener("click", function () { gs.scrollTo({ left: ((cur + 1) % shots.length) * gs.clientWidth, behavior: "smooth" }); track("lp_gallery_next"); });
+      }
       function more(n) { var h = ""; for (var k = 0; k < n; k++) h += post(c, x, i++); list.insertAdjacentHTML("beforeend", h); }
       more(4);
       box.addEventListener("scroll", function () {
@@ -945,13 +961,10 @@
       if (p.k === "i") body += '<div class="im"><img src="' + img(c) + '" alt="" loading="lazy"></div>';
       if (p.k === "s") body += '<div class="sc">' + p.sched.map(function (s, j) { return '<span class="' + (j === 0 ? "on" : "") + '">' + s + '〜</span>'; }).join("") + '</div>';
       return '<div class="pc"><div class="ph"><img src="' + img(c) + '" alt=""><div><b>' + c[1] + '</b><small>' + (p.ago < 60 ? p.ago + "分前" : Math.floor(p.ago / 60) + "時間前") + '・' + c[4] + '　' + pillOf(x).replace(/<[^>]+>/g, "") + '</small></div>' + kind + '</div>' + body
-        + '<div class="ac"><button class="lk" data-l="' + i + '"><span class="h">♡</span><span class="n num">' + n + '</span></button>' + folBtn(c).replace('class="fol', 'class="fol" style="width:auto;height:auto;border-radius:999px;padding:3px 9px;font-size:11px" data-x="') + (p.k !== "q" ? '<button class="bk ghost" data-book="' + c[0] + '" data-cta="feed_book">予約</button>' : '') + '</div></div>';
+        + '<div class="ac"><button class="lk" data-l="' + i + '"><span class="h">♡</span><span class="n num">' + n + '</span></button>' + (p.k !== "q" ? '<button class="bk ghost" data-book="' + c[0] + '" data-cta="feed_book">予約</button>' : '') + '</div></div>';
     }).join("");
     el.addEventListener("click", function (e) { var b = e.target.closest("[data-l]"); if (!b) return; var i = b.getAttribute("data-l"); var on = b.classList.toggle("on"); likes[i] += on ? 1 : -1; b.querySelector(".h").textContent = on ? "♥" : "♡"; b.querySelector(".n").textContent = likes[i]; track("lp_like"); });
   })();
-  // フォローボタン(フィード内の変形)のラベル
-  document.querySelectorAll('.tl .fol').forEach(function (b) { var id = b.getAttribute("data-x"); b.setAttribute("data-f", id); b.textContent = follows[id] ? "✓ フォロー中" : "＋ フォロー"; });
-  document.addEventListener("click", function (e) { var b = e.target.closest(".tl .fol, .thd .fol"); if (!b) return; setTimeout(function () { var id = b.getAttribute("data-f"); b.textContent = follows[id] ? "✓ フォロー中" : "＋ フォロー"; }, 0); });
 
   // ---------- 推しコメ ----------
   (function oshi() {
