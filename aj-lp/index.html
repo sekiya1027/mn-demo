@@ -1,0 +1,997 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Aroma Jewels × メンエスなう｜いま出勤中・広告限定クーポン・チャット予約</title>
+<meta name="claude:search" content="メンズエステ Aroma Jewels（アロマジュエルズ）×メンエスなう のリスティング広告LP v6「なう満載」ライト版。FV は店舗支給のピンクのバナー画像に金色のオイルが垂れる演出。リアルタイム出勤ウィジェット、広告限定クーポン、出勤タイムライン（ガント）、SNSタイムライン、推しコメ、チャットボットのURL予約、フォロー通知をひとつのアプリ画面として見せる。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=M+PLUS+Rounded+1c:wght@700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { color-scheme: light; --bg: #FFF7FA; --bg2: #FFF0F5; --card: #FFFFFF; --el: #FBEFF4; --bd: rgba(31,37,56,.09); --bd2: rgba(31,37,56,.16); --ink: #1F2538; --ink2: #4B5567; --mu: #8A93A6;
+    --p: #f53d7b; --p2: #e51d57; --p3: #bf0e3b; --pd: #c70f3e; --pg: rgba(245,61,123,.10); --amber: #b45309; --amberbg: rgba(245,158,11,.16); --green: #15803d; --greenbg: rgba(34,197,94,.14); --line: #06C755; --sky: #1d4ed8;
+    --num: "M PLUS Rounded 1c", "Noto Sans JP", sans-serif; --serif: "Cormorant Garamond", "Times New Roman", serif; --sans: "Noto Sans JP", -apple-system, system-ui, sans-serif; --sat: env(safe-area-inset-top, 0px); --sab: env(safe-area-inset-bottom, 0px); }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 14px; line-height: 1.6; padding-bottom: calc(84px + var(--sab)); overflow-x: hidden;
+    background-image: radial-gradient(60% 40% at 50% -5%, rgba(245,61,123,.10), transparent 60%), radial-gradient(40% 30% at 100% 30%, rgba(96,165,250,.06), transparent 60%); background-attachment: fixed; }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  img { display: block; max-width: 100%; }
+  .wrap { max-width: 520px; margin: 0 auto; padding: 0 14px; }
+  .num { font-family: var(--num); font-weight: 800; font-variant-numeric: tabular-nums; }
+  .clip { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  /* ===== ステータスバー（アプリ風） ===== */
+  .bar { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,.88); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--bd); padding-top: var(--sat); }
+  .bar .in { max-width: 520px; margin: 0 auto; padding: 8px 14px; display: flex; align-items: center; gap: 10px; }
+  .bar img { height: 20px; }
+  .bar .x { color: var(--mu); font-size: 12px; }
+  .bar .store { font-weight: 700; font-size: 13px; letter-spacing: .02em; white-space: nowrap; }
+  .live { margin-left: auto; display: inline-flex; align-items: center; gap: 6px; padding: 4px 9px 4px 7px; border-radius: 999px; background: var(--pg); border: 1px solid rgba(245,61,123,.35); font-size: 11px; font-weight: 700; color: var(--p3); }
+  .live i { width: 7px; height: 7px; border-radius: 50%; background: var(--p); box-shadow: 0 0 0 0 rgba(245,61,123,.6); animation: pulse 1.6s infinite; }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(245,61,123,.6); } 70% { box-shadow: 0 0 0 7px rgba(245,61,123,0); } 100% { box-shadow: 0 0 0 0 rgba(245,61,123,0); } }
+  .live .num { font-size: 12px; color: var(--ink); }
+  .ticker { background: #FFE9F1; border-bottom: 1px solid var(--bd); overflow: hidden; height: 26px; font-size: 11px; color: var(--ink2); }
+  .ticker .tk { display: inline-flex; gap: 28px; white-space: nowrap; padding-left: 100%; animation: tk 42s linear infinite; line-height: 26px; }
+  .ticker b { color: var(--p3); font-weight: 700; }
+  .ticker .tk span::before { content: "●"; color: #22c55e; font-size: 8px; margin-right: 6px; vertical-align: 1px; }
+  @keyframes tk { to { transform: translateX(-100%); } }
+
+  /* ===== 共通: モジュール見出し ===== */
+  .mod { margin: 26px 0 0; }
+  .mh { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+  .mh .tag { font-size: 10px; font-weight: 800; letter-spacing: .14em; color: var(--p3); background: var(--pg); border: 1px solid rgba(245,61,123,.3); padding: 3px 8px; border-radius: 6px; display: inline-flex; align-items: center; gap: 5px; }
+  .mh .tag::before { content: ""; width: 12px; height: 12px; background: url(img/mn_logo_light.svg) no-repeat center / contain; }
+  .mh h2 { margin: 0; font-size: 16px; font-weight: 900; letter-spacing: .01em; }
+  .mh .r { margin-left: auto; font-size: 11px; color: var(--mu); white-space: nowrap; }
+  .card { background: var(--card); border: 1px solid var(--bd); border-radius: 18px; overflow: hidden; }
+
+  /* ===== FV ===== */
+  .hero { padding: 0 0 6px; }
+  .fv { position: relative; margin: 0 -14px; overflow: hidden; background: #ffe4ee; touch-action: pan-y; }
+  .fv img { width: 100%; height: auto; display: block; }
+  .fv canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  .fv::after { content: ""; position: absolute; inset: -20% -60%; pointer-events: none; mix-blend-mode: screen; opacity: .55; background: linear-gradient(105deg, transparent 42%, rgba(255,255,255,0) 47%, rgba(255,255,255,.55) 50%, rgba(255,255,255,0) 53%, transparent 58%); animation: fvgloss 6s ease-in-out 1.5s infinite; }
+  @keyframes fvgloss { 0% { transform: translateX(-45%); } 55%, 100% { transform: translateX(45%); } }
+  .fvcta { position: absolute; left: 4%; right: 4%; top: 90.5%; height: 8.5%; border-radius: 999px; -webkit-tap-highlight-color: transparent; }
+  .fvcta:active { background: rgba(255,255,255,.18); }
+  @media (min-width: 900px) { .fv { margin: 0; border-radius: 0 0 22px 22px; } }
+  .hero .ek { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 700; color: var(--p3); letter-spacing: .08em; }
+  .hero .ek::before { content: ""; width: 18px; height: 2px; background: var(--p); border-radius: 2px; }
+  .hero h1 { margin: 6px 0 4px; font-size: clamp(30px, 8.6vw, 40px); line-height: 1.18; font-weight: 900; letter-spacing: -.01em; }
+  .hero h1 em { font-style: normal; background: linear-gradient(90deg, var(--p3), var(--p), #ff8fb8); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .hero .sub2 { font-size: clamp(15px, 4.6vw, 19px); font-weight: 700; color: var(--ink); }
+  .hero .sub2 b { color: var(--p2); }
+  .hero .sub { font-size: 13px; color: var(--ink2); margin: 8px 0 0; }
+  .feat { display: flex; gap: 6px; flex-wrap: wrap; margin: 12px 0 0; }
+  .feat span { font-size: 11px; font-weight: 700; padding: 5px 9px; border-radius: 999px; background: var(--el); border: 1px solid var(--bd2); color: var(--ink2); }
+  .feat span.on { color: #fff; background: var(--p); border-color: var(--p); }
+
+  /* ===== 出勤ウィジェット（ライブ） ===== */
+  .wg { margin-top: 16px; position: relative; }
+  .wg .top { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-bottom: 1px solid var(--bd); background: linear-gradient(180deg, rgba(245,61,123,.10), transparent); }
+  .wg .top .t { font-weight: 800; font-size: 13px; }
+  .wg .top .t small { display: block; font-size: 10px; color: var(--mu); font-weight: 500; }
+  .wg .big { margin-left: auto; text-align: right; line-height: 1; }
+  .wg .big .num { font-size: 34px; color: var(--ink); }
+  .wg .big .num i { font-style: normal; font-size: 13px; color: var(--ink2); margin-left: 3px; font-family: var(--sans); font-weight: 700; }
+  .wg .big small { display: block; font-size: 10px; color: var(--p3); margin-top: 4px; font-weight: 700; }
+  .wg .sum { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--bd); }
+  .wg .sum div { padding: 9px 6px; text-align: center; border-right: 1px solid var(--bd); }
+  .wg .sum div:last-child { border-right: 0; }
+  .wg .sum b { display: block; font-size: 18px; line-height: 1.1; }
+  .wg .sum span { font-size: 10px; color: var(--mu); }
+  .wg .sum .g b { color: var(--green); } .wg .sum .a b { color: var(--amber); } .wg .sum .p b { color: var(--p3); }
+  .row { display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-bottom: 1px solid var(--bd); }
+  .row:last-child { border-bottom: 0; }
+  .av { width: 46px; height: 46px; border-radius: 12px; object-fit: cover; object-position: 50% 20%; background: var(--el); flex: none; }
+  .row .nm { min-width: 0; flex: 1; }
+  .row .nm b { font-size: 13px; display: block; }
+  .row .nm small { display: block; font-size: 11px; color: var(--mu); }
+  .pill { font-size: 11px; font-weight: 800; padding: 4px 8px; border-radius: 7px; white-space: nowrap; flex: none; }
+  .pill.now { background: var(--greenbg); color: var(--green); border: 1px solid rgba(34,197,94,.4); }
+  .pill.next { background: var(--amberbg); color: var(--amber); border: 1px solid rgba(245,158,11,.45); }
+  .pill.full { background: rgba(31,37,56,.05); color: var(--mu); border: 1px solid var(--bd2); }
+  .pill.off { background: transparent; color: var(--mu); border: 1px dashed var(--bd2); }
+  .bk { flex: none; font-size: 12px; font-weight: 800; padding: 8px 11px; border-radius: 10px; border: 0; background: var(--p); color: #fff; box-shadow: 0 4px 14px -4px rgba(245,61,123,.7); }
+  .bk.ghost { background: transparent; color: var(--p3); border: 1px solid rgba(245,61,123,.4); box-shadow: none; }
+  .fol { flex: none; width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--bd2); background: transparent; color: var(--ink2); display: inline-flex; align-items: center; justify-content: center; font-size: 14px; transition: transform .15s; }
+  .fol.on { background: var(--p); border-color: var(--p); color: #fff; }
+  .fol:active { transform: scale(.9); }
+  .wg .foot { display: flex; align-items: center; gap: 8px; padding: 9px 12px; background: var(--bg2); font-size: 11px; color: var(--mu); }
+  .wg .foot .upd { margin-left: auto; }
+  .wg .foot .upd b { color: var(--ink2); font-weight: 700; }
+  .strip { display: flex; gap: 8px; overflow-x: auto; padding: 10px 12px; scrollbar-width: none; border-top: 1px solid var(--bd); }
+  .strip::-webkit-scrollbar { display: none; }
+  .strip .c { flex: none; width: 58px; text-align: center; font-size: 10px; color: var(--ink2); }
+  .strip .c img { width: 58px; height: 58px; border-radius: 14px; object-fit: cover; object-position: 50% 20%; margin-bottom: 3px; border: 2px solid transparent; }
+  .strip .c.on img { border-color: #22c55e; }
+  .strip .c.next img { border-color: var(--amber); opacity: .85; }
+  .strip .c.off img { filter: grayscale(1); opacity: .45; }
+  .strip .c b { display: block; font-size: 10px; }
+  .strip .c span { color: var(--mu); }
+  .more { width: 100%; padding: 11px; border: 0; border-top: 1px solid var(--bd); background: var(--bg2); color: var(--p3); font-weight: 800; font-size: 12px; }
+
+  /* ===== 3列出勤表（全員） ===== */
+  .g3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; }
+  .face { position: relative; aspect-ratio: 3 / 4; cursor: pointer; display: block; border-radius: 12px; overflow: hidden; background: var(--card); padding: 0; border: 1px solid var(--bd); text-align: left; color: var(--ink); -webkit-tap-highlight-color: transparent; }
+  .face img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+  .face:active img { transform: scale(1.04); }
+  .face.off img { filter: grayscale(.7) brightness(.55); }
+  .face .sh { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15,22,39,.1) 0%, transparent 40%, rgba(15,22,39,.25) 60%, rgba(15,22,39,.92) 100%); }
+  .face .st { position: absolute; left: 6px; top: 6px; display: inline-flex; align-items: center; gap: 4px; height: 20px; padding: 0 6px; border-radius: 999px; background: rgba(10,15,29,.7); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); font-size: 10px; font-weight: 800; white-space: nowrap; max-width: calc(100% - 38px); overflow: hidden; }
+  .face .st i { width: 6px; height: 6px; border-radius: 50%; background: var(--green); flex: none; }
+  .face.next .st i { background: var(--amber); } .face.off .st i { background: var(--mu); }
+  .face .st { color: #fff; } .face.on .st.now { color: #86efac; } .face.on .st.soon { color: #fcd34d; } .face.on .st.full { color: rgba(255,255,255,.65); } .face.off .st { color: rgba(255,255,255,.6); }
+  .face .vip { position: absolute; right: 6px; bottom: 6px; font-size: 9px; font-weight: 900; letter-spacing: .12em; color: #fff; background: linear-gradient(90deg, var(--p), #ff8fb8); padding: 2px 6px; border-radius: 5px; }
+  .face .fol { position: absolute; right: 6px; top: 6px; width: 24px; height: 24px; font-size: 12px; background: rgba(10,15,29,.6); color: #fff; border-color: rgba(255,255,255,.35); }
+  .face .fol.on { background: var(--p); }
+  .face .info { position: absolute; left: 8px; right: 8px; bottom: 7px; }
+  .face .info b { display: block; font-size: 12px; font-weight: 800; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #fff; }
+  .face .info small { display: block; font-size: 9.5px; color: rgba(255,255,255,.8); }
+  .g3 .sep { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 800; color: var(--mu); margin: 6px 0 -1px; }
+  .g3 .sep::after { content: ""; flex: 1; height: 1px; background: var(--bd); }
+  .g3 .sep b { color: var(--ink2); }
+  .g3 .empty { grid-column: 1 / -1; padding: 18px; text-align: center; font-size: 12px; color: var(--mu); }
+  @media (min-width: 720px) { .g3 { gap: 10px; } .face .info b { font-size: 14px; } }
+
+  /* ===== （旧ガチャ・未使用） ===== */
+  .gc { background: linear-gradient(180deg, #FFE4EE, var(--card) 40%); }
+  .gc .hd { padding: 14px 14px 0; display: flex; align-items: center; gap: 10px; }
+  .gc .hd .ttl { font-weight: 900; font-size: 15px; }
+  .gc .hd .ttl small { display: block; font-size: 11px; color: var(--ink2); font-weight: 500; }
+  .gc .hd .lim { margin-left: auto; font-size: 10px; font-weight: 800; color: var(--amber); border: 1px solid rgba(251,191,36,.4); padding: 3px 7px; border-radius: 6px; white-space: nowrap; }
+  .mc { position: relative; width: 230px; margin: 10px auto 0; user-select: none; -webkit-user-select: none; }
+  .dome { position: relative; width: 190px; height: 190px; margin: 0 auto; border-radius: 50%; overflow: hidden; border: 3px solid rgba(31,37,56,.12);
+    background: radial-gradient(circle at 35% 28%, rgba(255,255,255,.95), rgba(255,255,255,.3) 45%, rgba(255,255,255,0) 70%), #E8ECF4; box-shadow: inset 0 -20px 40px rgba(0,0,0,.12); transition: box-shadow .3s; }
+  .dome::after { content: ""; position: absolute; left: 20px; top: 14px; width: 60px; height: 28px; border-radius: 50%; background: rgba(255,255,255,.3); filter: blur(6px); transform: rotate(-25deg); }
+  .dome.glow { box-shadow: inset 0 -20px 40px rgba(0,0,0,.12), 0 0 0 6px rgba(245,61,123,.35), 0 10px 40px -6px rgba(245,61,123,.6); }
+  .cap { position: absolute; width: 44px; height: 44px; border-radius: 50%; border: 2px solid rgba(255,255,255,.5); background: linear-gradient(180deg, var(--c1) 50%, #f8fafc 50%); box-shadow: inset -4px -6px 10px rgba(0,0,0,.25); }
+  .dome.s1 .cap { animation: rattle .5s ease-in-out infinite alternate; }
+  .dome.s2 .cap { animation: rattle .3s ease-in-out infinite alternate; }
+  .dome.s3 .cap { animation: rattle2 .14s ease-in-out infinite alternate; }
+  .dome .cap:nth-child(odd) { animation-direction: alternate-reverse; }
+  @keyframes rattle { from { transform: translate(0, 0) rotate(0); } to { transform: translate(5px, -8px) rotate(25deg); } }
+  @keyframes rattle2 { from { transform: translate(-6px, 4px) rotate(-30deg); } to { transform: translate(8px, -14px) rotate(40deg); } }
+  .body { position: relative; width: 230px; height: 112px; margin: -22px auto 0; border-radius: 18px 18px 22px 22px; background: linear-gradient(180deg, var(--p), var(--pd)); box-shadow: 0 16px 40px -10px rgba(245,61,123,.6), inset 0 2px 0 rgba(255,255,255,.3); }
+  .body .brand { position: absolute; left: 0; right: 0; top: 30px; text-align: center; font-size: 10px; letter-spacing: .3em; color: rgba(255,255,255,.85); font-weight: 800; }
+  .knob { position: absolute; left: 50%; top: 42px; transform: translateX(-50%); width: 46px; height: 46px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #fff, #e5e7eb); box-shadow: inset 0 -4px 0 rgba(0,0,0,.18), 0 4px 10px rgba(0,0,0,.25); transition: transform 1s cubic-bezier(.3,1.3,.4,1); }
+  .knob::before { content: ""; position: absolute; left: 50%; top: 6px; width: 6px; height: 34px; margin-left: -3px; border-radius: 3px; background: var(--pd); }
+  .knob.turn { transform: translateX(-50%) rotate(360deg); }
+  .tray { position: absolute; left: 50%; bottom: 8px; transform: translateX(-50%); width: 78px; height: 30px; border-radius: 10px; background: #7a1436; box-shadow: inset 0 4px 10px rgba(0,0,0,.45); }
+  .drop { position: absolute; left: 50%; bottom: 10px; width: 46px; height: 46px; margin-left: -23px; border-radius: 50%; border: 2px solid rgba(255,255,255,.5); background: linear-gradient(180deg, var(--p2) 50%, #fff 50%); box-shadow: 0 10px 20px rgba(0,0,0,.5); opacity: 0; pointer-events: none; }
+  .drop.in { animation: fall .9s cubic-bezier(.3,1.5,.5,1) forwards; pointer-events: auto; cursor: pointer; }
+  @keyframes fall { 0% { opacity: 0; transform: translateY(-120px) scale(.6); } 40% { opacity: 1; transform: translateY(0) scale(1); } 60% { transform: translateY(-18px); } 80% { transform: translateY(0); } 100% { transform: translateY(0); } }
+  .drop.tap { animation: wob .8s ease-in-out infinite; }
+  @keyframes wob { 0%,100% { transform: translateY(0) rotate(-6deg); } 50% { transform: translateY(-4px) rotate(6deg); } }
+  .hold { position: relative; width: 112px; height: 112px; margin: 14px auto 4px; border-radius: 50%; cursor: pointer; touch-action: none; user-select: none; -webkit-user-select: none; }
+  .hold .pr { position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(var(--p) calc(var(--pct) * 1%), var(--el) 0); }
+  .hold .in { position: absolute; inset: 7px; border-radius: 50%; background: var(--card); border: 1px solid var(--bd2); display: flex; flex-direction: column; align-items: center; justify-content: center; transition: transform .1s; }
+  .hold .in b { font-size: 14px; font-weight: 900; }
+  .hold .in span { font-size: 10px; color: var(--mu); }
+  .hold.on .in { transform: scale(.94); }
+  .hint { text-align: center; font-size: 11px; color: var(--mu); padding-bottom: 14px; }
+  .odds { display: flex; justify-content: center; gap: 6px; padding: 0 14px 14px; flex-wrap: wrap; }
+  .odds span { font-size: 10px; color: var(--ink2); background: var(--el); border: 1px solid var(--bd); padding: 3px 8px; border-radius: 999px; }
+  .odds span b { color: var(--amber); }
+  .res { display: none; padding: 16px 14px 14px; text-align: center; position: relative; }
+  .res.show { display: block; }
+  .res .rank { font-size: 11px; font-weight: 800; letter-spacing: .2em; color: var(--amber); }
+  .res .cp { margin: 8px auto 0; max-width: 300px; border-radius: 16px; padding: 16px 14px 14px; background: linear-gradient(135deg, #FFF5F8, #FFE9F0); border: 1px solid rgba(212,160,23,.6); position: relative; overflow: hidden; box-shadow: 0 10px 30px -12px rgba(245,61,123,.4); }
+  .res .cp::before { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.7) 50%, transparent 70%); animation: shine 2.4s ease-in-out infinite; }
+  @keyframes shine { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+  .res .cp .amt { font-size: 40px; line-height: 1; color: var(--pd); }
+  .res .cp .amt i { font-style: normal; font-size: 16px; }
+  .res .cp .ttl { font-size: 12px; color: var(--ink2); margin-top: 6px; }
+  .res .cp .code { margin-top: 10px; display: inline-block; font-family: var(--num); font-size: 15px; letter-spacing: .14em; background: #fff; border: 1px dashed rgba(31,37,56,.35); padding: 6px 12px; border-radius: 8px; }
+  .res .how { font-size: 11px; color: var(--mu); margin: 10px 0 0; }
+  .res .act { display: flex; gap: 8px; margin-top: 12px; }
+  .res .act button, .res .act a { flex: 1; padding: 11px 8px; border-radius: 12px; border: 0; font-weight: 800; font-size: 12px; line-height: 1.3; }
+  .res .act .pri { background: var(--p); color: #fff; }
+  .res .act .sec { background: var(--el); color: var(--ink); border: 1px solid var(--bd2); }
+  .conf { position: absolute; width: 8px; height: 12px; top: 0; left: 50%; opacity: 0; pointer-events: none; }
+  .conf.go { animation: confetti 1.4s ease-out forwards; }
+  @keyframes confetti { 0% { opacity: 1; transform: translate(0, 0) rotate(0); } 100% { opacity: 0; transform: translate(var(--dx), var(--dy)) rotate(720deg); } }
+
+  /* ===== 出勤タイムライン（ガント） ===== */
+  .tabs { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin-bottom: 10px; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tabs button { flex: none; padding: 7px 12px; border-radius: 999px; border: 1px solid var(--bd2); background: var(--card); color: var(--ink2); font-size: 12px; font-weight: 700; }
+  .tabs button.on { background: var(--p); border-color: var(--p); color: #fff; }
+  .tabs button small { font-weight: 500; opacity: .8; margin-left: 3px; }
+  .gt { position: relative; }
+  .gt .ax { display: grid; grid-template-columns: 112px 1fr; padding: 8px 12px 4px; font-size: 9px; color: var(--mu); border-bottom: 1px solid var(--bd); }
+  .gt .ax .ticks { position: relative; height: 12px; }
+  .gt .ax .ticks span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+  .gt .rows { position: relative; }
+  .gt .nowline { position: absolute; top: 0; bottom: 0; width: 2px; background: var(--p); z-index: 3; pointer-events: none; box-shadow: 0 0 10px rgba(245,61,123,.8); }
+  .gt .nowline b { position: absolute; top: -2px; left: 50%; transform: translateX(-50%); font-size: 9px; background: var(--p); color: #fff; padding: 1px 5px; border-radius: 4px; font-weight: 800; white-space: nowrap; }
+  .gr { display: grid; grid-template-columns: 112px 1fr; align-items: center; padding: 6px 12px; border-bottom: 1px solid var(--bd); cursor: pointer; }
+  .gr:hover { background: rgba(31,37,56,.02); }
+  .gr .who { display: flex; align-items: center; gap: 7px; min-width: 0; }
+  .gr .who img { width: 30px; height: 30px; border-radius: 9px; object-fit: cover; object-position: 50% 20%; flex: none; }
+  .gr .who b { font-size: 12px; display: block; }
+  .gr .who small { font-size: 9px; color: var(--mu); display: block; }
+  .gr .lane { position: relative; height: 26px; background: repeating-linear-gradient(90deg, transparent 0, transparent calc(100% / 19 - 1px), var(--bd) calc(100% / 19 - 1px), var(--bd) calc(100% / 19)); border-radius: 6px; }
+  .gr .b { position: absolute; top: 4px; height: 18px; border-radius: 6px; font-size: 9px; font-weight: 800; display: flex; align-items: center; padding: 0 6px; white-space: nowrap; overflow: hidden; }
+  .gr .b.on { background: linear-gradient(90deg, var(--p), var(--p2)); color: #fff; box-shadow: 0 2px 10px -2px rgba(245,61,123,.7); }
+  .gr .b.next { background: var(--amberbg); color: var(--amber); border: 1px solid rgba(245,158,11,.5); }
+  .gr .b.off { background: rgba(31,37,56,.07); color: var(--mu); }
+  .gr .b.on .done { position: absolute; left: 0; top: 0; bottom: 0; background: rgba(0,0,0,.18); }
+  .gr .post { grid-column: 1 / -1; margin: 5px 0 1px; font-size: 11px; color: var(--ink2); display: flex; gap: 6px; align-items: center; }
+  .gr .post i { font-style: normal; font-size: 9px; font-weight: 800; padding: 1px 6px; border-radius: 4px; background: var(--el); color: var(--p3); flex: none; }
+  .gr .post i.q { background: var(--greenbg); color: var(--green); }
+  .leg { display: flex; gap: 12px; padding: 8px 12px; font-size: 10px; color: var(--mu); background: var(--bg2); }
+  .leg i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; vertical-align: -1px; margin-right: 4px; }
+
+  /* ===== 統合ボード ===== */
+  .tabs.incard { padding: 10px 12px 2px; margin: 0; border-bottom: 1px solid var(--bd); }
+  .gr { grid-template-columns: 104px 1fr; row-gap: 4px; }
+  .gr .sub { grid-column: 1 / -1; display: flex; align-items: center; gap: 6px; min-width: 0; }
+  .gr .sub .post { grid-column: auto; margin: 0; flex: 1; min-width: 0; }
+  .gr .sub .bk { padding: 7px 10px; font-size: 11px; }
+  .gr .sub .fol { width: 26px; height: 26px; font-size: 12px; }
+  .gr .sub .pill { font-size: 10px; padding: 3px 7px; }
+
+  /* ===== ＋でタイムライン展開 ===== */
+  .fol.tlb { transition: transform .3s cubic-bezier(.2,.8,.2,1), background .2s; }
+  .tlb.on, .face .tlb.on { background: var(--ink); border-color: var(--ink); color: #fff; transform: rotate(45deg); }
+  .trow { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .5s cubic-bezier(.2,.8,.2,1); border-bottom: 1px solid var(--bd); background: var(--bg2); }
+  .trow.on { grid-template-rows: 1fr; }
+  .trow .trin { min-height: 0; overflow: hidden; }
+  .trow .thd { display: flex; align-items: center; gap: 9px; padding: 10px 12px 8px; border-bottom: 1px solid var(--bd); background: var(--card); box-shadow: inset 4px 0 0 var(--p); }
+  .trow .thd img { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; object-position: 50% 20%; flex: none; }
+  .trow .thd b { display: block; font-size: 13px; } .trow .thd small { display: block; font-size: 10px; color: var(--mu); }
+  .trow .thd .fol { width: auto; height: auto; border-radius: 999px; padding: 6px 10px; font-size: 11px; margin-left: auto; white-space: nowrap; }
+  .trow .thd .bk { padding: 7px 11px; font-size: 11px; }
+  .trow .tlf { max-height: 380px; overflow-y: auto; -webkit-overflow-scrolling: touch; background: var(--card); }
+  .trow .ld { padding: 12px; text-align: center; font-size: 11px; color: var(--mu); }
+  .gr:has(+ .trow.on) { background: var(--bg2); }
+
+  /* ===== 広告限定クーポン（強調） ===== */
+  .mh.ad h2 { font-size: 19px; letter-spacing: -.01em; } .mh.ad h2 em { font-style: normal; color: var(--p); }
+  .tag.ad { background: var(--p); color: #fff; animation: adpulse 1.2s ease-in-out infinite alternate; }
+  .gc { border: 2px solid var(--p); box-shadow: 0 0 0 5px rgba(245,61,123,.14), 0 18px 44px -14px rgba(245,61,123,.7); animation: adglow 1.8s ease-in-out infinite alternate; }
+  .adrib { overflow: hidden; white-space: nowrap; background: linear-gradient(90deg, var(--p), var(--p2)); color: #fff; font-size: 11px; font-weight: 800; letter-spacing: .04em; }
+  .adrib .in { display: inline-block; padding: 7px 0; animation: adrun 16s linear infinite; }
+  .adrib span { display: inline-block; margin-right: 26px; } .adrib span::before { content: "★"; margin-right: 6px; opacity: .8; }
+  @keyframes adrun { to { transform: translateX(-50%); } }
+  @keyframes adpulse { from { box-shadow: 0 0 0 0 rgba(245,61,123,.6); } to { box-shadow: 0 0 0 6px rgba(245,61,123,0); } }
+  @keyframes adglow { from { box-shadow: 0 0 0 5px rgba(245,61,123,.10), 0 18px 44px -14px rgba(245,61,123,.5); } to { box-shadow: 0 0 0 9px rgba(245,61,123,.22), 0 18px 54px -10px rgba(245,61,123,.85); } }
+  @media (prefers-reduced-motion: reduce) { .adrib .in, .tag.ad, .gc { animation: none; } }
+
+  /* ===== 広告限定クーポン（普通のクーポンカード） ===== */
+  .cpn { position: relative; overflow: hidden; padding: 16px 14px 14px; text-align: center; }
+  .cpn::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.65) 50%, transparent 70%); animation: shine 2.6s ease-in-out infinite; }
+  .cpn-top { display: flex; align-items: center; justify-content: space-between; }
+  .cpn-k { font-size: 10px; font-weight: 900; letter-spacing: .25em; color: var(--p3); }
+  .cpn .lim { font-size: 10px; font-weight: 800; color: var(--amber); border: 1px solid rgba(251,191,36,.4); padding: 3px 7px; border-radius: 6px; white-space: nowrap; }
+  .cpn-amt { font-size: 64px; line-height: 1; color: var(--pd); margin-top: 12px; letter-spacing: -.02em; } .cpn-amt i { font-style: normal; font-size: 20px; margin-left: 2px; }
+  .cpn-ttl { font-size: 13px; font-weight: 800; margin-top: 6px; }
+  .cpn-code { margin: 12px auto 0; display: flex; align-items: center; gap: 8px; max-width: 320px; background: #fff; border: 1px dashed rgba(31,37,56,.35); border-radius: 12px; padding: 8px 8px 8px 12px; position: relative; }
+  .cpn-code span { font-size: 10px; color: var(--mu); flex: none; } .cpn-code b { font-size: 18px; letter-spacing: .14em; flex: 1; text-align: left; } .cpn-code button { flex: none; font-size: 11px; font-weight: 800; padding: 7px 10px; border-radius: 8px; border: 1px solid var(--bd2); background: var(--el); color: var(--ink); }
+  .cpn-exp { font-size: 11px; color: var(--ink2); margin-top: 10px; line-height: 1.6; }
+  .cpn-plus { margin-top: 10px; font-size: 11.5px; padding: 9px 10px; border-radius: 10px; background: var(--amberbg); color: var(--amber); border: 1px solid rgba(245,158,11,.4); line-height: 1.5; } .cpn-plus b { color: var(--pd); }
+  .cpn .act { margin-top: 12px; position: relative; } .cpn .act .pri { width: 100%; padding: 13px; border-radius: 12px; border: 0; background: var(--p); color: #fff; font-weight: 900; font-size: 14px; box-shadow: 0 8px 20px -8px rgba(245,61,123,.8); }
+  @media (prefers-reduced-motion: reduce) { .cpn::before { animation: none; } }
+
+  /* ===== 広告限定クーポン（リッチ・チケット・カウントダウン） ===== */
+  .gc.luxe { background: linear-gradient(135deg, #f7e3c0, #fff7ea 45%, #efd49a); border: 0; padding: 8px; border-radius: 22px; animation: none; box-shadow: 0 26px 60px -26px rgba(120,80,20,.65), 0 0 0 1px rgba(212,160,23,.55); }
+  .gc.luxe .adrib { border-radius: 14px 14px 0 0; background: linear-gradient(90deg, #2a1526, #4a1230, #2a1526); color: #e9c877; }
+  .tkt { position: relative; overflow: hidden; border-radius: 0 0 16px 16px; background: radial-gradient(120% 90% at 18% 0%, #4a1230 0%, #2a1526 45%, #171a2a 100%); color: #fff; }
+  .tkt::before { content: ""; position: absolute; inset: 7px; border: 1px solid rgba(233,200,119,.45); border-radius: 11px; pointer-events: none; z-index: 2; }
+  .tkt::after { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(135deg, rgba(255,255,255,.03) 0 2px, transparent 2px 11px); pointer-events: none; }
+  .tkt-shine { position: absolute; inset: 0; background: linear-gradient(115deg, transparent 35%, rgba(255,230,160,.22) 50%, transparent 65%); animation: shine 3.2s ease-in-out infinite; pointer-events: none; z-index: 1; }
+  .tkt-main { position: relative; padding: 22px 18px 16px; text-align: center; z-index: 1; }
+  .tkt-brand { font-family: var(--serif); font-weight: 700; font-size: 12px; letter-spacing: .34em; color: #e9c877; display: flex; justify-content: center; align-items: center; gap: 10px; } .tkt-brand i { font-style: normal; opacity: .7; }
+  .tkt-k { margin-top: 10px; font-size: 9.5px; letter-spacing: .3em; color: rgba(255,255,255,.55); }
+  .tkt-amt { margin-top: 6px; line-height: 1; display: flex; align-items: baseline; justify-content: center; gap: 4px; }
+  .tkt-amt b { font-family: var(--serif); font-weight: 600; font-size: 92px; letter-spacing: -.02em; background: linear-gradient(180deg, #fff6d0 0%, #ecd08a 32%, #b8860b 58%, #ffe9a8 86%); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 2px 0 rgba(0,0,0,.4)); }
+  .tkt-amt i { font-style: normal; font-size: 18px; font-weight: 800; color: #e9c877; }
+  .tkt-ttl { margin-top: 4px; font-size: 12px; color: rgba(255,255,255,.85); letter-spacing: .08em; }
+  .tkt-cd { margin: 14px auto 0; max-width: 310px; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 9px 14px; border-radius: 12px; background: rgba(0,0,0,.38); border: 1px solid rgba(233,200,119,.35); }
+  .tkt-cd span { font-size: 10.5px; color: rgba(255,255,255,.7); } .tkt-cd b { font-size: 36px; line-height: 1; color: #ffe9a8; letter-spacing: .06em; font-variant-numeric: tabular-nums; }
+  .tkt-cd.hot { border-color: rgba(255,107,138,.7); } .tkt-cd.hot b { color: #ff6b8a; animation: hot 1s ease-in-out infinite; }
+  .tkt-tear { position: relative; height: 0; border-top: 2px dashed rgba(255,255,255,.22); margin: 4px 16px; z-index: 3; }
+  .tkt-tear i { position: absolute; top: -13px; width: 26px; height: 26px; border-radius: 50%; background: #f8ead0; box-shadow: inset 0 2px 4px rgba(0,0,0,.25); } .tkt-tear i:first-child { left: -29px; } .tkt-tear i:last-child { right: -29px; }
+  .tkt-stub { position: relative; padding: 16px 16px 16px; text-align: center; z-index: 1; }
+  .tkt-code { display: flex; align-items: center; gap: 10px; padding: 8px 8px 8px 12px; border-radius: 12px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.14); }
+  .tkt-code span { font-size: 9px; letter-spacing: .3em; color: #e9c877; flex: none; } .tkt-code b { flex: 1; text-align: left; font-family: var(--serif); font-weight: 700; font-size: 23px; letter-spacing: .16em; color: #fff; } .tkt-code button { flex: none; font-size: 11px; font-weight: 800; padding: 7px 11px; border-radius: 8px; border: 1px solid rgba(233,200,119,.6); background: transparent; color: #e9c877; }
+  .tkt-plus { margin-top: 10px; font-size: 11.5px; color: rgba(255,255,255,.8); } .tkt-plus b { color: #ffe9a8; }
+  .tkt-cta { margin-top: 12px; width: 100%; padding: 14px; border: 0; border-radius: 12px; font-weight: 900; font-size: 14px; letter-spacing: .04em; color: #2a1526; background: linear-gradient(180deg, #ffe9a8, #e9c877 50%, #c9981c); box-shadow: 0 10px 24px -8px rgba(233,200,119,.8), inset 0 1px 0 rgba(255,255,255,.6); }
+  .tkt-cta:active { transform: scale(.985); }
+  .tkt-note { margin-top: 10px; font-size: 10px; line-height: 1.6; color: rgba(255,255,255,.5); }
+  .tkt .ended { display: none; position: absolute; inset: 0; z-index: 4; align-items: center; justify-content: center; background: rgba(0,0,0,.5); font-weight: 900; font-size: 16px; letter-spacing: .2em; color: #fff; }
+  .tkt.end { filter: grayscale(.9); } .tkt.end .ended { display: flex; } .tkt.end .tkt-cta { opacity: .5; }
+  @media (prefers-reduced-motion: reduce) { .tkt-shine, .tkt-cd.hot b { animation: none; } }
+
+  /* ===== タイムライン（SNS） ===== */
+  .tl .pc { padding: 12px 12px 10px; border-bottom: 1px solid var(--bd); }
+  .tl .pc:last-child { border-bottom: 0; }
+  .tl .ph { display: flex; align-items: center; gap: 9px; }
+  .tl .ph img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; object-position: 50% 20%; }
+  .tl .ph b { font-size: 13px; display: block; }
+  .tl .ph small { font-size: 10px; color: var(--mu); display: block; }
+  .tl .ph .kind { margin-left: auto; font-size: 9px; font-weight: 800; padding: 2px 7px; border-radius: 5px; background: var(--el); color: var(--ink2); }
+  .tl .ph .kind.q { background: var(--greenbg); color: var(--green); }
+  .tl .ph .kind.s { background: var(--amberbg); color: var(--amber); }
+  .tl .ph .kind.i { background: rgba(29,78,216,.10); color: var(--sky); }
+  .tl .tx { font-size: 13px; margin: 8px 0 0; white-space: pre-line; }
+  .tl .qs { margin: 10px 0 0; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; background: rgba(34,197,94,.08); border: 1px solid rgba(34,197,94,.4); }
+  .tl .qs .t { font-size: 20px; color: var(--green); }
+  .tl .qs .t small { display: block; font-size: 10px; color: var(--mu); font-family: var(--sans); font-weight: 500; }
+  .tl .qs button { margin-left: auto; }
+  .tl .im { margin: 10px 0 0; border-radius: 12px; overflow: hidden; aspect-ratio: 4 / 3; background: var(--el); }
+  .tl .im img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; }
+  .tl .sc { margin: 10px 0 0; display: flex; gap: 6px; flex-wrap: wrap; }
+  .tl .sc span { font-size: 11px; padding: 5px 9px; border-radius: 8px; background: var(--el); border: 1px solid var(--bd2); }
+  .tl .sc span.on { border-color: var(--amber); color: var(--amber); }
+  .tl .ac { display: flex; align-items: center; gap: 14px; margin-top: 10px; font-size: 12px; color: var(--mu); }
+  .tl .ac button { background: none; border: 0; padding: 0; display: inline-flex; align-items: center; gap: 4px; color: var(--mu); font-weight: 700; }
+  .tl .ac button.on { color: var(--p); }
+  .tl .ac button .h { font-size: 15px; transition: transform .15s; }
+  .tl .ac button.on .h { transform: scale(1.25); }
+  .tl .ac .bk { margin-left: auto; }
+
+  /* ===== 推しコメ ===== */
+  .osh { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; padding-bottom: 4px; }
+  .osh::-webkit-scrollbar { display: none; }
+  .osh .o { flex: none; width: 250px; padding: 12px; }
+  .osh .o .ph { display: flex; align-items: center; gap: 8px; }
+  .osh .o .ph img { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; object-position: 50% 20%; }
+  .osh .o .ph b { font-size: 12px; display: block; }
+  .osh .o .ph small { font-size: 10px; color: var(--mu); }
+  .osh .o p { margin: 8px 0 0; font-size: 12px; color: var(--ink); }
+  .osh .o .tg { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 8px; }
+  .osh .o .tg span { font-size: 10px; color: var(--p3); background: rgba(245,61,123,.12); padding: 2px 7px; border-radius: 5px; }
+  .osh .o .by { margin-top: 8px; font-size: 10px; color: var(--mu); }
+
+  /* ===== チャット予約 ===== */
+  .chat { background: var(--bg2); }
+  .chat .ch { display: flex; align-items: center; gap: 9px; padding: 11px 12px; border-bottom: 1px solid var(--bd); background: var(--card); }
+  .chat .ch .bot { width: 34px; height: 34px; border-radius: 50%; background: var(--p); display: flex; align-items: center; justify-content: center; }
+  .chat .ch .bot img { width: 18px; filter: brightness(10); }
+  .chat .ch b { display: block; font-size: 13px; }
+  .chat .ch small { display: block; font-size: 10px; color: var(--green); }
+  .chat .log { padding: 12px; display: flex; flex-direction: column; gap: 10px; min-height: 220px; }
+  .m { max-width: 86%; padding: 9px 12px; border-radius: 16px; font-size: 13px; line-height: 1.5; animation: pop .25s ease-out; }
+  @keyframes pop { from { opacity: 0; transform: translateY(6px); } }
+  .m.b { align-self: flex-start; background: var(--card); border: 1px solid var(--bd); border-bottom-left-radius: 4px; box-shadow: 0 2px 8px -4px rgba(31,37,56,.15); }
+  .m.u { align-self: flex-end; background: var(--p); color: #fff; border-bottom-right-radius: 4px; }
+  .m.b .typing { display: inline-flex; gap: 3px; } .m.b .typing i { width: 5px; height: 5px; border-radius: 50%; background: var(--mu); animation: ty 1s infinite; } .m.b .typing i:nth-child(2) { animation-delay: .15s; } .m.b .typing i:nth-child(3) { animation-delay: .3s; }
+  @keyframes ty { 0%,100% { opacity: .3; transform: translateY(0); } 50% { opacity: 1; transform: translateY(-3px); } }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; align-self: flex-start; max-width: 100%; animation: pop .25s ease-out; }
+  .chips button { padding: 8px 12px; border-radius: 999px; border: 1px solid rgba(245,61,123,.5); background: transparent; color: var(--p3); font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; }
+  .chips button img { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; object-position: 50% 20%; }
+  .chips button small { color: var(--mu); font-weight: 500; }
+  .chips button:active { background: var(--pg); }
+  .urlcard { align-self: stretch; background: var(--card); border: 1px solid rgba(6,199,85,.45); border-radius: 16px; padding: 12px; animation: pop .3s ease-out; }
+  .urlcard .t { font-size: 11px; font-weight: 800; color: var(--green); letter-spacing: .1em; }
+  .urlcard .sm { margin: 8px 0 0; padding: 10px; border-radius: 10px; background: #FFF7FA; font-size: 12px; color: var(--ink2); white-space: pre-line; border: 1px solid var(--bd); max-height: 150px; overflow: auto; }
+  .urlcard .btns { display: grid; gap: 7px; margin-top: 10px; }
+  .urlcard .btns a, .urlcard .btns button { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 13px; border-radius: 12px; font-weight: 800; font-size: 14px; border: 0; }
+  .urlcard .line { background: var(--line); color: #fff; }
+  .urlcard .web { background: var(--el); color: var(--ink); border: 1px solid var(--bd2) !important; }
+  .urlcard .tel { background: transparent; color: var(--ink2); border: 1px solid var(--bd2) !important; font-size: 13px; }
+  .urlcard .url { margin-top: 8px; font-size: 10px; color: var(--mu); word-break: break-all; }
+  .chat .reset { padding: 8px 12px 12px; text-align: right; }
+  .chat .reset button { background: none; border: 0; color: var(--mu); font-size: 11px; text-decoration: underline; }
+
+  /* ===== 店舗情報・フッター ===== */
+  .info { padding: 14px; font-size: 12px; color: var(--ink2); display: grid; gap: 6px; }
+  .info b { color: var(--ink); }
+  .foot { margin: 26px 0 10px; font-size: 10px; color: var(--mu); line-height: 1.7; }
+  .foot .pw { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; color: var(--ink2); }
+  .foot .pw img { height: 14px; }
+
+  /* ===== 固定バー ===== */
+  .fix { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; background: rgba(255,255,255,.94); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-top: 1px solid var(--bd); padding: 10px 12px calc(10px + var(--sab)); }
+  .fix .in { max-width: 520px; margin: 0 auto; display: grid; grid-template-columns: 52px 1fr 1fr; gap: 8px; }
+  .fix a, .fix button { display: flex; align-items: center; justify-content: center; gap: 6px; height: 50px; border-radius: 14px; font-weight: 900; font-size: 14px; border: 0; }
+  .fix .tel { background: var(--el); color: var(--ink2); border: 1px solid var(--bd2); }
+  .fix .ch { background: linear-gradient(90deg, var(--p), #ff7aa8); color: #fff; box-shadow: 0 6px 20px -6px rgba(245,61,123,.8); }
+  .fix .ln { background: var(--line); color: #fff; }
+  .toast { position: fixed; left: 50%; bottom: calc(96px + var(--sab)); transform: translateX(-50%) translateY(10px); background: #1F2538; color: #fff; font-size: 12px; font-weight: 700; padding: 10px 14px; border-radius: 999px; opacity: 0; transition: .25s; z-index: 60; white-space: nowrap; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  /* ===== 5秒滞在クーポン ===== */
+  .dw { position: fixed; inset: 0; z-index: 70; }
+  .dw .dw-bg { position: absolute; inset: 0; background: rgba(31,37,56,.55); opacity: 0; transition: opacity .3s; }
+  .dw .dw-card { position: absolute; left: 0; right: 0; bottom: 0; max-width: 520px; margin: 0 auto; background: #fff; border-radius: 24px 24px 0 0; padding: 18px 18px calc(18px + var(--sab)); text-align: center; transform: translateY(100%); transition: transform .45s cubic-bezier(.2,.9,.3,1.1); box-shadow: 0 -20px 60px rgba(245,61,123,.25); }
+  .dw.on .dw-bg { opacity: 1; } .dw.on .dw-card { transform: translateY(0); }
+  .dw-k { font-size: 12px; font-weight: 800; color: var(--p3); letter-spacing: .06em; }
+  .dw-amt { font-size: 56px; line-height: 1.05; color: var(--pd); margin-top: 4px; }
+  .dw-amt i { font-style: normal; font-size: 20px; margin-left: 2px; }
+  .dw-t { font-size: 13px; margin-top: 6px; color: var(--ink2); }
+  .dw-t b { color: var(--ink); } .dw-t .dwT { font-size: 20px; color: var(--pd); margin-left: 2px; }
+  .dw-code { display: inline-block; margin-top: 10px; font-size: 16px; letter-spacing: .14em; background: var(--bg); border: 1px dashed rgba(31,37,56,.35); padding: 6px 14px; border-radius: 8px; }
+  .dw-note { font-size: 10.5px; color: var(--mu); margin: 10px 0 0; line-height: 1.6; }
+  .dw-go { display: block; width: 100%; margin-top: 12px; padding: 15px; border: 0; border-radius: 14px; background: linear-gradient(90deg, var(--p), #ff7aa8); color: #fff; font-weight: 900; font-size: 15px; box-shadow: 0 8px 24px -8px rgba(245,61,123,.8); }
+  .dw-later { display: block; width: 100%; margin-top: 8px; padding: 10px; border: 0; background: none; color: var(--mu); font-size: 12px; text-decoration: underline; }
+  .dwbar { position: fixed; left: 12px; right: 12px; bottom: calc(78px + var(--sab)); z-index: 49; max-width: 520px; margin: 0 auto; display: flex; align-items: center; gap: 8px; padding: 8px 8px 8px 12px; border-radius: 14px; background: #fff; border: 1px solid rgba(245,61,123,.5); box-shadow: 0 10px 30px -8px rgba(245,61,123,.5); font-size: 12px; animation: pop .3s ease-out; }
+  .dwbar[hidden] { display: none; }
+  .dwbar .l { min-width: 0; line-height: 1.2; } .dwbar .l b { color: var(--pd); } .dwbar .l small { display: block; font-size: 9.5px; color: var(--mu); }
+  .dwbar .t { margin-left: auto; font-size: 18px; color: var(--pd); flex: none; }
+  .dwbar button { flex: none; padding: 9px 11px; border: 0; border-radius: 10px; background: var(--p); color: #fff; font-weight: 800; font-size: 12px; }
+  .dwbar.hot { border-color: var(--pd); animation: hot 1s ease-in-out infinite; } .dwbar.hot .t { color: #dc2626; }
+  @keyframes hot { 0%,100% { box-shadow: 0 10px 30px -8px rgba(245,61,123,.5); } 50% { box-shadow: 0 10px 30px -4px rgba(220,38,38,.75); } }
+  .dwbar.end { border-color: var(--bd2); box-shadow: none; } .dwbar.end .t { color: var(--mu); font-size: 13px; } .dwbar.end button { background: var(--el); color: var(--mu); }
+  .urlcard .dwline { margin-top: 8px; font-size: 11px; font-weight: 700; color: var(--pd); display: flex; align-items: center; gap: 6px; }
+  .urlcard .dwline .dwT { font-size: 15px; }
+  .urlcard .btns .web.pri { background: linear-gradient(90deg, var(--p), #ff7aa8); color: #fff; border: 0 !important; font-size: 15px; }
+  @media (prefers-reduced-motion: reduce) { .ticker .tk, .live i, .res .cp::before { animation: none; } }
+  @media (min-width: 900px) {
+    .wrap, .bar .in, .fix .in { max-width: 560px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="bar"><div class="in">
+  <img src="img/mn_logo_light.svg" alt="メンエスなう"><span class="x">×</span><span class="store">Aroma Jewels</span>
+  <span class="live"><i></i>LIVE <span class="num" id="clock">--:--:--</span></span>
+</div></div>
+<div class="ticker"><div class="tk" id="tk"></div></div>
+
+<div class="wrap">
+
+  <!-- ===== FV ===== -->
+  <section class="hero" id="top">
+    <div class="fv" id="fv">
+      <img src="img/fv.webp" alt="初めて遊ぶ人なら 最初は王道！間違いなし 今すぐアロマジュエルズで遊ぼう" width="941" height="1672" fetchpriority="high" id="fvImg">
+      <canvas id="oil" aria-hidden="true"></canvas>
+      <a class="fvcta" href="#all" data-cta="fv_cta" aria-label="本日のセラピストを見る"></a>
+    </div>
+    <p class="sub">新宿・秋葉原・五反田・新橋の7つの隠れ家。メンエスなうの「なう」機能をぜんぶ詰め込んだ、このページだけの予約窓口。</p>
+    <div class="feat">
+      <span class="on">● リアルタイム出勤タイムライン</span><span>出勤表 全員3列</span><span>広告限定クーポン</span><span>出勤タイムライン</span><span>チャット予約</span><span>フォロー通知</span>
+    </div>
+
+  </section>
+
+  <!-- ===== ライブ出勤タイムライン（ウィジェット統合） ===== -->
+  <section class="mod" id="live">
+    <div class="mh"><span class="tag">LIVE</span><h2>今日の出勤タイムライン</h2><span class="r">赤線＝いま・行タップで予約</span></div>
+    <div class="card wg gt">
+      <div class="top">
+        <div class="t">いま会える人<small id="wgDate">—</small></div>
+        <div class="big"><span class="num"><span id="onCount">0</span><i>人</i></span><small id="onLabel">出勤中</small></div>
+      </div>
+      <div class="sum">
+        <div class="g"><b class="num" id="nowCount">0</b><span>今すぐ可</span></div>
+        <div class="a"><b class="num" id="nextCount">0</b><span>このあと出勤</span></div>
+        <div class="p"><b class="num" id="soonCount">0</b><span>最短ご案内</span></div>
+      </div>
+      <div class="tabs incard" id="areaTabs"></div>
+      <div class="ax"><div></div><div class="ticks" id="ticks"></div></div>
+      <div class="rows" id="gtRows"></div>
+      <div class="leg"><span><i style="background:var(--p)"></i>出勤中</span><span><i style="background:rgba(245,158,11,.5)"></i>このあと</span><span><i style="background:rgba(31,37,56,.15)"></i>退勤済</span><span style="margin-left:auto">赤線＝いま</span></div>
+      <div class="foot"><span>● 公式出勤表 × キャスカン空き状況を同期（<b id="fetched"></b> 取得）</span><span class="upd">最終更新 <b id="upd">0秒前</b></span></div>
+    </div>
+  </section>
+
+  <!-- ===== 3列出勤表（全員） ===== -->
+  <section class="mod" id="all">
+    <div class="mh"><span class="tag">ALL</span><h2>今日の出勤表</h2><span class="r" id="allSt">—</span></div>
+    <div class="tabs" id="allTabs"></div>
+    <div class="g3" id="g3"></div>
+  </section>
+
+  <!-- ===== 広告限定クーポン ===== -->
+  <section class="mod" id="gacha">
+    <div class="mh ad"><span class="tag ad">AD ONLY</span><h2>この広告を見た方<em>限定</em>クーポン</h2><span class="r">初回限定・全コース対象</span></div>
+    <div class="card gc luxe">
+      <div class="adrib"><div class="in"><span>この広告を見た方だけ</span><span>通常ページでは出ません</span><span>全コース 1,000円OFF</span><span>WEB予約ならさらに 2,000円OFF</span><span>この広告を見た方だけ</span><span>通常ページでは出ません</span><span>全コース 1,000円OFF</span><span>WEB予約ならさらに 2,000円OFF</span></div></div>
+      <div class="tkt" id="cpn">
+        <div class="tkt-shine"></div>
+        <div class="ended">EXPIRED ・ 終了しました</div>
+        <div class="tkt-main">
+          <div class="tkt-brand"><span>AROMA JEWELS</span><i>×</i><span>MENESNOW</span></div>
+          <div class="tkt-k">AD LIMITED COUPON ・ 初回限定 ・ 1端末1回</div>
+          <div class="tkt-amt"><b>1,000</b><i>円OFF</i></div>
+          <div class="tkt-ttl">この広告を見た方限定 ・ 全コース対象</div>
+          <div class="tkt-cd" id="cpCd"><span>受け取りから</span><b class="num cpT" id="cpT">60:00</b><span>で消えます</span></div>
+        </div>
+        <div class="tkt-tear"><i></i><i></i></div>
+        <div class="tkt-stub">
+          <div class="tkt-code"><span>CODE</span><b id="cpCode">—</b><button id="copyCp" data-cta="coupon_copy">コピー</button></div>
+          <div class="tkt-plus">＋ このページから <b>15分以内のWEB予約</b> なら <b>さらに 2,000円OFF</b></div>
+          <button class="tkt-cta" id="useCp" data-cta="coupon_use">このクーポンで予約する</button>
+          <div class="tkt-note">チャット予約なら自動で乗ります。電話の場合は「メンエスなうの広告クーポン」とお伝えください。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SNS タイムライン ===== -->
+  <section class="mod" id="feed">
+    <div class="mh"><span class="tag">SNS</span><h2>セラピストのタイムライン</h2><span class="r">空き枠は投稿から予約</span></div>
+    <div class="card tl" id="tlList"></div>
+  </section>
+
+  <!-- ===== 推しコメ ===== -->
+  <section class="mod" id="oshi">
+    <div class="mh"><span class="tag">OSHIKOME</span><h2>推しコメ</h2><span class="r">会員の投稿から</span></div>
+    <div class="osh" id="oshList"></div>
+  </section>
+
+  <!-- ===== チャット予約 ===== -->
+  <section class="mod" id="chat">
+    <div class="mh"><span class="tag">CHAT</span><h2>チャットで予約URLをつくる</h2><span class="r">入力ゼロ・3タップ</span></div>
+    <div class="card chat">
+      <div class="ch"><div class="bot"><img src="img/mn_logo.svg" alt=""></div><div><b>メンエスなう 予約ボット</b><small>● オンライン・Aroma Jewels 専用</small></div></div>
+      <div class="log" id="log"></div>
+      <div class="reset"><button id="chatReset">最初からやり直す</button></div>
+    </div>
+  </section>
+
+  <!-- ===== 店舗情報 ===== -->
+  <section class="mod" id="store">
+    <div class="mh"><span class="tag">STORE</span><h2>Aroma Jewels（アロマジュエルズ）</h2></div>
+    <div class="card info">
+      <div><b>営業時間</b> 10:00〜翌5:00（最終受付は要確認）</div>
+      <div><b>ルーム</b> 新宿御苑・新宿三丁目・東新宿・西新宿・秋葉原・五反田・新橋（住所は予約確定後にご案内）</div>
+      <div><b>料金</b> 60分 ¥12,000（新規 ¥14,000→¥12,000）／90分 ¥18,000／120分 ¥23,000／150分 ¥28,000</div>
+      <div><b>お電話</b> <a href="tel:05054449830" class="num" data-cta="tel_info">050-5444-9830</a></div>
+      <div style="color:var(--mu)">当店は健全なリラクゼーションサロンです。性的サービスは一切ありません。18歳未満の方はご利用いただけません。</div>
+    </div>
+  </section>
+
+  <div class="foot">
+    <div class="pw"><span>powered by</span><img src="img/mn_logo_light.svg" alt="メンエスなう"></div>
+    出勤情報は店舗公式サイトの出勤表と同期しています。最短ご案内の時刻はキャスカン（店舗予約システム）の空き状況を同期して表示しています。更新間隔があるため、最終のご案内時刻は予約フォームでご確認ください。クーポンは本ページ限定・新規割との併用可否は店舗にご確認ください。<br>
+    © Aroma Jewels / メンエスなう（株式会社cre8ion）
+  </div>
+</div>
+
+<!-- 5秒滞在で配布: ページ限定・WEB予約限定・カウントダウン -->
+<div class="dw" id="dw" hidden>
+  <div class="dw-bg" id="dwBg"></div>
+  <div class="dw-card">
+    <div class="dw-k">🎁 このページを見てくれた人だけ</div>
+    <div class="dw-amt num">2,000<i>円OFF</i></div>
+    <div class="dw-t">このページからの<b>WEB予約限定</b>　残り <b class="num dwT">15:00</b></div>
+    <div class="dw-code num" id="dwCode">AJ-LP-0000</div>
+    <p class="dw-note">LINE・電話では使えません。下の「WEB予約」から送った予約だけに適用。広告限定クーポン（1,000円OFF）と併用できます。</p>
+    <button class="dw-go" id="dwGo" data-cta="dwell_go">このクーポンでWEB予約する</button>
+    <button class="dw-later" id="dwLater">あとで（残り時間は画面下に出ます）</button>
+  </div>
+</div>
+<div class="dwbar" id="dwbar" hidden><span class="l">🎟 ページ限定 <b>2,000円OFF</b><small>WEB予約のみ</small></span><span class="num t dwT">15:00</span><button id="dwUse" data-cta="dwell_bar">WEB予約で使う</button></div>
+<div class="fix"><div class="in">
+  <a class="tel" href="tel:05054449830" data-cta="tel_bar" aria-label="電話">📞</a>
+  <button class="ch" id="barChat" data-cta="chat_bar">💬 チャットで予約</button>
+  <a class="ln" id="barLine" href="#" target="_blank" rel="noopener" data-cta="line_bar">LINEで予約</a>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<script src="cast.js"></script>
+<script>
+  // ---------- 定数 ----------
+  var AREAS = ["新宿", "秋葉原", "五反田", "新橋"];
+  var COURSES = [["60分", 12000, 14000], ["90分", 18000, 0], ["120分", 23000, 0, "人気"], ["150分", 28000, 0, "本指名のみ"]];
+  var LINE_ID = "@302eqzhx", RESERVE = "https://men-esthe.co.jp/store/a6eEGLAF/booking/", TEL = "050-5444-9830";
+  var UTM = "utm_source=men-esthe.co.jp&utm_medium=cpc&utm_campaign=menesnow_lp_aromajewels_v6";
+  var qs = new URLSearchParams(location.search);
+  var gclid = qs.get("gclid");
+  var NOWQ = NOWQ || "19:00"; if (NOWQ === "live" || NOWQ === "real") NOWQ = ""; // デモ既定は 19:00。?now=live で実時刻
+  if (qs.get("reset")) { try { localStorage.removeItem("aj6_coupon"); localStorage.removeItem("aj6_follow"); localStorage.removeItem("aj6_dwell"); } catch (_) {} }
+
+  // ---------- 時間 ----------
+  function hm(s) { var p = s.split(":"); return (+p[0]) + (+p[1]) / 60; }
+  function fmt(h) { var H = Math.floor(h), M = Math.round((h - H) * 60); var d = H >= 24 ? "翌" : ""; H = H % 24; return d + (H < 10 ? "0" : "") + H + ":" + (M < 10 ? "0" : "") + M; }
+  function fmtP(h) { var H = Math.floor(h) % 24, M = Math.round((h - Math.floor(h)) * 60); return (H < 10 ? "0" : "") + H + ":" + (M < 10 ? "0" : "") + M; }
+  function yen(n) { return "¥" + n.toLocaleString("ja-JP"); }
+  function nowJST() {
+    var q = NOWQ, d = new Date();
+    var parts = new Intl.DateTimeFormat("ja-JP", { timeZone: "Asia/Tokyo", year: "numeric", month: "numeric", day: "numeric", weekday: "short", hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false }).formatToParts(d);
+    var H = 0, M = 0, S = 0, mo = 1, da = 1, wd = "", yr = 2026;
+    parts.forEach(function (p) { if (p.type === "hour") H = +p.value % 24; if (p.type === "minute") M = +p.value; if (p.type === "second") S = +p.value; if (p.type === "month") mo = +p.value; if (p.type === "day") da = +p.value; if (p.type === "weekday") wd = p.value; if (p.type === "year") yr = +p.value; });
+    if (q && /^\d{1,2}:\d{2}$/.test(q)) { var qp = q.split(":"); H = +qp[0]; M = +qp[1]; S = d.getSeconds(); }
+    var h = H + M / 60, preOpen = h >= 5 && h < 10; if (h < 5) h += 24;
+    return { h: h, H: H, M: M, S: S, preOpen: preOpen, label: mo + "/" + da + "（" + wd + "）", iso: yr + "-" + (mo < 10 ? "0" : "") + mo + "-" + (da < 10 ? "0" : "") + da };
+  }
+  var now = nowJST();
+  function hash(s) { var h = 0; for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0; return Math.abs(h); }
+  // 状態: on / next / off。実データ: c[11] = キャスカンの「次回案内」(HH:MM) / "FULL"(予約満了)。CAST_FETCHED 時点のスナップショット
+  function nx(c) { var v = c[11]; if (!v || v === "FULL") return null; var t = hm(v); if (t < 5) t += 24; return t; }
+  function st(c) {
+    var a = hm(c[6]), b = hm(c[7]), n = nx(c), before = now.preOpen || now.h < a;
+    if (c[11] === "FULL") return now.h >= b && !now.preOpen ? { s: "off", t: b } : { s: before ? "next" : "on", sub: "full", t: before ? a : b };
+    if (before) { var t0 = n != null ? Math.max(a, n) : a; return { s: "next", t: t0, late: t0 > a + 0.01 }; }
+    if (now.h >= b) return { s: "off", t: b };
+    if (n == null || n <= now.h + 0.01) return { s: "on", sub: "now", t: now.h };
+    if (n >= b) return { s: "on", sub: "full", t: b };
+    return { s: "on", sub: "soon", t: n };
+  }
+  function pillOf(x) {
+    if (x.sub === "full") return '<span class="pill full">本日満了</span>';
+    if (x.s === "on" && x.sub === "now") return '<span class="pill now">今すぐ可</span>';
+    if (x.s === "on" && x.sub === "soon") return '<span class="pill next">最短 ' + fmt(x.t) + '〜</span>';
+    if (x.s === "next") return '<span class="pill next">' + (x.late ? '最短 ' + fmt(x.t) + '〜' : fmt(x.t) + '〜出勤') + '</span>';
+    return '<span class="pill off">退勤済</span>';
+  }
+  function byId(id) { for (var i = 0; i < CAST.length; i++) if (CAST[i][0] === id) return CAST[i]; }
+  function first(n) { return n.split(" ")[0]; }
+  function agetxt(c) { return c[2] ? c[2] + "歳" : "NEW FACE"; }
+  function tomorrowIso() { var d = new Date(now.iso + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() + 1); return d.toISOString().slice(0, 10); }
+  function tlBtn(c) { return '<button class="fol tlb" data-tl="' + c[0] + '" aria-label="タイムラインを開く" aria-expanded="false">＋</button>'; }
+  var img = function (c) { return "img/cast/" + c[0] + ".jpg"; };
+
+  // ---------- 計測 ----------
+  function track(ev, props) { try { if (window.posthog) posthog.capture(ev, props || {}); if (window.gtag) gtag("event", ev, props || {}); } catch (_) {} }
+  document.addEventListener("click", function (e) { var t = e.target.closest("[data-cta]"); if (t) track("lp_cta", { cta: t.getAttribute("data-cta") }); });
+  function toast(msg) { var t = document.getElementById("toast"); t.textContent = msg; t.classList.add("show"); clearTimeout(t._h); t._h = setTimeout(function () { t.classList.remove("show"); }, 1800); }
+
+  // ---------- FV: 画像の上を金色のオイルが垂れる（時間関数・フレームレート非依存） ----------
+  (function oil() {
+    var box = document.getElementById("fv"), cv = document.getElementById("oil"), im = document.getElementById("fvImg");
+    if (!box || !cv || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var ctx = cv.getContext("2d"), M = document.createElement("canvas"), mc = M.getContext("2d");
+    var W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2), drips = [], t0 = performance.now(), nextAt = t0 + 300, vis = true;
+    function size() { W = box.clientWidth; H = box.clientHeight; if (!W || !H) return; cv.width = M.width = W * dpr; cv.height = M.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); mc.setTransform(dpr, 0, 0, dpr, 0, 0); }
+    size(); window.addEventListener("resize", size); if (!im.complete) im.addEventListener("load", size);
+    function easeOut(k) { return 1 - Math.pow(1 - Math.min(1, Math.max(0, k)), 3); }
+    function spawn(x, w, v) { drips.push({ x: x, w: w || 9 + Math.random() * 11, v: v || 26 + Math.random() * 34, born: performance.now(), ph: Math.random() * 6.28, stopAt: H * (0.45 + Math.random() * 0.62), stopAge: null, dead: false }); }
+    box.addEventListener("pointerdown", function (e) { var r = box.getBoundingClientRect(); spawn(e.clientX - r.left, 14 + Math.random() * 8, 50 + Math.random() * 40); });
+    box.addEventListener("pointermove", function (e) { if (e.pointerType === "mouse" && Math.random() < .03) { var r = box.getBoundingClientRect(); spawn(e.clientX - r.left); } });
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (e) { vis = e[0].isIntersecting; }).observe(box);
+    (function tick(now) {
+      requestAnimationFrame(tick);
+      if (!vis || document.hidden || !W || !im.complete || !im.naturalWidth) return;
+      var T = (now - t0) / 1000;
+      // 自動で筋を落とす: 最初の 3 秒は密に、その後はときどき。同時最大 9 本
+      if (now > nextAt) { var alive = drips.filter(function (d) { return !d.dead; }).length; if (alive < 9) spawn(W * (0.06 + Math.random() * 0.88)); nextAt = now + (T < 3 ? 350 + Math.random() * 300 : 1400 + Math.random() * 1800); }
+      // 上端の溜まり（細い帯・ゆらぐ）
+      var band = Math.min(H * 0.028, T * 12);
+      mc.clearRect(0, 0, W, H);
+      mc.shadowColor = "#fff"; mc.shadowBlur = 7; mc.fillStyle = "#fff";
+      mc.beginPath(); mc.moveTo(0, 0); mc.lineTo(W, 0); mc.lineTo(W, band * .5);
+      for (var x = W; x >= 0; x -= 6) mc.lineTo(x, band * (.5 + .5 * (0.5 + 0.5 * Math.sin(x * .05 + 1.3)) * (0.6 + 0.4 * Math.sin(x * .013 + T * .6)))); mc.closePath(); mc.fill();
+      drips.forEach(function (d) {
+        if (d.dead) return;
+        var age = (now - d.born) / 1000;
+        var yy = d.v * (0.25 * age + 0.75 * Math.max(0, age - 0.8)); if (yy > H * .6) yy = H * .6 + (yy - H * .6) * .55;
+        if (yy >= d.stopAt) { if (d.stopAge == null) d.stopAge = age; yy = d.stopAt + 5 * (age - d.stopAge); }
+        var fade = d.stopAge == null ? 1 : Math.max(0, 1 - (age - d.stopAge) / 4.5); if (fade <= 0) { d.dead = true; return; }
+        d.y = yy; d.a = fade; d.w0 = Math.min(d.w * 1.7, d.w * (1 + age * .12));
+        var w = d.w0, hx = d.x + Math.sin(T * .9 + d.ph) * 1.5, hy = Math.min(H + 40, yy), hw = w * (1 + 0.3 * Math.min(1, age / 2));
+        mc.globalAlpha = fade;
+        mc.beginPath(); mc.moveTo(d.x - w * .5, 0); mc.lineTo(d.x - w * .32, hy * .84); mc.quadraticCurveTo(hx - hw * 1.1, hy + hw * .1, hx, hy + hw * 1.15); mc.quadraticCurveTo(hx + hw * 1.1, hy + hw * .1, d.x + w * .32, hy * .84); mc.lineTo(d.x + w * .5, 0); mc.closePath(); mc.fill();
+        mc.globalAlpha = 1;
+      });
+      mc.shadowBlur = 0;
+      // 本描画: 筋の中は画像をわずかに拡大・ずらして「屈折」、金色に色づけ、縁とハイライト
+      ctx.clearRect(0, 0, W, H);
+      ctx.drawImage(M, 0, 0, W, H);
+      ctx.globalCompositeOperation = "source-in";
+      ctx.drawImage(im, -W * .012, -H * .006 + 3, W * 1.024, H * 1.012);
+      ctx.globalCompositeOperation = "source-atop";
+      ctx.fillStyle = "rgba(255,205,110,.20)"; ctx.fillRect(0, 0, W, H);
+      var vg = ctx.createLinearGradient(0, 0, 0, H); vg.addColorStop(0, "rgba(255,245,210,.30)"); vg.addColorStop(1, "rgba(255,215,140,.08)"); ctx.fillStyle = vg; ctx.fillRect(0, 0, W, H);
+      ctx.globalCompositeOperation = "lighter"; ctx.fillStyle = "rgba(255,240,200,.06)"; ctx.fillRect(0, 0, W, H); ctx.globalCompositeOperation = "source-atop";
+      drips.forEach(function (d) {
+        if (d.dead || d.y == null) return;
+        var w = d.w0, hy = Math.min(H + 40, d.y);
+        ctx.globalAlpha = d.a;
+        ctx.strokeStyle = "rgba(255,255,255,.85)"; ctx.lineWidth = Math.max(1.2, w * .2); ctx.beginPath(); ctx.moveTo(d.x - w * .2, 0); ctx.lineTo(d.x - w * .14, hy * .82); ctx.stroke();
+        var g = ctx.createRadialGradient(d.x - w * .3, hy + w * .3, 0, d.x, hy + w * .5, w * 1.3); g.addColorStop(0, "rgba(255,255,255,.95)"); g.addColorStop(.35, "rgba(255,240,200,.45)"); g.addColorStop(1, "rgba(0,0,0,0)");
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(d.x, hy + w * .5, w * 1.3, 0, 6.28); ctx.fill();
+        ctx.globalAlpha = 1;
+      });
+      ctx.globalCompositeOperation = "source-over";
+    })(t0);
+  })();
+
+  // ---------- 時計・ティッカー・更新 ----------
+  (function clock() { var el = document.getElementById("clock"), s = now.S; function tick() { var j = new Date(Date.now() + 9 * 3600e3); var sec = NOWQ ? (s = (s + 1) % 60) : j.getUTCSeconds(); var H = NOWQ ? now.H : j.getUTCHours(); var M = NOWQ ? now.M : j.getUTCMinutes(); el.textContent = (H < 10 ? "0" : "") + H + ":" + (M < 10 ? "0" : "") + M + ":" + (sec < 10 ? "0" : "") + sec; } tick(); setInterval(tick, 1000); })();
+  (function upd() { document.getElementById("fetched").textContent = CAST_FETCHED; var el = document.getElementById("upd"), n = 3 + (hash(now.iso) % 40); setInterval(function () { n++; if (n > 180) n = 2; el.textContent = n < 60 ? n + "秒前" : Math.floor(n / 60) + "分前"; }, 1000); el.textContent = n + "秒前"; })();
+
+  // ---------- 状態のまとめ ----------
+  var S = CAST.map(function (c) { return { c: c, x: st(c) }; });
+  var ON = S.filter(function (r) { return r.x.s === "on"; }), NEXT = S.filter(function (r) { return r.x.s === "next"; }), OFF = S.filter(function (r) { return r.x.s === "off"; });
+  NEXT.sort(function (a, b) { return a.x.t - b.x.t; });
+  ON.sort(function (a, b) { var o = { now: 0, soon: 1, full: 2 }; return (o[a.x.sub] - o[b.x.sub]) || (a.x.t - b.x.t); });
+  var follows = {}; try { follows = JSON.parse(localStorage.getItem("aj6_follow") || "{}"); } catch (_) {}
+  function saveF() { try { localStorage.setItem("aj6_follow", JSON.stringify(follows)); } catch (_) {} }
+  function folBtn(c) { return '<button class="fol' + (follows[c[0]] ? ' on' : '') + '" data-f="' + c[0] + '" aria-label="フォロー">' + (follows[c[0]] ? '✓' : '＋') + '</button>'; }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-f]"); if (!b) return;
+    var id = b.getAttribute("data-f"), c = byId(id); follows[id] = !follows[id]; saveF();
+    document.querySelectorAll('[data-f="' + id + '"]').forEach(function (x) { x.classList.toggle("on", !!follows[id]); x.textContent = follows[id] ? "✓" : "＋"; });
+    toast(follows[id] ? first(c[1]) + "さんをフォロー。出勤したら通知します" : "フォローを解除しました");
+    track(follows[id] ? "lp_follow" : "lp_unfollow", { therapist: id });
+  });
+
+  var liveSetArea;
+  // ---------- ライブ出勤タイムライン（ウィジェット統合: 人数/カウンタ/エリアタブ/ガント行+予約/アバター帯/更新） ----------
+  (function live() {
+    var tabs = document.getElementById("areaTabs"), rows = document.getElementById("gtRows"), ticks = document.getElementById("ticks"), T0 = 10, T1 = 29, span = T1 - T0, area = AREAS[0];
+    var pct = function (h) { return Math.max(0, Math.min(100, (h - T0) / span * 100)); };
+    document.getElementById("wgDate").textContent = now.label + (now.preOpen ? "　10:00 OPEN" : "") + "・" + area;
+    ticks.innerHTML = [10, 13, 16, 19, 22, 25, 28].map(function (h) { return '<span style="left:' + pct(h) + '%">' + (h >= 24 ? "翌" + (h - 24) : h) + '</span>'; }).join("");
+    var POSTS = { "377": ["q", "21:30〜 ご案内できます"], "54179": ["s", "本日 21:00〜翌5:00 出勤です"], "14329": ["t", "今日は新しいオイル入れました🌿"], "23191": ["q", "15:20〜 空いてます"], "8462": ["i", "お部屋あたためて待ってます"], "19789": ["t", "深夜もやってます、仕事帰りにどうぞ"], "78182": ["s", "12:00〜21:00 新宿御苑にいます"], "66548": ["q", "20:00〜 空いてます"], "209": ["t", "秋葉原ルーム、今日は11時からいます"], "80598": ["q", "12:20〜 ご案内できます"], "5551": ["t", "五反田はじめての方も多いです、気軽に"], "38364": ["t", "14時から御苑にいます。初めての方歓迎"] };
+    var animN = function (el, n) { var t0 = performance.now(), from = +el.textContent || 0; (function f(t) { var k = Math.min(1, (t - t0) / 700); el.textContent = Math.round(from + (n - from) * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(f); })(t0); };
+    function paintTabs() { tabs.innerHTML = AREAS.map(function (a) { var k = S.filter(function (r) { return r.c[4] === a; }), n = now.preOpen ? k.length : (k.filter(function (r) { return r.x.s === "on"; }).length || k.filter(function (r) { return r.x.s === "next"; }).length); return '<button class="' + (a === area ? "on" : "") + '" data-a="' + a + '">' + a + '<small>' + n + '</small></button>'; }).join(""); }
+    function paint() {
+      var list = S.filter(function (r) { return r.c[4] === area; });
+      var on = list.filter(function (r) { return r.x.s === "on"; }), next = list.filter(function (r) { return r.x.s === "next"; }), off = list.filter(function (r) { return r.x.s === "off"; });
+      var sorted = list.slice().sort(function (a, b) { var o = { on: 0, next: 1, off: 2 }, u = { now: 0, soon: 1, full: 2 }; return (o[a.x.s] - o[b.x.s]) || ((u[a.x.sub] || 0) - (u[b.x.sub] || 0)) || (a.x.t - b.x.t) || (hm(a.c[6]) - hm(b.c[6])); });
+      // 人数とカウンタ（選択エリア）
+      document.getElementById("wgDate").textContent = now.label + (now.preOpen ? "　10:00 OPEN" : "") + "・" + area;
+      animN(document.getElementById("onCount"), now.preOpen ? list.length : (on.length || next.length));
+      document.getElementById("onLabel").textContent = now.preOpen ? "本日出勤予定" : on.length ? "出勤中" : next.length ? "このあと出勤" : "受付終了";
+      animN(document.getElementById("nowCount"), on.filter(function (r) { return r.x.sub === "now"; }).length);
+      animN(document.getElementById("nextCount"), next.length);
+      animN(document.getElementById("soonCount"), on.filter(function (r) { return r.x.sub === "soon"; }).length);
+      // ガント行（ウィジェット行の要素＝状態ピル/フォロー/予約 を統合）
+      var np = pct(now.preOpen ? 10 : now.h);
+      rows.innerHTML = '<div class="nowline" style="left:calc(104px + (100% - 104px) * ' + (np / 100) + ')"><b>' + (now.preOpen ? "OPEN" : fmtP(now.h)) + '</b></div>' + sorted.map(function (r) {
+        var c = r.c, a = hm(c[6]), b = hm(c[7]), l = pct(a), w = pct(b) - l, done = r.x.s === "on" ? Math.max(0, Math.min(100, (now.h - a) / (b - a) * 100)) : 0;
+        var p = POSTS[c[0]], post = p ? '<div class="post"><i class="' + (p[0] === "q" ? "q" : "") + '">' + { q: "空き枠", s: "出勤", t: "ひとこと", i: "写真" }[p[0]] + '</i><span class="clip">' + p[1] + '</span></div>' : '<div class="post"></div>';
+        var bookable = r.x.s === "on" && r.x.sub !== "full";
+        return '<div class="gr" data-book="' + c[0] + '" data-cta="live_book"><div class="who"><img src="' + img(c) + '" alt="" loading="lazy"><div style="min-width:0"><b class="clip">' + c[1] + '</b><small class="clip">' + agetxt(c) + ' · ' + c[5] + '</small></div></div><div class="lane"><div class="b ' + r.x.s + '" style="left:' + l + '%;width:' + w + '%"><span class="done" style="width:' + done + '%"></span><span style="position:relative">' + c[6] + '–' + fmt(b) + '</span></div></div>'
+          + '<div class="sub">' + pillOf(r.x) + post + tlBtn(c) + '<button class="bk' + (bookable ? '' : ' ghost') + '" data-book="' + c[0] + '" data-cta="live_book_btn">' + (bookable ? "予約" : r.x.s === "next" ? "予約" : "明日") + '</button></div></div>';
+      }).join("") + (!list.length ? '<div class="empty" style="padding:18px;text-align:center;color:var(--mu);font-size:12px">本日の' + area + 'は出勤がありません</div>' : "");
+    }
+    tabs.addEventListener("click", function (e) { var b = e.target.closest("[data-a]"); if (!b) return; area = b.getAttribute("data-a"); paintTabs(); paint(); });
+    liveSetArea = function (a) { if (a === area) return; area = a; paintTabs(); paint(); };
+    paintTabs(); paint();
+    // ティッカー
+    var tk = document.getElementById("tk"), items = ON.map(function (r) { return "<span>" + r.c[1] + "　" + (r.x.sub === "now" ? "<b>今すぐ可</b>" : r.x.sub === "soon" ? "<b>最短 " + fmt(r.x.t) + "〜</b>" : "満了") + "</span>"; });
+    if (!items.length) items = NEXT.slice(0, 8).map(function (r) { return "<span>" + r.c[1] + "　<b>" + fmt(r.x.t) + "〜出勤</b></span>"; });
+    tk.innerHTML = items.join("") + items.join("");
+  })();
+
+  // ---------- 5秒滞在クーポン（ページ限定・WEB予約限定・15分カウントダウン） ----------
+  var DW_AMT = 2000, DW_MIN = 15, DW_SEC = +(qs.get("dwell") || 5);
+  var dwell = null; try { dwell = JSON.parse(localStorage.getItem("aj6_dwell") || "null"); } catch (_) {}
+  function dwActive() { return !!(dwell && dwell.exp > Date.now()); }
+  function mmss(ms) { var t = Math.max(0, Math.ceil(ms / 1000)), m = Math.floor(t / 60), sec = t % 60; return (m < 10 ? "0" : "") + m + ":" + (sec < 10 ? "0" : "") + sec; }
+  (function dwellCoupon() {
+    if (qs.get("dwell") === "0") return;
+    var dw = document.getElementById("dw"), bar = document.getElementById("dwbar"), codeEl = document.getElementById("dwCode");
+    function paintCode() { codeEl.textContent = dwell.code; }
+    function openSheet() { paintCode(); dw.hidden = false; requestAnimationFrame(function () { dw.classList.add("on"); }); track("lp_dwell_coupon_show"); }
+    function closeSheet() { dw.classList.remove("on"); setTimeout(function () { dw.hidden = true; }, 400); }
+    function showBar() { bar.hidden = false; }
+    function tick() {
+      if (!dwell) return;
+      var left = dwell.exp - Date.now();
+      document.querySelectorAll(".dwT").forEach(function (e) { e.textContent = left > 0 ? mmss(left) : "終了"; });
+      bar.classList.toggle("hot", left > 0 && left < 3 * 60000);
+      if (left <= 0) { bar.classList.add("end"); if (!dw.hidden) closeSheet(); }
+    }
+    setInterval(tick, 500);
+    function issue() { dwell = { code: "AJ-LP-" + String(1000 + Math.floor(Math.random() * 9000)), amt: DW_AMT, exp: Date.now() + DW_MIN * 60000 }; try { localStorage.setItem("aj6_dwell", JSON.stringify(dwell)); } catch (_) {} tick(); openSheet(); showBar(); track("lp_dwell_coupon_issue"); }
+    if (dwell) { tick(); showBar(); paintCode(); }
+    else { var acc = 0, last = Date.now(); var iv = setInterval(function () { var n = Date.now(); if (!document.hidden) acc += n - last; last = n; if (acc >= DW_SEC * 1000) { clearInterval(iv); issue(); } }, 200); }
+    document.getElementById("dwLater").addEventListener("click", closeSheet);
+    document.getElementById("dwBg").addEventListener("click", closeSheet);
+    document.getElementById("dwGo").addEventListener("click", function () { closeSheet(); chatStart({ web: true }); });
+    document.getElementById("dwUse").addEventListener("click", function () { if (!dwActive()) { toast("このクーポンは終了しました"); return; } chatStart({ web: true }); });
+  })();
+
+  // ---------- 3列出勤表（全員・出勤中→このあと→退勤済） ----------
+  (function grid3() {
+    var tabs = document.getElementById("allTabs"), g = document.getElementById("g3"), stEl = document.getElementById("allSt"), area = AREAS[0];
+    function lab(x) {
+      if (x.sub === "full") return ["full", "本日満了"];
+      if (x.s === "on") return x.sub === "now" ? ["now", "今すぐ可"] : ["soon", "最短 " + fmt(x.t) + "〜"];
+      if (x.s === "next") return ["next", x.late ? "最短 " + fmt(x.t) + "〜" : fmt(x.t) + "〜出勤"]; return ["off", "退勤済"];
+    }
+    function card(r, eager) {
+      var c = r.c, x = r.x; x.c = c; var l = lab(x);
+      return '<div class="face ' + x.s + '" role="button" tabindex="0" data-book="' + c[0] + '" data-cta="grid_book" aria-label="' + c[1] + ' ' + l[1] + '">'
+        + '<img src="' + img(c) + '" alt="" loading="' + (eager ? "eager" : "lazy") + '" width="360" height="480"><span class="sh"></span>'
+        + '<span class="st num ' + l[0] + '"><i></i>' + l[1] + '</span>' + tlBtn(c) + (c[10] ? '<span class="vip">VIP</span>' : c[9] ? '<span class="vip">NEW</span>' : "")
+        + '<span class="info"><b>' + c[1] + '</b><small>' + (c[2] ? c[2] + '歳 · T' + c[3] : 'NEW FACE') + ' · ' + c[5] + '</small></span></div>';
+    }
+    function paintTabs() { tabs.innerHTML = AREAS.map(function (a) { var k = S.filter(function (r) { return r.c[4] === a; }), n = now.preOpen ? k.length : (k.filter(function (r) { return r.x.s === "on"; }).length || k.filter(function (r) { return r.x.s === "next"; }).length); return '<button class="' + (a === area ? "on" : "") + '" data-a="' + a + '">' + a + '<small>' + n + '</small></button>'; }).join(""); }
+    function paint() {
+      var list = S.filter(function (r) { return r.c[4] === area; });
+      var on = list.filter(function (r) { return r.x.s === "on"; }).sort(function (a, b) { var o = { now: 0, soon: 1, full: 2 }; return (o[a.x.sub] - o[b.x.sub]) || (hm(b.c[7]) - hm(a.c[7])); });
+      var next = list.filter(function (r) { return r.x.s === "next"; }).sort(function (a, b) { return a.x.t - b.x.t; });
+      var off = list.filter(function (r) { return r.x.s === "off"; });
+      var h = "", i = 0;
+      if (on.length) { h += '<div class="sep"><b>出勤中 ' + on.length + '</b></div>' + on.map(function (r) { return card(r, i++ < 9); }).join(""); }
+      if (next.length) { h += '<div class="sep">このあと出勤 ' + next.length + '</div>' + next.map(function (r) { return card(r, i++ < 9); }).join(""); }
+      if (off.length) { h += '<div class="sep">退勤済 ' + off.length + '</div>' + off.map(function (r) { return card(r, false); }).join(""); }
+      if (!list.length) h = '<div class="empty">本日の' + area + 'は出勤がありません</div>';
+      g.innerHTML = h;
+      stEl.textContent = now.preOpen ? "本日 " + list.length + " 人 · 10:00 OPEN" : "出勤中 " + on.length + " · このあと " + next.length + " · 退勤 " + off.length;
+    }
+    tabs.addEventListener("click", function (e) { var b = e.target.closest("[data-a]"); if (!b) return; area = b.getAttribute("data-a"); paintTabs(); paint(); });
+    paintTabs(); paint();
+  })();
+
+  // ---------- ＋でその子のタイムラインがベロンと開く（開くのは1人だけ・無限スクロール） ----------
+  (function tlPanel() {
+    var open = null;
+    var TALK = ["初めての方、緊張しなくて大丈夫です。多めに話しかけます笑", "今日は新しいアロマ入れました。ちょっと甘めで眠くなるやつ🌿", "お部屋あたためて待ってます", "深夜もやってます、仕事帰りにどうぞ", "ロングの方が好きです。120分だと背中もしっかりできます", "雨の日はタオル多めに用意してます☔", "最近ヘッドが好評です。寝落ち率高め", "お水とおしぼりは冷たいのと温かいの選べます", "今日の香りはベルガモット。さっぱり系", "ご新規さんの方が多い日。はじめてでも全然大丈夫です", "指名してくれた方、ありがとうございます🙏", "今日はいい天気。窓からの光がきれいです"];
+    var PHOTO = ["お部屋の準備できました", "今日のオイル🫧", "新しいタオル届きました", "休憩中。コンビニスイーツ", "施術前のストレッチ", "鏡越しに1枚", "今日のネイル💅", "お気に入りのキャンドル"];
+    function agoTxt(m) { return m < 60 ? m + "分前" : m < 1440 ? Math.floor(m / 60) + "時間前" : Math.floor(m / 1440) + "日前"; }
+    function kindTag(k) { return { q: '<span class="kind q">空き枠</span>', s: '<span class="kind s">出勤</span>', t: '<span class="kind">ひとこと</span>', i: '<span class="kind i">写真</span>' }[k]; }
+    function post(c, x, i) {
+      var h = hash(c[0] + ":" + i), k, ago, body = "", first_ = i === 0;
+      if (first_) { k = x.s === "on" && x.sub !== "full" ? "q" : x.s === "next" ? "s" : "t"; ago = 3 + h % 40; }
+      else { k = ["t", "i", "t", "s", "i", "t", "q", "t"][h % 8]; ago = 60 + i * 190 + h % 150; if (k === "q" && ago < 720) k = "t"; }
+      var slot = x.s === "on" && x.sub === "now" ? Math.ceil(now.h * 4) / 4 : x.t;
+      if (k === "q") {
+        if (first_) body = '<div class="tx">' + fmt(slot) + '〜 ご案内できます！\n' + c[5] + 'ルームです。' + (x.sub === "now" ? "いまからでも大丈夫です" : "仕事帰りにどうぞ") + '</div><div class="qs"><div class="t num">' + fmt(slot) + '〜<small>' + c[5] + '・残1枠</small></div><button class="bk" data-book="' + c[0] + '" data-slot="' + slot + '" data-cta="tlp_slot">この枠で予約</button></div>';
+        else body = '<div class="tx">' + fmt(hm(c[6]) + (h % 5)) + '〜 1枠空きました（' + agoTxt(ago).replace("前", "") + '前の投稿・受付終了）</div>';
+      } else if (k === "s") {
+        var a = hm(c[6]), b = hm(c[7]), chips = []; for (var t = a; t < b && chips.length < 5; t += 1.5) chips.push(t);
+        body = '<div class="tx">' + (first_ ? "本日の出勤 " : "出勤予定 ") + c[6] + '〜' + fmt(b) + '　' + c[5] + 'ルーム</div><div class="sc">' + chips.map(function (t, j) { return '<span class="' + (j === 0 && first_ ? "on" : "") + '">' + fmt(t) + '〜</span>'; }).join("") + '</div>';
+      } else if (k === "i") {
+        body = '<div class="tx">' + PHOTO[h % PHOTO.length] + '</div><div class="im"><img src="' + img(c) + '" alt="" loading="lazy" style="object-position:50% ' + (10 + h % 60) + '%"></div>';
+      } else body = '<div class="tx">' + TALK[(h >> 3) % TALK.length] + (h % 3 === 0 ? "\n#メンエスなう" : "") + '</div>';
+      var likes = 8 + (h % 70);
+      return '<div class="pc"><div class="ph"><img src="' + img(c) + '" alt=""><div><b>' + c[1] + '</b><small>' + agoTxt(ago) + '・' + c[4] + '</small></div>' + kindTag(k) + '</div>' + body
+        + '<div class="ac"><button class="lk" data-lk="1"><span class="h">♡</span><span class="n num">' + likes + '</span></button><span>💬 ' + (h % 9) + '</span>' + (k !== "q" || !first_ ? '<button class="bk ghost" data-book="' + c[0] + '" data-cta="tlp_book">予約</button>' : '') + '</div></div>';
+    }
+    function build(c, x) {
+      var el = document.createElement("div"); el.className = "trow";
+      el.innerHTML = '<div class="trin"><div class="thd"><img src="' + img(c) + '" alt=""><div style="min-width:0"><b class="clip">' + c[1] + ' のタイムライン</b><small>' + agetxt(c) + ' · ' + c[5] + 'ルーム · ' + pillOf(x).replace(/<[^>]+>/g, "") + '</small></div>'
+        + '<button class="fol' + (follows[c[0]] ? ' on' : '') + '" data-f="' + c[0] + '">' + (follows[c[0]] ? "✓ フォロー中" : "＋ フォロー") + '</button><button class="bk" data-book="' + c[0] + '" data-cta="tlp_head_book">予約</button></div>'
+        + '<div class="tl tlf"><div class="list"></div><div class="ld">↓ スクロールで過去の投稿</div></div></div>';
+      var list = el.querySelector(".list"), box = el.querySelector(".tlf"), i = 0, busy = false;
+      function more(n) { var h = ""; for (var k = 0; k < n; k++) h += post(c, x, i++); list.insertAdjacentHTML("beforeend", h); }
+      more(4);
+      box.addEventListener("scroll", function () {
+        if (busy || box.scrollTop + box.clientHeight < box.scrollHeight - 120) return;
+        busy = true; el.querySelector(".ld").textContent = "読み込み中…";
+        setTimeout(function () { more(4); busy = false; el.querySelector(".ld").textContent = "↓ スクロールで過去の投稿"; }, 350);
+      });
+      el.addEventListener("click", function (e) { var b = e.target.closest("[data-lk]"); if (!b) return; var on = b.classList.toggle("on"), n = b.querySelector(".n"); n.textContent = +n.textContent + (on ? 1 : -1); b.querySelector(".h").textContent = on ? "♥" : "♡"; track("lp_like"); });
+      return el;
+    }
+    function mark(id, on) { document.querySelectorAll('[data-tl="' + id + '"]').forEach(function (b) { b.classList.toggle("on", on); b.setAttribute("aria-expanded", on ? "true" : "false"); }); }
+    function close() {
+      if (!open) return; var o = open; open = null; mark(o.id, false);
+      if (!document.body.contains(o.el)) return;
+      o.el.classList.remove("on"); setTimeout(function () { if (o.el.parentNode) o.el.parentNode.removeChild(o.el); }, 520);
+    }
+    function openFor(id) {
+      var c = byId(id); if (!c) return; var x = st(c);
+      if (open && open.id === id && document.body.contains(open.el)) { close(); return; }
+      close();
+      if (liveSetArea) liveSetArea(c[4]);
+      var row = document.querySelector('#gtRows .gr[data-book="' + id + '"]'); if (!row) return;
+      var el = build(c, x); row.parentNode.insertBefore(el, row.nextSibling);
+      open = { id: id, el: el }; mark(id, true);
+      setTimeout(function () { el.classList.add("on"); }, 20);
+      var r = row.getBoundingClientRect(); if (r.top < 70 || r.bottom > innerHeight - 160) window.scrollTo({ top: scrollY + r.top - 76, behavior: "smooth" });
+      track("lp_tl_open", { therapist: id });
+    }
+    document.addEventListener("click", function (e) { var b = e.target.closest("[data-tl]"); if (!b) return; e.preventDefault(); openFor(b.getAttribute("data-tl")); });
+  })();
+
+  // ---------- 広告限定クーポン（普通のクーポン・自動発行） ----------
+  var coupon = null; try { coupon = JSON.parse(localStorage.getItem("aj6_coupon") || "null"); } catch (_) {}
+  function cpActive() { return !!(coupon && typeof coupon.exp === "number" && coupon.exp > Date.now()); }
+  (function adCoupon() {
+    var AMT = 1000, MIN = 60, box = document.getElementById("cpn"), cd = document.getElementById("cpCd");
+    if (!coupon || coupon.amt !== AMT || !coupon.code || typeof coupon.exp !== "number") {
+      coupon = { rank: "広告限定", amt: AMT, code: "AJ-AD-" + String(1000 + Math.floor(Math.random() * 9000)), exp: Date.now() + MIN * 60000 };
+      try { localStorage.setItem("aj6_coupon", JSON.stringify(coupon)); } catch (_) {}
+      track("lp_coupon_issue");
+    }
+    document.getElementById("cpCode").textContent = coupon.code;
+    function tick() {
+      var left = coupon.exp - Date.now(), t = left > 0 ? mmss(left) : "終了";
+      document.querySelectorAll(".cpT").forEach(function (e) { e.textContent = t; });
+      cd.classList.toggle("hot", left > 0 && left < 5 * 60000); box.classList.toggle("end", left <= 0);
+    }
+    tick(); setInterval(tick, 500);
+    document.getElementById("useCp").addEventListener("click", function () { if (!cpActive()) { toast("このクーポンは終了しました"); return; } chatStart({ coupon: coupon }); });
+    document.getElementById("copyCp").addEventListener("click", function () { try { navigator.clipboard.writeText(coupon.code); } catch (_) {} toast("コピーしました: " + coupon.code); });
+  })();
+
+  // ---------- SNS タイムライン ----------
+  (function feed() {
+    var el = document.getElementById("tlList");
+    var pick = function (id) { return byId(id); };
+    var posts = [
+      { id: "377", k: "q", ago: 4, t: "21:30〜 1枠空きました！\n新宿御苑ルーム、仕事終わりのロングもぜんぜん大丈夫です", slot: 21.5 },
+      { id: "14329", k: "i", ago: 18, t: "今日は新しいアロマ入れました。ちょっと甘めで眠くなるやつ🌿" },
+      { id: "54179", k: "s", ago: 41, t: "本日の出勤", sched: ["21:00", "22:30", "24:00", "25:30"] },
+      { id: "23191", k: "q", ago: 56, t: "15:20〜 ご案内できます。新宿三丁目です", slot: 15 + 20 / 60 },
+      { id: "78182", k: "t", ago: 120, t: "初めての方、緊張しなくて大丈夫です。多めに話しかけます笑\n#初めてのメンエス" },
+      { id: "8462", k: "i", ago: 190, t: "お部屋あたためて待ってます" },
+    ];
+    var likes = {};
+    el.innerHTML = posts.map(function (p, i) {
+      var c = pick(p.id), x = st(c), n = 12 + (hash(p.id) % 60); likes[i] = n;
+      var kind = { q: '<span class="kind q">空き枠</span>', s: '<span class="kind s">出勤</span>', t: '<span class="kind">ひとこと</span>', i: '<span class="kind i">写真</span>' }[p.k];
+      var body = '<div class="tx">' + p.t + '</div>';
+      if (p.k === "q") body += '<div class="qs"><div class="t num">' + fmt(p.slot) + '〜<small>' + c[5] + '・残1枠</small></div><button class="bk" data-book="' + c[0] + '" data-slot="' + p.slot + '" data-cta="feed_slot">この枠で予約</button></div>';
+      if (p.k === "i") body += '<div class="im"><img src="' + img(c) + '" alt="" loading="lazy"></div>';
+      if (p.k === "s") body += '<div class="sc">' + p.sched.map(function (s, j) { return '<span class="' + (j === 0 ? "on" : "") + '">' + s + '〜</span>'; }).join("") + '</div>';
+      return '<div class="pc"><div class="ph"><img src="' + img(c) + '" alt=""><div><b>' + c[1] + '</b><small>' + (p.ago < 60 ? p.ago + "分前" : Math.floor(p.ago / 60) + "時間前") + '・' + c[4] + '　' + pillOf(x).replace(/<[^>]+>/g, "") + '</small></div>' + kind + '</div>' + body
+        + '<div class="ac"><button class="lk" data-l="' + i + '"><span class="h">♡</span><span class="n num">' + n + '</span></button>' + folBtn(c).replace('class="fol', 'class="fol" style="width:auto;height:auto;border-radius:999px;padding:3px 9px;font-size:11px" data-x="') + (p.k !== "q" ? '<button class="bk ghost" data-book="' + c[0] + '" data-cta="feed_book">予約</button>' : '') + '</div></div>';
+    }).join("");
+    el.addEventListener("click", function (e) { var b = e.target.closest("[data-l]"); if (!b) return; var i = b.getAttribute("data-l"); var on = b.classList.toggle("on"); likes[i] += on ? 1 : -1; b.querySelector(".h").textContent = on ? "♥" : "♡"; b.querySelector(".n").textContent = likes[i]; track("lp_like"); });
+  })();
+  // フォローボタン(フィード内の変形)のラベル
+  document.querySelectorAll('.tl .fol').forEach(function (b) { var id = b.getAttribute("data-x"); b.setAttribute("data-f", id); b.textContent = follows[id] ? "✓ フォロー中" : "＋ フォロー"; });
+  document.addEventListener("click", function (e) { var b = e.target.closest(".tl .fol, .thd .fol"); if (!b) return; setTimeout(function () { var id = b.getAttribute("data-f"); b.textContent = follows[id] ? "✓ フォロー中" : "＋ フォロー"; }, 0); });
+
+  // ---------- 推しコメ ----------
+  (function oshi() {
+    var items = [["14329", "初めてで緊張してたけど、入った瞬間に空気が変わった。施術は想像の3倍ていねい。", ["丁寧", "癒し", "初心者OK"], "会員・30代"], ["377", "お姉さん系なのに話しやすい。120分があっという間で、帰りの電車で寝落ちしました。", ["トーク", "ロング推し"], "会員・40代"], ["23191", "最短ご案内の時間どおりに案内されて、待ちゼロ。ウィジェットから予約して正解。", ["時間どおり", "WEB予約"], "会員・20代"]];
+    document.getElementById("oshList").innerHTML = items.map(function (o) { var c = byId(o[0]); return '<div class="card o"><div class="ph"><img src="' + img(c) + '" alt=""><div><b>' + c[1] + '</b><small>' + c[4] + '・' + agetxt(c) + '</small></div></div><p>' + o[1] + '</p><div class="tg">' + o[2].map(function (t) { return "<span>#" + t + "</span>"; }).join("") + '</div><div class="by">' + o[3] + '・メンエスなう推しコメより（運営審査済）</div></div>'; }).join("");
+  })();
+
+  // ---------- チャット予約ボット ----------
+  var chatStart;
+  (function chat() {
+    var log = document.getElementById("log"), state = {};
+    function clear() { log.innerHTML = ""; }
+    function bot(html, cb) { var m = document.createElement("div"); m.className = "m b"; m.innerHTML = '<span class="typing"><i></i><i></i><i></i></span>'; log.appendChild(m); scrollLog(); setTimeout(function () { m.innerHTML = html; scrollLog(); if (cb) cb(); }, 420); }
+    function user(text) { var m = document.createElement("div"); m.className = "m u"; m.textContent = text; log.appendChild(m); scrollLog(); }
+    function chips(list) { var c = document.createElement("div"); c.className = "chips"; c.innerHTML = list.map(function (x) { return '<button data-v="' + x[0] + '">' + x[1] + '</button>'; }).join(""); log.appendChild(c); scrollLog(); return c; }
+    function scrollLog() { }
+    function pickTime(cb) {
+      var opts = [["now", "今すぐ"], ["30", "30分後"], ["60", "1時間後"], ["today", "本日中"], ["tomorrow", "明日以降"]];
+      if (now.preOpen) opts = [["open", "10:00 OPENで"], ["today", "本日中"], ["tomorrow", "明日以降"]];
+      bot("いつがいいですか？", function () { var c = chips(opts); c.addEventListener("click", function (e) { var b = e.target.closest("[data-v]"); if (!b) return; c.remove(); var v = b.getAttribute("data-v"); var lab = b.textContent; var h = v === "now" ? now.h : v === "30" ? now.h + .5 : v === "60" ? now.h + 1 : v === "open" ? 10 : null; state.when = { v: v, label: lab, h: h }; user(lab); cb(); }); });
+    }
+    function pickWho(cb) {
+      var cand = ON.filter(function (r) { return r.x.sub !== "full" && (state.when.h == null || state.when.v === "today" || r.x.t <= state.when.h + .01 || r.x.sub === "now"); });
+      if (state.when.v === "tomorrow" || !cand.length) cand = (ON.length ? ON : NEXT).slice(0, 6);
+      var list = cand.slice(0, 6).map(function (r) { return [r.c[0], '<img src="' + img(r.c) + '" alt="">' + first(r.c[1]) + (r.x.sub === "now" ? "<small>今すぐ</small>" : r.x.sub === "soon" ? "<small>" + fmt(r.x.t) + "〜</small>" : "")]; }).concat([["any", "おまかせ"]]);
+      bot("誰にしますか？（" + (state.when.v === "tomorrow" ? "在籍から" : "いま会える人から") + "）", function () { var c = chips(list); c.addEventListener("click", function (e) { var b = e.target.closest("[data-v]"); if (!b) return; c.remove(); var v = b.getAttribute("data-v"); state.who = v === "any" ? null : byId(v); user(state.who ? state.who[1] + " さん" : "おまかせ"); cb(); }); });
+    }
+    function pickCourse(cb) {
+      bot("コースは？", function () { var c = chips(COURSES.map(function (k) { return [k[0], k[0] + " <small>" + yen(k[1]) + (k[3] ? "・" + k[3] : "") + "</small>"]; })); c.addEventListener("click", function (e) { var b = e.target.closest("[data-v]"); if (!b) return; c.remove(); var v = b.getAttribute("data-v"); state.course = COURSES.filter(function (k) { return k[0] === v; })[0]; user(v); cb(); }); });
+    }
+    function finish() {
+      var w = state.when, who = state.who, k = state.course, cp = state.coupon || (cpActive() ? coupon : null), dw = dwActive() ? dwell : null;
+      var whenText = w.v === "now" ? "今すぐ（" + fmtP(now.h) + "頃）" : w.v === "30" || w.v === "60" ? fmtP(w.h) + "頃" : w.v === "open" ? "10:00 OPEN" : w.v === "today" ? "本日中（時間は相談）" : "明日以降（日時は相談）";
+      if (state.slot) whenText = fmt(state.slot) + "〜（タイムラインの空き枠）";
+      var price = k[1] - (cp ? cp.amt : 0), webBest = (cp ? cp.amt : 0) + (dw ? dw.amt : 0), webPrice = k[1] - webBest;
+      var msg = "【メンエスなう経由】予約希望\n" + "日時: " + whenText + "\n" + "セラピスト: " + (who ? who[1] + "（" + who[5] + "）" : "おまかせ") + "\n" + "コース: " + k[0] + " " + yen(k[1]) + (cp ? "\nクーポン: " + cp.code + "（" + cp.amt.toLocaleString() + "円OFF・広告限定）\n概算: " + yen(price) : "") + "\n初めての利用です。よろしくお願いします。";
+      var lineUrl = "https://line.me/R/oaMessage/" + encodeURIComponent(LINE_ID) + "/?" + encodeURIComponent(msg);
+      var memo = [dw ? dw.code : null, cp ? cp.code : null].filter(Boolean).join("+");
+      var dateIso = w.v === "tomorrow" ? tomorrowIso() : now.iso, timeQ = state.slot ? fmtP(state.slot) : (w.v === "now" || w.v === "30" || w.v === "60") ? fmtP(Math.ceil(w.h * 4) / 4) : w.v === "open" ? "10:00" : "";
+      // 本番のチャット式予約フォーム（/store/<puid>/booking/）が読むのは therapist(puid) / date / time / course / coupon_id。クーポンコードは備考に入れてもらう
+      var webUrl = RESERVE + "?" + UTM + (who && who[14] ? "&therapist=" + who[14] : "") + "&date=" + dateIso + (timeQ ? "&time=" + timeQ : "") + (memo ? "&lp_coupon=" + encodeURIComponent(memo) : "") + (gclid ? "&gclid=" + encodeURIComponent(gclid) : "");
+      bot("できました。送るだけで予約リクエストになります👇", function () {
+        var c = document.createElement("div"); c.className = "urlcard";
+        var webBtn = '<a class="web' + (dw ? ' pri' : '') + '" href="' + webUrl + '" target="_blank" rel="noopener" data-cta="chat_web">' + (dw ? 'WEB予約で 合計 ' + webBest.toLocaleString() + '円OFF を使う（概算 ' + yen(webPrice) + '）' : 'メンエスなうのWEB予約フォームへ（空き枠を見て確定）') + '</a>';
+        var lineBtn = '<a class="line" href="' + lineUrl + '" target="_blank" rel="noopener" data-cta="chat_line">LINEで送る（文面入り）</a>';
+        c.innerHTML = '<div class="t">● 予約URL できました</div><div class="sm">' + msg.replace(/\n/g, "<br>") + '</div>'
+          + (dw ? '<div class="dwline">⏱ ページ限定 ' + dw.amt.toLocaleString() + '円OFF は WEB予約のみ・残り <span class="num dwT">' + mmss(dw.exp - Date.now()) + '</span></div>' : '')
+          + (memo ? '<div class="sm" style="margin-top:6px">🎟 コード <b>' + memo + '</b> を予約フォームの「備考」に入れると適用されます</div>' : '')
+          + '<div class="btns">' + (dw ? webBtn + lineBtn : lineBtn + webBtn) + '<a class="tel" href="tel:05054449830" data-cta="chat_tel">電話する ' + TEL + '</a></div><div class="url clip">' + (dw ? webUrl : lineUrl) + '</div>';
+        log.appendChild(c); document.getElementById("barLine").href = lineUrl; track("lp_chat_complete", { who: who ? who[0] : "any", course: k[0], coupon: !!cp });
+      });
+    }
+    function run(pre) {
+      state = pre || {}; clear();
+      var hello = "こんにちは！Aroma Jewels の予約URLを3タップでつくります。";
+      if (state.coupon) hello += "<br>🎟 クーポン <b>" + state.coupon.code + "</b>（" + state.coupon.amt.toLocaleString() + "円OFF）を適用中。";
+      else if (cpActive()) hello += "<br>🎟 広告限定クーポン（" + coupon.amt.toLocaleString() + "円OFF・残り <span class=\"num cpT\">" + mmss(coupon.exp - Date.now()) + "</span>）も自動で乗ります。";
+      if (dwActive()) hello += "<br>⏱ ページ限定 <b>" + dwell.amt.toLocaleString() + "円OFF</b> は <b>WEB予約</b> で適用（残り <span class=\"num dwT\">" + mmss(dwell.exp - Date.now()) + "</span>）。";
+      if (state.who && state.slot) { bot(hello + "<br>" + state.who[1] + " さんの " + fmt(state.slot) + "〜 の枠ですね。", function () { state.when = { v: "slot", label: fmt(state.slot), h: state.slot }; pickCourse(finish); }); return; }
+      if (state.who) { bot(hello + "<br>" + state.who[1] + " さん指名ですね。", function () { pickTime(function () { pickCourse(finish); }); }); return; }
+      bot(hello, function () { pickTime(function () { pickWho(function () { pickCourse(finish); }); }); });
+    }
+    chatStart = function (pre) { run(pre); document.getElementById("chat").scrollIntoView({ behavior: "smooth", block: "start" }); };
+    document.getElementById("chatReset").addEventListener("click", function () { run({}); });
+    document.getElementById("barChat").addEventListener("click", function () { chatStart({}); });
+    run({});
+  })();
+  // 予約ボタン → チャットへ（セラピスト・枠をプリセット）
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest("[data-book]"); if (!b || e.target.closest("[data-f]") || e.target.closest("[data-tl]")) return;
+    var c = byId(b.getAttribute("data-book")), slot = b.getAttribute("data-slot");
+    chatStart({ who: c, slot: slot ? +slot : null });
+  });
+  // LINE バーの初期URL
+  document.getElementById("barLine").href = "https://line.me/R/oaMessage/" + encodeURIComponent(LINE_ID) + "/?" + encodeURIComponent("【メンエスなう経由】予約の相談です。初めての利用です。");
+</script>
+</body>
+</html>
