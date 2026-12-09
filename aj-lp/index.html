@@ -267,7 +267,7 @@
   .tpf .btns .fol { margin: 0; } .tpf .btns .bk { flex: 1; padding: 8px 10px; font-size: 12px; }
   .trow .thd .fol { width: auto; height: auto; border-radius: 999px; padding: 6px 10px; font-size: 11px; margin-left: auto; white-space: nowrap; }
   .trow .thd .bk { padding: 7px 11px; font-size: 11px; }
-  .trow .tlf { max-height: 380px; overflow-y: auto; -webkit-overflow-scrolling: touch; background: var(--card); }
+  .trow .tlf { max-height: 420px; overflow-y: auto; -webkit-overflow-scrolling: touch; background: #f5f7fa; }
   .trow .ld { padding: 12px; text-align: center; font-size: 11px; color: var(--mu); }
   .gr:has(+ .trow.on) { background: var(--bg2); }
 
@@ -339,32 +339,36 @@
   @media (prefers-reduced-motion: reduce) { .tkt-shine, .tkt-cd.hot b { animation: none; } }
 
   /* ===== タイムライン（SNS） ===== */
-  .tl .pc { padding: 12px 12px 10px; border-bottom: 1px solid var(--bd); }
-  .tl .pc:last-child { border-bottom: 0; }
-  .tl .ph { display: flex; align-items: center; gap: 9px; }
-  .tl .ph img { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; object-position: 50% 20%; }
-  .tl .ph b { font-size: 13px; display: block; }
-  .tl .ph small { font-size: 10px; color: var(--mu); display: block; }
-  .tl .ph .kind { margin-left: auto; font-size: 9px; font-weight: 800; padding: 2px 7px; border-radius: 5px; background: var(--el); color: var(--ink2); }
-  .tl .ph .kind.q { background: var(--greenbg); color: var(--green); }
-  .tl .ph .kind.s { background: var(--amberbg); color: var(--amber); }
-  .tl .ph .kind.i { background: rgba(29,78,216,.10); color: var(--sky); }
-  .tl .tx { font-size: 13px; margin: 8px 0 0; white-space: pre-line; }
-  .tl .qs { margin: 10px 0 0; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; background: rgba(34,197,94,.08); border: 1px solid rgba(34,197,94,.4); }
-  .tl .qs .t { font-size: 20px; color: var(--green); }
-  .tl .qs .t small { display: block; font-size: 10px; color: var(--mu); font-family: var(--sans); font-weight: 500; }
-  .tl .qs button { margin-left: auto; }
-  .tl .im { margin: 10px 0 0; border-radius: 12px; overflow: hidden; aspect-ratio: 4 / 3; background: var(--el); }
-  .tl .im img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; }
-  .tl .sc { margin: 10px 0 0; display: flex; gap: 6px; flex-wrap: wrap; }
-  .tl .sc span { font-size: 11px; padding: 5px 9px; border-radius: 8px; background: var(--el); border: 1px solid var(--bd2); }
-  .tl .sc span.on { border-color: var(--amber); color: var(--amber); }
-  .tl .ac { display: flex; align-items: center; gap: 14px; margin-top: 10px; font-size: 12px; color: var(--mu); }
-  .tl .ac button { background: none; border: 0; padding: 0; display: inline-flex; align-items: center; gap: 4px; color: var(--mu); font-weight: 700; }
-  .tl .ac button.on { color: var(--p); }
-  .tl .ac button .h { font-size: 15px; transition: transform .15s; }
-  .tl .ac button.on .h { transform: scale(1.25); }
-  .tl .ac .bk { margin-left: auto; }
+  /* 本番 templates/timeline/_partials/feed_card.html と同じ見た目（ライト） */
+  .tl { background: #f5f7fa; }
+  .tl .mp { padding: 0 16px; border-bottom: 1px solid rgba(80,84,100,.15); border-left: 2px solid rgba(232,91,155,.4); }
+  .tl .mp:last-child { border-bottom: 0; }
+  .tl .mh2 { display: flex; align-items: flex-start; gap: 10px; padding: 12px 0; }
+  .tl .mh2 .av { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; object-position: 50% 20%; border: 2px solid rgba(232,91,155,.5); background: #fff; flex: none; }
+  .tl .mh2 .mi { flex: 1; min-width: 0; }
+  .tl .mh2 .nm { display: flex; align-items: center; gap: 6px; line-height: 1.2; }
+  .tl .mh2 .nm b { font-size: 15px; font-weight: 700; color: #0f172a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .tl .mh2 .nm i { font-style: normal; color: rgba(92,95,105,.3); }
+  .tl .mh2 .nm small { font-size: 12px; color: #6b6d77; flex: none; }
+  .tl .mh2 .stn { display: block; font-size: 12px; color: #5c5f69; margin-top: 1px; }
+  .tl .mh2 .sh { display: flex; align-items: center; gap: 4px; margin-top: 2px; font-size: 12px; color: #5c5f69; font-variant-numeric: tabular-nums; }
+  .tl .mh2 .sh svg { width: 10px; height: 10px; color: #8a8c96; }
+  .tl .tx { padding-left: 48px; font-size: 15px; line-height: 1.375; color: #0f172a; white-space: pre-line; margin: 0; }
+  .tl .im { margin: 10px 0 0 48px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(80,84,100,.05); aspect-ratio: 16 / 9; position: relative; background: #e9ecf2; }
+  .tl .im img.bl { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: scale(1.1); filter: blur(16px); opacity: .6; }
+  .tl .im img.mn { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: contain; }
+  .tl .qs { margin: 10px 0 0 48px; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; background: #fff; border: 1px solid rgba(232,91,155,.35); }
+  .tl .qs .t { font-size: 20px; color: var(--p); line-height: 1.1; }
+  .tl .qs .t small { display: block; font-size: 10px; color: #6b6d77; font-family: var(--sans); font-weight: 500; margin-top: 2px; }
+  .tl .qs .bk { margin-left: auto; }
+  .tl .sc { margin: 10px 0 0 48px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .tl .sc span { font-size: 12px; padding: 4px 9px; border-radius: 8px; background: #fff; border: 1px solid rgba(80,84,100,.18); color: #0f172a; font-variant-numeric: tabular-nums; }
+  .tl .sc span.on { border-color: var(--p); color: var(--p); font-weight: 700; }
+  .tl .ac { padding: 12px 0 12px 48px; display: flex; align-items: center; gap: 16px; }
+  .tl .ac button { background: none; border: 0; padding: 0; display: inline-flex; align-items: center; gap: 4px; color: rgba(92,95,105,.6); font-size: 12px; font-weight: 500; }
+  .tl .ac button svg { width: 15px; height: 15px; stroke: currentColor; fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; transition: transform .15s; }
+  .tl .ac button.on { color: var(--p); } .tl .ac button.on svg { fill: var(--p); transform: scale(1.15); }
+  .tl .ac .bk { margin-left: auto; color: var(--p3); }
 
   /* ===== 推しコメ ===== */
   .osh { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; padding-bottom: 4px; }
@@ -413,6 +417,10 @@
   /* ===== 店舗情報・フッター ===== */
   .info { padding: 14px; font-size: 12px; color: var(--ink2); display: grid; gap: 6px; }
   .info b { color: var(--ink); }
+  .offc { display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto auto; column-gap: 10px; align-items: center; margin-top: 10px; padding: 13px 16px; border-radius: 14px; background: #fff; border: 1.5px solid var(--bd2); color: var(--ink); text-decoration: none; box-shadow: 0 8px 22px -14px rgba(31,37,56,.4); }
+  .offc .t { font-weight: 900; font-size: 14px; } .offc .d { grid-column: 1; font-size: 11px; color: var(--mu); margin-top: 2px; }
+  .offc .ar { grid-column: 2; grid-row: 1 / 3; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--el); color: var(--p3); font-weight: 900; }
+  .offc:active { transform: scale(.99); }
   .foot { margin: 26px 0 10px; font-size: 10px; color: var(--mu); line-height: 1.7; }
   .foot .pw { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; color: var(--ink2); }
   .foot .pw img { height: 14px; }
@@ -476,7 +484,7 @@
     </div>
     <p class="sub">新宿・秋葉原・五反田・新橋の7つの隠れ家。メンエスなうの「なう」機能をぜんぶ詰め込んだ、このページだけの予約窓口。</p>
     <div class="feat">
-      <span class="on">● リアルタイム出勤タイムライン</span><span>出勤表 全員3列</span><span>広告限定クーポン</span><span>出勤タイムライン</span><span>チャット予約</span>
+      <span class="on">● リアルタイム出勤タイムライン</span><span>出勤表 全員3列</span><span>広告限定クーポン</span><span>チャット予約</span>
     </div>
 
   </section>
@@ -541,11 +549,6 @@
   </section>
 
   <!-- ===== SNS タイムライン ===== -->
-  <section class="mod" id="feed">
-    <div class="mh"><span class="tag">SNS</span><h2>セラピストのタイムライン</h2><span class="r">空き枠は投稿から予約</span></div>
-    <div class="card tl" id="tlList"></div>
-  </section>
-
   <!-- ===== 推しコメ ===== -->
   <section class="mod" id="oshi">
     <div class="mh"><span class="tag">OSHIKOME</span><h2>推しコメ</h2><span class="r">会員の投稿から</span></div>
@@ -572,6 +575,9 @@
       <div><b>お電話</b> <a href="tel:05054449830" class="num" data-cta="tel_info">050-5444-9830</a></div>
       <div style="color:var(--mu)">当店は健全なリラクゼーションサロンです。性的サービスは一切ありません。18歳未満の方はご利用いただけません。</div>
     </div>
+    <a class="offc" href="https://aroma-jewels.jp/?utm_source=men-esthe.co.jp&amp;utm_medium=cpc&amp;utm_campaign=menesnow_lp_aromajewels_v6" target="_blank" rel="noopener" data-cta="official_site">
+      <span class="t">Aroma Jewels 公式サイトを見る</span><span class="d">料金・ルーム・セラピスト一覧はこちら</span><span class="ar">↗</span>
+    </a>
   </section>
 
   <div class="foot">
@@ -848,24 +854,27 @@
     var TALK = ["初めての方、緊張しなくて大丈夫です。多めに話しかけます笑", "今日は新しいアロマ入れました。ちょっと甘めで眠くなるやつ🌿", "お部屋あたためて待ってます", "深夜もやってます、仕事帰りにどうぞ", "ロングの方が好きです。120分だと背中もしっかりできます", "雨の日はタオル多めに用意してます☔", "最近ヘッドが好評です。寝落ち率高め", "お水とおしぼりは冷たいのと温かいの選べます", "今日の香りはベルガモット。さっぱり系", "ご新規さんの方が多い日。はじめてでも全然大丈夫です", "指名してくれた方、ありがとうございます🙏", "今日はいい天気。窓からの光がきれいです"];
     var PHOTO = ["お部屋の準備できました", "今日のオイル🫧", "新しいタオル届きました", "休憩中。コンビニスイーツ", "施術前のストレッチ", "鏡越しに1枚", "今日のネイル💅", "お気に入りのキャンドル"];
     function agoTxt(m) { return m < 60 ? m + "分前" : m < 1440 ? Math.floor(m / 60) + "時間前" : Math.floor(m / 1440) + "日前"; }
-    function kindTag(k) { return { q: '<span class="kind q">空き枠</span>', s: '<span class="kind s">出勤</span>', t: '<span class="kind">ひとこと</span>', i: '<span class="kind i">写真</span>' }[k]; }
+    var CLK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>';
+    var HEART = '<svg viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg>';
     function post(c, x, i) {
       var h = hash(c[0] + ":" + i), k, ago, body = "", first_ = i === 0;
       if (first_) { k = x.s === "on" && x.sub !== "full" ? "q" : x.s === "next" ? "s" : "t"; ago = 3 + h % 40; }
       else { k = ["t", "i", "t", "s", "i", "t", "q", "t"][h % 8]; ago = 60 + i * 190 + h % 150; if (k === "q" && ago < 720) k = "t"; }
       var slot = x.s === "on" && x.sub === "now" ? Math.ceil(now.h * 4) / 4 : x.t;
       if (k === "q") {
-        if (first_) body = '<div class="tx">' + fmt(slot) + '〜 ご案内できます！\n' + c[5] + 'ルームです。' + (x.sub === "now" ? "いまからでも大丈夫です" : "仕事帰りにどうぞ") + '</div><div class="qs"><div class="t num">' + fmt(slot) + '〜<small>' + c[5] + '・残1枠</small></div><button class="bk" data-book="' + c[0] + '" data-slot="' + slot + '" data-cta="tlp_slot">この枠で予約</button></div>';
-        else body = '<div class="tx">' + fmt(hm(c[6]) + (h % 5)) + '〜 1枠空きました（' + agoTxt(ago).replace("前", "") + '前の投稿・受付終了）</div>';
+        if (first_) body = '<p class="tx">' + fmt(slot) + '〜 ご案内できます！\n' + c[5] + 'ルームです。' + (x.sub === "now" ? "いまからでも大丈夫です" : "仕事帰りにどうぞ") + '</p><div class="qs"><div class="t num">' + fmt(slot) + '〜<small>' + c[5] + '・残1枠</small></div><button class="bk" data-book="' + c[0] + '" data-slot="' + slot + '" data-cta="tlp_slot">この枠で予約</button></div>';
+        else body = '<p class="tx">' + fmt(hm(c[6]) + (h % 5)) + '〜 1枠空きました（' + agoTxt(ago).replace("前", "") + '前の投稿・受付終了）</p>';
       } else if (k === "s") {
         var a = hm(c[6]), b = hm(c[7]), chips = []; for (var t = a; t < b && chips.length < 5; t += 1.5) chips.push(t);
-        body = '<div class="tx">' + (first_ ? "本日の出勤 " : "出勤予定 ") + c[6] + '〜' + fmt(b) + '　' + c[5] + 'ルーム</div><div class="sc">' + chips.map(function (t, j) { return '<span class="' + (j === 0 && first_ ? "on" : "") + '">' + fmt(t) + '〜</span>'; }).join("") + '</div>';
+        body = '<p class="tx">' + (first_ ? "本日の出勤 " : "出勤予定 ") + c[6] + '〜' + fmt(b) + '　' + c[5] + 'ルーム</p><div class="sc">' + chips.map(function (t, j) { return '<span class="' + (j === 0 && first_ ? "on" : "") + '">' + fmt(t) + '〜</span>'; }).join("") + '</div>';
       } else if (k === "i") {
-        body = '<div class="tx">' + PHOTO[h % PHOTO.length] + '</div><div class="im"><img src="' + img(c) + '" alt="" loading="lazy" style="object-position:50% ' + (10 + h % 60) + '%"></div>';
-      } else body = '<div class="tx">' + TALK[((h >> 3) + i * 5) % TALK.length] + (h % 3 === 0 ? "\n#メンエスなう" : "") + '</div>';
+        var np = (window.PHOTOS && PHOTOS[c[0]]) || 0, pu = np ? "img/cast/" + c[0] + "_" + (1 + (h + i) % np) + ".jpg" : img(c);
+        body = '<p class="tx">' + PHOTO[h % PHOTO.length] + '</p><div class="im"><img class="bl" src="' + pu + '" alt="" aria-hidden="true" loading="lazy"><img class="mn" src="' + pu + '" alt="" loading="lazy"></div>';
+      } else body = '<p class="tx">' + TALK[((h >> 3) + i * 5) % TALK.length] + (h % 3 === 0 ? " #メンエス #メンエスなう" : "") + '</p>';
       var likes = 8 + (h % 70);
-      return '<div class="pc"><div class="ph"><img src="' + img(c) + '" alt=""><div><b>' + c[1] + '</b><small>' + agoTxt(ago) + '・' + c[4] + '</small></div>' + kindTag(k) + '</div>' + body
-        + '<div class="ac"><button class="lk" data-lk="1"><span class="h">♡</span><span class="n num">' + likes + '</span></button><span>💬 ' + (h % 9) + '</span>' + (k !== "q" || !first_ ? '<button class="bk ghost" data-book="' + c[0] + '" data-cta="tlp_book">予約</button>' : '') + '</div></div>';
+      return '<article class="mp"><div class="mh2"><img class="av" src="' + img(c) + '" alt=""><div class="mi"><div class="nm"><b>' + c[1] + '</b><i>·</i><small>' + agoTxt(ago) + '</small></div>'
+        + '<span class="stn">Aroma Jewels（アロマジュエルズ）' + c[4] + '</span><div class="sh">' + CLK + '<span>本日 ' + c[6] + '〜' + fmt(hm(c[7])) + '</span></div></div></div>' + body
+        + '<div class="ac"><button class="lk" data-lk="1">' + HEART + '<span class="n num">' + (likes > 20 ? likes : "") + '</span></button>' + (k !== "q" || !first_ ? '<button class="bk ghost" data-book="' + c[0] + '" data-cta="tlp_book">予約</button>' : '') + '</div></article>';
     }
     function build(c, x) {
       var el = document.createElement("div"); el.className = "trow";
@@ -895,7 +904,7 @@
         busy = true; el.querySelector(".ld").textContent = "読み込み中…";
         setTimeout(function () { more(4); busy = false; el.querySelector(".ld").textContent = "↓ スクロールで過去の投稿"; }, 350);
       });
-      el.addEventListener("click", function (e) { var b = e.target.closest("[data-lk]"); if (!b) return; var on = b.classList.toggle("on"), n = b.querySelector(".n"); n.textContent = +n.textContent + (on ? 1 : -1); b.querySelector(".h").textContent = on ? "♥" : "♡"; track("lp_like"); });
+      el.addEventListener("click", function (e) { var b = e.target.closest("[data-lk]"); if (!b) return; var on = b.classList.toggle("on"), n = b.querySelector(".n"); n.textContent = (+n.textContent || 0) + (on ? 1 : -1) || ""; track("lp_like"); });
       return el;
     }
     function mark(id, on) { document.querySelectorAll('[data-tl="' + id + '"]').forEach(function (b) { b.classList.toggle("tl-open", on); b.setAttribute("aria-expanded", on ? "true" : "false"); }); }
@@ -924,7 +933,7 @@
   function cpActive() { return !!(coupon && typeof coupon.exp === "number" && coupon.exp > Date.now()); }
   (function adCoupon() {
     var AMT = 1000, MIN = 30, box = document.getElementById("cpn"), cd = document.getElementById("cpCd");
-    if (!coupon || coupon.amt !== AMT || !coupon.code || typeof coupon.exp !== "number") {
+    if (!coupon || coupon.amt !== AMT || !coupon.code || typeof coupon.exp !== "number" || coupon.exp <= Date.now()) {
       coupon = { rank: "広告限定", amt: AMT, code: "AJ-AD-" + String(1000 + Math.floor(Math.random() * 9000)), exp: Date.now() + MIN * 60000 };
       try { localStorage.setItem("aj6_coupon", JSON.stringify(coupon)); } catch (_) {}
       track("lp_coupon_issue");
@@ -941,30 +950,6 @@
   })();
 
   // ---------- SNS タイムライン ----------
-  (function feed() {
-    var el = document.getElementById("tlList");
-    var pick = function (id) { return byId(id); };
-    var posts = [
-      { id: "377", k: "q", ago: 4, t: "21:30〜 1枠空きました！\n新宿御苑ルーム、仕事終わりのロングもぜんぜん大丈夫です", slot: 21.5 },
-      { id: "14329", k: "i", ago: 18, t: "今日は新しいアロマ入れました。ちょっと甘めで眠くなるやつ🌿" },
-      { id: "54179", k: "s", ago: 41, t: "本日の出勤", sched: ["21:00", "22:30", "24:00", "25:30"] },
-      { id: "23191", k: "q", ago: 56, t: "15:20〜 ご案内できます。新宿三丁目です", slot: 15 + 20 / 60 },
-      { id: "78182", k: "t", ago: 120, t: "初めての方、緊張しなくて大丈夫です。多めに話しかけます笑\n#初めてのメンエス" },
-      { id: "8462", k: "i", ago: 190, t: "お部屋あたためて待ってます" },
-    ];
-    var likes = {};
-    el.innerHTML = posts.map(function (p, i) {
-      var c = pick(p.id), x = st(c), n = 12 + (hash(p.id) % 60); likes[i] = n;
-      var kind = { q: '<span class="kind q">空き枠</span>', s: '<span class="kind s">出勤</span>', t: '<span class="kind">ひとこと</span>', i: '<span class="kind i">写真</span>' }[p.k];
-      var body = '<div class="tx">' + p.t + '</div>';
-      if (p.k === "q") body += '<div class="qs"><div class="t num">' + fmt(p.slot) + '〜<small>' + c[5] + '・残1枠</small></div><button class="bk" data-book="' + c[0] + '" data-slot="' + p.slot + '" data-cta="feed_slot">この枠で予約</button></div>';
-      if (p.k === "i") body += '<div class="im"><img src="' + img(c) + '" alt="" loading="lazy"></div>';
-      if (p.k === "s") body += '<div class="sc">' + p.sched.map(function (s, j) { return '<span class="' + (j === 0 ? "on" : "") + '">' + s + '〜</span>'; }).join("") + '</div>';
-      return '<div class="pc"><div class="ph"><img src="' + img(c) + '" alt=""><div><b>' + c[1] + '</b><small>' + (p.ago < 60 ? p.ago + "分前" : Math.floor(p.ago / 60) + "時間前") + '・' + c[4] + '　' + pillOf(x).replace(/<[^>]+>/g, "") + '</small></div>' + kind + '</div>' + body
-        + '<div class="ac"><button class="lk" data-l="' + i + '"><span class="h">♡</span><span class="n num">' + n + '</span></button>' + (p.k !== "q" ? '<button class="bk ghost" data-book="' + c[0] + '" data-cta="feed_book">予約</button>' : '') + '</div></div>';
-    }).join("");
-    el.addEventListener("click", function (e) { var b = e.target.closest("[data-l]"); if (!b) return; var i = b.getAttribute("data-l"); var on = b.classList.toggle("on"); likes[i] += on ? 1 : -1; b.querySelector(".h").textContent = on ? "♥" : "♡"; b.querySelector(".n").textContent = likes[i]; track("lp_like"); });
-  })();
 
   // ---------- 推しコメ ----------
   (function oshi() {
